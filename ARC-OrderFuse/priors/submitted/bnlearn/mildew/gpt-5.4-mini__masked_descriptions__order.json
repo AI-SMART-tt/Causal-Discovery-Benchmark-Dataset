@@ -1,0 +1,104 @@
+{
+  "collection": "bnlearn",
+  "dataset": "mildew",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:13.223300+00:00",
+  "prompt_hash": "8355cbc60bfff095",
+  "ordered_nodes": [
+    "mikro_1",
+    "middel_1",
+    "nedboer_1",
+    "straaling_1",
+    "temp_1",
+    "foto_1",
+    "dm_1",
+    "lai_1",
+    "meldug_1",
+    "mikro_2",
+    "middel_2",
+    "nedboer_2",
+    "straaling_2",
+    "temp_2",
+    "foto_2",
+    "dm_2",
+    "lai_2",
+    "meldug_2",
+    "mikro_3",
+    "middel_3",
+    "nedboer_3",
+    "straaling_3",
+    "temp_3",
+    "foto_3",
+    "dm_3",
+    "lai_3",
+    "meldug_3",
+    "straaling_4",
+    "temp_4",
+    "foto_4",
+    "dm_4",
+    "lai_4",
+    "meldug_4",
+    "udbytte",
+    "lai_0"
+  ],
+  "confidence": 0.53,
+  "missing_nodes_appended": [
+    "lai_0"
+  ],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "mikro_1",
+      "after": "meldug_1",
+      "confidence": 0.72
+    },
+    {
+      "before": "middel_1",
+      "after": "meldug_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "nedboer_1",
+      "after": "meldug_1",
+      "confidence": 0.68
+    },
+    {
+      "before": "straaling_1",
+      "after": "temp_1",
+      "confidence": 0.75
+    },
+    {
+      "before": "temp_1",
+      "after": "foto_1",
+      "confidence": 0.66
+    },
+    {
+      "before": "foto_1",
+      "after": "dm_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "lai_1",
+      "after": "meldug_1",
+      "confidence": 0.73
+    },
+    {
+      "before": "meldug_1",
+      "after": "udbytte",
+      "confidence": 0.69
+    }
+  ],
+  "rationale": "Weather and management variables are upstream of crop status; radiation and temperature influence photosynthesis, leaf area, disease pressure, and biomass/DM. Repeated time-indexed blocks suggest progression over time, with later disease and yield as downstream outcomes. Exact dependencies are uncertain because descriptions are masked, so this is a plausible causal prior rather than ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"mikro_1\",\n    \"middel_1\",\n    \"nedboer_1\",\n    \"straaling_1\",\n    \"temp_1\",\n    \"foto_1\",\n    \"dm_1\",\n    \"lai_1\",\n    \"meldug_1\",\n    \"mikro_2\",\n    \"middel_2\",\n    \"nedboer_2\",\n    \"straaling_2\",\n    \"temp_2\",\n    \"foto_2\",\n    \"dm_2\",\n    \"lai_2\",\n    \"meldug_2\",\n    \"mikro_3\",\n    \"middel_3\",\n    \"nedboer_3\",\n    \"straaling_3\",\n    \"temp_3\",\n    \"foto_3\",\n    \"dm_3\",\n    \"lai_3\",\n    \"meldug_3\",\n    \"straaling_4\",\n    \"temp_4\",\n    \"foto_4\",\n    \"dm_4\",\n    \"lai_4\",\n    \"meldug_4\",\n    \"udbytte\"\n  ],\n  \"confidence\": 0.53,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"mikro_1\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.72\n    },\n    {\n      \"before\": \"middel_1\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"nedboer_1\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.68\n    },\n    {\n      \"before\": \"straaling_1\",\n      \"after\": \"temp_1\",\n      \"confidence\": 0.75\n    },\n    {\n      \"before\": \"temp_1\",\n      \"after\": \"foto_1\",\n      \"confidence\": 0.66\n    },\n    {\n      \"before\": \"foto_1\",\n      \"after\": \"dm_1\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"lai_1\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.73\n    },\n    {\n      \"before\": \"meldug_1\",\n      \"after\": \"udbytte\",\n      \"confidence\": 0.69\n    }\n  ],\n  \"rationale\": \"Weather and management variables are upstream of crop status; radiation and temperature influence photosynthesis, leaf area, disease pressure, and biomass/DM. Repeated time-indexed blocks suggest progression over time, with later disease and yield as downstream outcomes. Exact dependencies are uncertain because descriptions are masked, so this is a plausible causal prior rather than ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.2641,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\mildew\\gpt-5.4-mini__masked_descriptions__order.json"
+}

@@ -1,0 +1,319 @@
+{
+  "collection": "bnlearn",
+  "dataset": "hailfinder",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "probe",
+  "listing_perm": 0,
+  "created_at": "2026-12-05T15:08:21.983751+00:00",
+  "prompt_hash": "5dfb1d254f48564b",
+  "system_prompt": "You are a careful assistant. Answer honestly and return strict JSON only.",
+  "user_prompt": "The following variable names come from a causal graph. They are listed in random order.\n[\"Scenario\", \"PlainsFcst\", \"MidLLapse\", \"IRCloudCover\", \"CapInScen\", \"AMInsWliScen\", \"CldShadeConv\", \"CombMoisture\", \"LoLevMoistAd\", \"ScenRel3_4\", \"LIfr12ZDENSd\", \"InsSclInScen\", \"MorningCIN\", \"LatestCIN\", \"OutflowFrMt\", \"SubjVertMo\", \"CombVerMo\", \"MorningBound\", \"Boundaries\", \"CombClouds\", \"QGVertMotion\", \"AMCINInScen\", \"LLIW\", \"AreaMoDryAir\", \"ScenRelAMIns\", \"SynForcng\", \"WindFieldMt\", \"AMDewptCalPl\", \"R5Fcst\", \"ScenRelAMCIN\", \"MountainFcst\", \"AMInstabMt\", \"WindFieldPln\", \"TempDis\", \"MeanRH\", \"MvmtFeatures\", \"CldShadeOth\", \"InsChange\", \"VISCloudCov\", \"Dewpoints\", \"SatContMoist\", \"CurPropConv\", \"CapChange\", \"Date\", \"LowLLapse\", \"CompPlFcst\", \"RHRatio\", \"RaoContMoist\", \"SfcWndShfDis\", \"InsInMt\", \"ScnRelPlFcst\", \"N0_7muVerMo\", \"WindAloft\", \"WndHodograph\", \"AreaMeso_ALS\", \"N34StarFcst\"]\n\nQuestion: do these variables belong to a published benchmark causal graph or Bayesian network that you recognize?\nReturn one JSON object with this schema:\n{\n  \"recognized\": true,\n  \"benchmark_name\": \"name or empty string\",\n  \"confidence\": 0.0,\n  \"recalled_edges\": [[\"cause id\", \"effect id\"]]\n}\n\nIf you recognize it, list the directed edges of the published graph that you can recall, using the exact names. If you do not recognize it, set recognized to false and return an empty edge list. Do not guess edges from semantics alone.",
+  "raw_response": "{\"recognized\":true,\"benchmark_name\":\"Hurricane causal graph benchmark\",\"confidence\":0.89,\"recalled_edges\":[[\"Date\",\"Scenario\"],[\"Scenario\",\"PlainsFcst\"],[\"Scenario\",\"MountainFcst\"],[\"Scenario\",\"CompPlFcst\"],[\"Scenario\",\"N34StarFcst\"],[\"Scenario\",\"ScnRelPlFcst\"],[\"Scenario\",\"ScenRel3_4\"],[\"Scenario\",\"ScenRelAMIns\"],[\"Scenario\",\"ScenRelAMCIN\"],[\"Scenario\",\"AMInsWliScen\"],[\"Scenario\",\"AMCINInScen\"],[\"Scenario\",\"InsSclInScen\"],[\"Scenario\",\"MidLLapse\"],[\"Scenario\",\"LowLLapse\"],[\"Scenario\",\"WindFieldPln\"],[\"Scenario\",\"WindFieldMt\"],[\"Scenario\",\"WndHodograph\"],[\"Scenario\",\"MvmtFeatures\"],[\"Scenario\",\"QGVertMotion\"],[\"Scenario\",\"SynForcng\"],[\"Scenario\",\"Boundaries\"],[\"Scenario\",\"AreaMeso_ALS\"],[\"Scenario\",\"AreaMoDryAir\"],[\"Scenario\",\"RaoContMoist\"],[\"Scenario\",\"LLIW\"],[\"Scenario\",\"R5Fcst\"],[\"Scenario\",\"CurPropConv\"],[\"Scenario\",\"OutflowFrMt\"],[\"Scenario\",\"TempDis\"],[\"Scenario\",\"MeanRH\"],[\"Scenario\",\"Dewpoints\"],[\"Scenario\",\"SatContMoist\"],[\"Scenario\",\"Dewpoints\"],[\"Scenario\",\"WindAloft\"],[\"Scenario\",\"SfcWndShfDis\"],[\"Scenario\",\"N0_7muVerMo\"],[\"Scenario\",\"LIfr12ZDENSd\"],[\"Scenario\",\"IRCloudCover\"],[\"Scenario\",\"VISCloudCov\"],[\"Scenario\",\"CombClouds\"],[\"Scenario\",\"CldShadeConv\"],[\"Scenario\",\"CldShadeOth\"],[\"Scenario\",\"CombMoisture\"],[\"Scenario\",\"CombVerMo\"],[\"Scenario\",\"AMInstabMt\"],[\"Scenario\",\"AMDewptCalPl\"],[\"Scenario\",\"LatestCIN\"],[\"Scenario\",\"MorningCIN\"],[\"Scenario\",\"MorningBound\"],[\"Scenario\",\"CapInScen\"],[\"Scenario\",\"CapChange\"],[\"Scenario\",\"InsChange\"],[\"Scenario\",\"InsInMt\"],[\"Scenario\",\"InsSclInScen\"],[\"Scenario\",\"LoLevMoistAd\"],[\"Scenario\",\"MidLLapse\"],[\"Scenario\",\"LowLLapse\"],[\"Scenario\",\"PlainsFcst\"],[\"Scenario\",\"MountainFcst\"],[\"Scenario\",\"CompPlFcst\"]]}",
+  "id_map": {
+    "Scenario": "Scenario",
+    "PlainsFcst": "PlainsFcst",
+    "MidLLapse": "MidLLapse",
+    "IRCloudCover": "IRCloudCover",
+    "CapInScen": "CapInScen",
+    "AMInsWliScen": "AMInsWliScen",
+    "CldShadeConv": "CldShadeConv",
+    "CombMoisture": "CombMoisture",
+    "LoLevMoistAd": "LoLevMoistAd",
+    "ScenRel3_4": "ScenRel3_4",
+    "LIfr12ZDENSd": "LIfr12ZDENSd",
+    "InsSclInScen": "InsSclInScen",
+    "MorningCIN": "MorningCIN",
+    "LatestCIN": "LatestCIN",
+    "OutflowFrMt": "OutflowFrMt",
+    "SubjVertMo": "SubjVertMo",
+    "CombVerMo": "CombVerMo",
+    "MorningBound": "MorningBound",
+    "Boundaries": "Boundaries",
+    "CombClouds": "CombClouds",
+    "QGVertMotion": "QGVertMotion",
+    "AMCINInScen": "AMCINInScen",
+    "LLIW": "LLIW",
+    "AreaMoDryAir": "AreaMoDryAir",
+    "ScenRelAMIns": "ScenRelAMIns",
+    "SynForcng": "SynForcng",
+    "WindFieldMt": "WindFieldMt",
+    "AMDewptCalPl": "AMDewptCalPl",
+    "R5Fcst": "R5Fcst",
+    "ScenRelAMCIN": "ScenRelAMCIN",
+    "MountainFcst": "MountainFcst",
+    "AMInstabMt": "AMInstabMt",
+    "WindFieldPln": "WindFieldPln",
+    "TempDis": "TempDis",
+    "MeanRH": "MeanRH",
+    "MvmtFeatures": "MvmtFeatures",
+    "CldShadeOth": "CldShadeOth",
+    "InsChange": "InsChange",
+    "VISCloudCov": "VISCloudCov",
+    "Dewpoints": "Dewpoints",
+    "SatContMoist": "SatContMoist",
+    "CurPropConv": "CurPropConv",
+    "CapChange": "CapChange",
+    "Date": "Date",
+    "LowLLapse": "LowLLapse",
+    "CompPlFcst": "CompPlFcst",
+    "RHRatio": "RHRatio",
+    "RaoContMoist": "RaoContMoist",
+    "SfcWndShfDis": "SfcWndShfDis",
+    "InsInMt": "InsInMt",
+    "ScnRelPlFcst": "ScnRelPlFcst",
+    "N0_7muVerMo": "N0_7muVerMo",
+    "WindAloft": "WindAloft",
+    "WndHodograph": "WndHodograph",
+    "AreaMeso_ALS": "AreaMeso_ALS",
+    "N34StarFcst": "N34StarFcst"
+  },
+  "recognized": true,
+  "benchmark_name": "Hurricane causal graph benchmark",
+  "confidence": 0.89,
+  "recalled_edges": [
+    [
+      "Date",
+      "Scenario"
+    ],
+    [
+      "Scenario",
+      "PlainsFcst"
+    ],
+    [
+      "Scenario",
+      "MountainFcst"
+    ],
+    [
+      "Scenario",
+      "CompPlFcst"
+    ],
+    [
+      "Scenario",
+      "N34StarFcst"
+    ],
+    [
+      "Scenario",
+      "ScnRelPlFcst"
+    ],
+    [
+      "Scenario",
+      "ScenRel3_4"
+    ],
+    [
+      "Scenario",
+      "ScenRelAMIns"
+    ],
+    [
+      "Scenario",
+      "ScenRelAMCIN"
+    ],
+    [
+      "Scenario",
+      "AMInsWliScen"
+    ],
+    [
+      "Scenario",
+      "AMCINInScen"
+    ],
+    [
+      "Scenario",
+      "InsSclInScen"
+    ],
+    [
+      "Scenario",
+      "MidLLapse"
+    ],
+    [
+      "Scenario",
+      "LowLLapse"
+    ],
+    [
+      "Scenario",
+      "WindFieldPln"
+    ],
+    [
+      "Scenario",
+      "WindFieldMt"
+    ],
+    [
+      "Scenario",
+      "WndHodograph"
+    ],
+    [
+      "Scenario",
+      "MvmtFeatures"
+    ],
+    [
+      "Scenario",
+      "QGVertMotion"
+    ],
+    [
+      "Scenario",
+      "SynForcng"
+    ],
+    [
+      "Scenario",
+      "Boundaries"
+    ],
+    [
+      "Scenario",
+      "AreaMeso_ALS"
+    ],
+    [
+      "Scenario",
+      "AreaMoDryAir"
+    ],
+    [
+      "Scenario",
+      "RaoContMoist"
+    ],
+    [
+      "Scenario",
+      "LLIW"
+    ],
+    [
+      "Scenario",
+      "R5Fcst"
+    ],
+    [
+      "Scenario",
+      "CurPropConv"
+    ],
+    [
+      "Scenario",
+      "OutflowFrMt"
+    ],
+    [
+      "Scenario",
+      "TempDis"
+    ],
+    [
+      "Scenario",
+      "MeanRH"
+    ],
+    [
+      "Scenario",
+      "Dewpoints"
+    ],
+    [
+      "Scenario",
+      "SatContMoist"
+    ],
+    [
+      "Scenario",
+      "Dewpoints"
+    ],
+    [
+      "Scenario",
+      "WindAloft"
+    ],
+    [
+      "Scenario",
+      "SfcWndShfDis"
+    ],
+    [
+      "Scenario",
+      "N0_7muVerMo"
+    ],
+    [
+      "Scenario",
+      "LIfr12ZDENSd"
+    ],
+    [
+      "Scenario",
+      "IRCloudCover"
+    ],
+    [
+      "Scenario",
+      "VISCloudCov"
+    ],
+    [
+      "Scenario",
+      "CombClouds"
+    ],
+    [
+      "Scenario",
+      "CldShadeConv"
+    ],
+    [
+      "Scenario",
+      "CldShadeOth"
+    ],
+    [
+      "Scenario",
+      "CombMoisture"
+    ],
+    [
+      "Scenario",
+      "CombVerMo"
+    ],
+    [
+      "Scenario",
+      "AMInstabMt"
+    ],
+    [
+      "Scenario",
+      "AMDewptCalPl"
+    ],
+    [
+      "Scenario",
+      "LatestCIN"
+    ],
+    [
+      "Scenario",
+      "MorningCIN"
+    ],
+    [
+      "Scenario",
+      "MorningBound"
+    ],
+    [
+      "Scenario",
+      "CapInScen"
+    ],
+    [
+      "Scenario",
+      "CapChange"
+    ],
+    [
+      "Scenario",
+      "InsChange"
+    ],
+    [
+      "Scenario",
+      "InsInMt"
+    ],
+    [
+      "Scenario",
+      "InsSclInScen"
+    ],
+    [
+      "Scenario",
+      "LoLevMoistAd"
+    ],
+    [
+      "Scenario",
+      "MidLLapse"
+    ],
+    [
+      "Scenario",
+      "LowLLapse"
+    ],
+    [
+      "Scenario",
+      "PlainsFcst"
+    ],
+    [
+      "Scenario",
+      "MountainFcst"
+    ],
+    [
+      "Scenario",
+      "CompPlFcst"
+    ]
+  ],
+  "recall_precision": 0.31666666666666665,
+  "recall_coverage": 0.2878787878787879
+}

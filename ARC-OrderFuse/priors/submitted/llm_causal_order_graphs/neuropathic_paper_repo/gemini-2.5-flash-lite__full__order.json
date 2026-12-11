@@ -1,0 +1,126 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "neuropathic_paper_repo",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:56:17.499182+00:00",
+  "prompt_hash": "2f949a135ae22cdf",
+  "ordered_nodes": [
+    "neck pain",
+    "right neck",
+    "left neck problems",
+    "discoligment injury C6-C7",
+    "right C7",
+    "left C7",
+    "right shoulder problem",
+    "left shoulder problem",
+    "right shoulder trouble",
+    "left shoulder trouble",
+    "right elbow trouble",
+    "left medival elbow problems",
+    "left elbow problem",
+    "right arm band",
+    "left arm",
+    "right lower arm disorders",
+    "left lower arm disorders",
+    "left bend of arm problem",
+    "right wrist problem",
+    "left wrist problems",
+    "right finger trouble",
+    "left finger trouble",
+    "right hand problem",
+    "left hand problem"
+  ],
+  "confidence": 0.4,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "neck pain",
+      "after": "discoligment injury C6-C7",
+      "confidence": 0.7
+    },
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "right C7",
+      "confidence": 0.7
+    },
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "left C7",
+      "confidence": 0.7
+    },
+    {
+      "before": "right C7",
+      "after": "right shoulder problem",
+      "confidence": 0.6
+    },
+    {
+      "before": "left C7",
+      "after": "left shoulder problem",
+      "confidence": 0.6
+    },
+    {
+      "before": "right shoulder problem",
+      "after": "right elbow trouble",
+      "confidence": 0.6
+    },
+    {
+      "before": "left shoulder problem",
+      "after": "left medival elbow problems",
+      "confidence": 0.6
+    },
+    {
+      "before": "right elbow trouble",
+      "after": "right lower arm disorders",
+      "confidence": 0.6
+    },
+    {
+      "before": "left medival elbow problems",
+      "after": "left lower arm disorders",
+      "confidence": 0.6
+    },
+    {
+      "before": "right lower arm disorders",
+      "after": "right wrist problem",
+      "confidence": 0.6
+    },
+    {
+      "before": "left lower arm disorders",
+      "after": "left wrist problems",
+      "confidence": 0.6
+    },
+    {
+      "before": "right wrist problem",
+      "after": "right finger trouble",
+      "confidence": 0.6
+    },
+    {
+      "before": "left wrist problems",
+      "after": "left finger trouble",
+      "confidence": 0.6
+    },
+    {
+      "before": "right finger trouble",
+      "after": "right hand problem",
+      "confidence": 0.6
+    },
+    {
+      "before": "left finger trouble",
+      "after": "left hand problem",
+      "confidence": 0.6
+    }
+  ],
+  "rationale": "Cervical spine issues (neck, C7, disc injury) are placed upstream of shoulder, elbow, wrist, and finger problems, reflecting a common pathway for nerve-related pain. Laterality (left/right) is maintained where possible. Arm and hand issues are downstream of elbow and wrist issues.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"neck pain\",\n    \"right neck\",\n    \"left neck problems\",\n    \"discoligment injury C6-C7\",\n    \"right C7\",\n    \"left C7\",\n    \"right shoulder problem\",\n    \"left shoulder problem\",\n    \"right shoulder trouble\",\n    \"left shoulder trouble\",\n    \"right elbow trouble\",\n    \"left medival elbow problems\",\n    \"left elbow problem\",\n    \"right arm band\",\n    \"left arm\",\n    \"right lower arm disorders\",\n    \"left lower arm disorders\",\n    \"left bend of arm problem\",\n    \"right wrist problem\",\n    \"left wrist problems\",\n    \"right finger trouble\",\n    \"left finger trouble\",\n    \"right hand problem\",\n    \"left hand problem\"\n  ],\n  \"confidence\": 0.4,\n  \"high_confidence_pairs\": [\n    {\"before\": \"neck pain\", \"after\": \"discoligment injury C6-C7\", \"confidence\": 0.7},\n    {\"before\": \"discoligment injury C6-C7\", \"after\": \"right C7\", \"confidence\": 0.7},\n    {\"before\": \"discoligment injury C6-C7\", \"after\": \"left C7\", \"confidence\": 0.7},\n    {\"before\": \"right C7\", \"after\": \"right shoulder problem\", \"confidence\": 0.6},\n    {\"before\": \"left C7\", \"after\": \"left shoulder problem\", \"confidence\": 0.6},\n    {\"before\": \"right shoulder problem\", \"after\": \"right elbow trouble\", \"confidence\": 0.6},\n    {\"before\": \"left shoulder problem\", \"after\": \"left medival elbow problems\", \"confidence\": 0.6},\n    {\"before\": \"right elbow trouble\", \"after\": \"right lower arm disorders\", \"confidence\": 0.6},\n    {\"before\": \"left medival elbow problems\", \"after\": \"left lower arm disorders\", \"confidence\": 0.6},\n    {\"before\": \"right lower arm disorders\", \"after\": \"right wrist problem\", \"confidence\": 0.6},\n    {\"before\": \"left lower arm disorders\", \"after\": \"left wrist problems\", \"confidence\": 0.6},\n    {\"before\": \"right wrist problem\", \"after\": \"right finger trouble\", \"confidence\": 0.6},\n    {\"before\": \"left wrist problems\", \"after\": \"left finger trouble\", \"confidence\": 0.6},\n    {\"before\": \"right finger trouble\", \"after\": \"right hand problem\", \"confidence\": 0.6},\n    {\"before\": \"left finger trouble\", \"after\": \"left hand problem\", \"confidence\": 0.6}\n  ],\n  \"rationale\": \"Cervical spine issues (neck, C7, disc injury) are placed upstream of shoulder, elbow, wrist, and finger problems, reflecting a common pathway for nerve-related pain. Laterality (left/right) is maintained where possible. Arm and hand issues are downstream of elbow and wrist issues.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.3959,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\neuropathic_paper_repo\\gemini-2.5-flash-lite__full__order.json"
+}

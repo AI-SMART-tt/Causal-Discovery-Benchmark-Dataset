@@ -1,0 +1,75 @@
+{
+  "collection": "bnlearn",
+  "dataset": "asia",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:52.766425+00:00",
+  "prompt_hash": "01753f2751fb259c",
+  "ordered_nodes": [
+    "asia",
+    "smoke",
+    "tub",
+    "lung",
+    "bronc",
+    "either",
+    "xray",
+    "dysp"
+  ],
+  "confidence": 0.84,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "asia",
+      "after": "tub",
+      "confidence": 0.91
+    },
+    {
+      "before": "smoke",
+      "after": "lung",
+      "confidence": 0.92
+    },
+    {
+      "before": "smoke",
+      "after": "bronc",
+      "confidence": 0.9
+    },
+    {
+      "before": "tub",
+      "after": "either",
+      "confidence": 0.89
+    },
+    {
+      "before": "lung",
+      "after": "either",
+      "confidence": 0.9
+    },
+    {
+      "before": "either",
+      "after": "xray",
+      "confidence": 0.88
+    },
+    {
+      "before": "either",
+      "after": "dysp",
+      "confidence": 0.87
+    },
+    {
+      "before": "bronc",
+      "after": "dysp",
+      "confidence": 0.86
+    }
+  ],
+  "rationale": "A plausible temporal/causal order places exposure or background condition first, then habits and diseases, then diagnostic intermediates, and finally symptoms/measurements. Asia can increase tuberculosis risk; smoking precedes lung disease and bronchitis; tuberculosis and lung disease feed into the combined indicator, which then influences xray findings and dyspnea.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"asia\", \"smoke\", \"tub\", \"lung\", \"bronc\", \"either\", \"xray\", \"dysp\"],\n  \"confidence\": 0.84,\n  \"high_confidence_pairs\": [\n    {\"before\": \"asia\", \"after\": \"tub\", \"confidence\": 0.91},\n    {\"before\": \"smoke\", \"after\": \"lung\", \"confidence\": 0.92},\n    {\"before\": \"smoke\", \"after\": \"bronc\", \"confidence\": 0.9},\n    {\"before\": \"tub\", \"after\": \"either\", \"confidence\": 0.89},\n    {\"before\": \"lung\", \"after\": \"either\", \"confidence\": 0.9},\n    {\"before\": \"either\", \"after\": \"xray\", \"confidence\": 0.88},\n    {\"before\": \"either\", \"after\": \"dysp\", \"confidence\": 0.87},\n    {\"before\": \"bronc\", \"after\": \"dysp\", \"confidence\": 0.86}\n  ],\n  \"rationale\": \"A plausible temporal/causal order places exposure or background condition first, then habits and diseases, then diagnostic intermediates, and finally symptoms/measurements. Asia can increase tuberculosis risk; smoking precedes lung disease and bronchitis; tuberculosis and lung disease feed into the combined indicator, which then influences xray findings and dyspnea.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.4209,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\asia\\gpt-5.4-mini__generic_descriptions__order.json"
+}

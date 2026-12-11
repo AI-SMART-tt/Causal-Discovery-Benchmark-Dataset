@@ -1,0 +1,68 @@
+{
+  "collection": "bnlearn",
+  "dataset": "survey",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:17.390158+00:00",
+  "prompt_hash": "afa35b2cab3737a3",
+  "ordered_nodes": [
+    "A",
+    "S",
+    "E",
+    "O",
+    "R",
+    "T"
+  ],
+  "confidence": 0.71,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "A",
+      "after": "E",
+      "confidence": 0.88
+    },
+    {
+      "before": "A",
+      "after": "O",
+      "confidence": 0.83
+    },
+    {
+      "before": "E",
+      "after": "O",
+      "confidence": 0.74
+    },
+    {
+      "before": "E",
+      "after": "R",
+      "confidence": 0.62
+    },
+    {
+      "before": "O",
+      "after": "R",
+      "confidence": 0.64
+    },
+    {
+      "before": "R",
+      "after": "T",
+      "confidence": 0.79
+    },
+    {
+      "before": "O",
+      "after": "T",
+      "confidence": 0.76
+    }
+  ],
+  "rationale": "Age is upstream of education and occupation. Education can influence occupation and residence. Occupation and residence plausibly shape transport choice. Sex is included early as a stable demographic background variable, but its exact placement relative to age is uncertain.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"A\", \"S\", \"E\", \"O\", \"R\", \"T\"],\n  \"confidence\": 0.71,\n  \"high_confidence_pairs\": [\n    {\"before\": \"A\", \"after\": \"E\", \"confidence\": 0.88},\n    {\"before\": \"A\", \"after\": \"O\", \"confidence\": 0.83},\n    {\"before\": \"E\", \"after\": \"O\", \"confidence\": 0.74},\n    {\"before\": \"E\", \"after\": \"R\", \"confidence\": 0.62},\n    {\"before\": \"O\", \"after\": \"R\", \"confidence\": 0.64},\n    {\"before\": \"R\", \"after\": \"T\", \"confidence\": 0.79},\n    {\"before\": \"O\", \"after\": \"T\", \"confidence\": 0.76}\n  ],\n  \"rationale\": \"Age is upstream of education and occupation. Education can influence occupation and residence. Occupation and residence plausibly shape transport choice. Sex is included early as a stable demographic background variable, but its exact placement relative to age is uncertain.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.2422,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\survey\\gpt-5.4-mini__full__order.json"
+}

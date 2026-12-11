@@ -1,0 +1,73 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "asia_m",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:39:08.471182+00:00",
+  "prompt_hash": "ddcf4951762b4ac4",
+  "ordered_nodes": [
+    "visit to Asia",
+    "smoking",
+    "tuberculosis",
+    "lung cancer",
+    "bronchitis",
+    "positive X-ray",
+    "dyspnoea"
+  ],
+  "confidence": 0.7,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "visit to Asia",
+      "after": "tuberculosis",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoking",
+      "after": "lung cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoking",
+      "after": "bronchitis",
+      "confidence": 0.8
+    },
+    {
+      "before": "tuberculosis",
+      "after": "positive X-ray",
+      "confidence": 0.8
+    },
+    {
+      "before": "lung cancer",
+      "after": "positive X-ray",
+      "confidence": 0.8
+    },
+    {
+      "before": "tuberculosis",
+      "after": "dyspnoea",
+      "confidence": 0.7
+    },
+    {
+      "before": "lung cancer",
+      "after": "dyspnoea",
+      "confidence": 0.7
+    },
+    {
+      "before": "bronchitis",
+      "after": "dyspnoea",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Visit to Asia and smoking are root causes. Tuberculosis, lung cancer, and bronchitis are intermediate diseases. Positive X-ray and dyspnoea are downstream symptoms/diagnostics.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"visit to Asia\", \"smoking\", \"tuberculosis\", \"lung cancer\", \"bronchitis\", \"positive X-ray\", \"dyspnoea\"],\n  \"confidence\": 0.7,\n  \"high_confidence_pairs\": [\n    {\"before\": \"visit to Asia\", \"after\": \"tuberculosis\", \"confidence\": 0.9},\n    {\"before\": \"smoking\", \"after\": \"lung cancer\", \"confidence\": 0.9},\n    {\"before\": \"smoking\", \"after\": \"bronchitis\", \"confidence\": 0.8},\n    {\"before\": \"tuberculosis\", \"after\": \"positive X-ray\", \"confidence\": 0.8},\n    {\"before\": \"lung cancer\", \"after\": \"positive X-ray\", \"confidence\": 0.8},\n    {\"before\": \"tuberculosis\", \"after\": \"dyspnoea\", \"confidence\": 0.7},\n    {\"before\": \"lung cancer\", \"after\": \"dyspnoea\", \"confidence\": 0.7},\n    {\"before\": \"bronchitis\", \"after\": \"dyspnoea\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Visit to Asia and smoking are root causes. Tuberculosis, lung cancer, and bronchitis are intermediate diseases. Positive X-ray and dyspnoea are downstream symptoms/diagnostics.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.6521,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\asia_m\\deepseek-v4-flash__full__order.json"
+}

@@ -1,0 +1,5 @@
+network,recognized,benchmark_name,stated_confidence,recalled_edges,recall_precision,recall_coverage,named_correctly,exposure_confounded,acc_blind_full,listings_blind_full,acc_blind_names,listings_blind_names,acc_anon_full,listings_anon_full,acc_named_full,listings_named_full,consensus_acc_GPT,consensus_acc_gpt_names,consensus_acc_gpt_rankonly
+hailfinder,True,Hurricane causal graph benchmark,0.89,60,0.31666666666666665,0.2878787878787879,False,False,0.6909091999999999,5,0.6242426,5,0.6575759999999999,5,0.666667,1,0.6969696969696971,0.5151515151515152,0.6969696969696971
+hepar2,True,ALARM,0.93,12,0.4166666666666667,0.04065040650406504,False,False,0.7626018,5,0.6569106,5,0.6292682,5,0.333333,1,0.8211382113821138,0.739837398373984,0.8211382113821138
+water,False,,0.0,0,,0.0,False,False,0.6818182,5,0.9363636,5,0.7,5,0.727273,1,0.7727272727272726,1.0,0.7727272727272726
+win95pts,False,,0.0,0,,0.0,False,False,0.6821429999999999,5,0.6607142,5,0.6660715999999999,5,0.678571,1,0.7053571428571431,0.7053571428571431,0.7053571428571431

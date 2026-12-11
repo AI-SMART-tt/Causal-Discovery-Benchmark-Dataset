@@ -1,0 +1,52 @@
+{
+  "collection": "bnlearn",
+  "dataset": "earthquake",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:14.795732+00:00",
+  "prompt_hash": "f5414098eb37b60a",
+  "ordered_nodes": [
+    "Burglary",
+    "Earthquake",
+    "Alarm",
+    "JohnCalls",
+    "MaryCalls"
+  ],
+  "confidence": 0.93,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Burglary",
+      "after": "Alarm",
+      "confidence": 0.99
+    },
+    {
+      "before": "Earthquake",
+      "after": "Alarm",
+      "confidence": 0.99
+    },
+    {
+      "before": "Alarm",
+      "after": "JohnCalls",
+      "confidence": 0.98
+    },
+    {
+      "before": "Alarm",
+      "after": "MaryCalls",
+      "confidence": 0.98
+    }
+  ],
+  "rationale": "Burglary and Earthquake are upstream causes that can trigger the Alarm. JohnCalls and MaryCalls are downstream reports/symptoms caused by the Alarm. The relative order between Burglary and Earthquake is less certain, so they are placed first without asserting a causal relation between them.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Burglary\", \"Earthquake\", \"Alarm\", \"JohnCalls\", \"MaryCalls\"],\n  \"confidence\": 0.93,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Burglary\", \"after\": \"Alarm\", \"confidence\": 0.99},\n    {\"before\": \"Earthquake\", \"after\": \"Alarm\", \"confidence\": 0.99},\n    {\"before\": \"Alarm\", \"after\": \"JohnCalls\", \"confidence\": 0.98},\n    {\"before\": \"Alarm\", \"after\": \"MaryCalls\", \"confidence\": 0.98}\n  ],\n  \"rationale\": \"Burglary and Earthquake are upstream causes that can trigger the Alarm. JohnCalls and MaryCalls are downstream reports/symptoms caused by the Alarm. The relative order between Burglary and Earthquake is less certain, so they are placed first without asserting a causal relation between them.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.2154,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\earthquake\\gpt-5.4-mini__full__order.json"
+}

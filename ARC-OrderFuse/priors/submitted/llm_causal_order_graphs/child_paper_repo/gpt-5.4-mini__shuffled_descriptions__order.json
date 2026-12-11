@@ -1,0 +1,92 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "child_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:10.665301+00:00",
+  "prompt_hash": "70b31824b79d0def",
+  "ordered_nodes": [
+    "Sick",
+    "BirthAsphyxia",
+    "Disease",
+    "Age",
+    "CardiacMixing",
+    "DuctFlow",
+    "LungFlow",
+    "LungParench",
+    "HypoxiaInO2",
+    "HypDistrib",
+    "CO2",
+    "LowerBodyO2",
+    "RUQO2",
+    "LVH",
+    "ChestXray",
+    "Grunting",
+    "CO2Report",
+    "LVHreport",
+    "XrayReport",
+    "GruntingReport"
+  ],
+  "confidence": 0.22,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Sick",
+      "after": "BirthAsphyxia",
+      "confidence": 0.74
+    },
+    {
+      "before": "Age",
+      "after": "Disease",
+      "confidence": 0.68
+    },
+    {
+      "before": "CardiacMixing",
+      "after": "DuctFlow",
+      "confidence": 0.72
+    },
+    {
+      "before": "LungFlow",
+      "after": "LungParench",
+      "confidence": 0.71
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "HypDistrib",
+      "confidence": 0.66
+    },
+    {
+      "before": "CO2",
+      "after": "CO2Report",
+      "confidence": 0.8
+    },
+    {
+      "before": "LVH",
+      "after": "LVHreport",
+      "confidence": 0.84
+    },
+    {
+      "before": "ChestXray",
+      "after": "XrayReport",
+      "confidence": 0.83
+    },
+    {
+      "before": "Grunting",
+      "after": "GruntingReport",
+      "confidence": 0.83
+    }
+  ],
+  "rationale": "I ordered likely upstream physiological conditions first, followed by disease state, hemodynamics, oxygen/CO2 effects, then clinical findings and their reports. Because descriptions are shuffled and some are mismatched, this is only a weak semantic prior rather than a ground-truth causal graph.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Sick\",\n    \"BirthAsphyxia\",\n    \"Disease\",\n    \"Age\",\n    \"CardiacMixing\",\n    \"DuctFlow\",\n    \"LungFlow\",\n    \"LungParench\",\n    \"HypoxiaInO2\",\n    \"HypDistrib\",\n    \"CO2\",\n    \"LowerBodyO2\",\n    \"RUQO2\",\n    \"LVH\",\n    \"ChestXray\",\n    \"Grunting\",\n    \"CO2Report\",\n    \"LVHreport\",\n    \"XrayReport\",\n    \"GruntingReport\"\n  ],\n  \"confidence\": 0.22,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Sick\",\n      \"after\": \"BirthAsphyxia\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"Disease\",\n      \"confidence\": 0.68\n    },\n    {\n      \"before\": \"CardiacMixing\",\n      \"after\": \"DuctFlow\",\n      \"confidence\": 0.72\n    },\n    {\n      \"before\": \"LungFlow\",\n      \"after\": \"LungParench\",\n      \"confidence\": 0.71\n    },\n    {\n      \"before\": \"HypoxiaInO2\",\n      \"after\": \"HypDistrib\",\n      \"confidence\": 0.66\n    },\n    {\n      \"before\": \"CO2\",\n      \"after\": \"CO2Report\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"LVH\",\n      \"after\": \"LVHreport\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"ChestXray\",\n      \"after\": \"XrayReport\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"Grunting\",\n      \"after\": \"GruntingReport\",\n      \"confidence\": 0.83\n    }\n  ],\n  \"rationale\": \"I ordered likely upstream physiological conditions first, followed by disease state, hemodynamics, oxygen/CO2 effects, then clinical findings and their reports. Because descriptions are shuffled and some are mismatched, this is only a weak semantic prior rather than a ground-truth causal graph.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.77,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\child_paper_repo\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

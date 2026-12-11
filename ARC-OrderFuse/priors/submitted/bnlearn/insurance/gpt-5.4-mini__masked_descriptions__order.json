@@ -1,0 +1,164 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:05.691515+00:00",
+  "prompt_hash": "32f0f86abb4bd245",
+  "ordered_nodes": [
+    "Age",
+    "HomeBase",
+    "SocioEcon",
+    "GoodStudent",
+    "RiskAversion",
+    "DrivingSkill",
+    "SeniorTrain",
+    "DrivHist",
+    "VehicleYear",
+    "MakeModel",
+    "Mileage",
+    "CarValue",
+    "ThisCarCost",
+    "PropCost",
+    "OtherCarCost",
+    "OtherCar",
+    "AntiTheft",
+    "Theft",
+    "RuggedAuto",
+    "Antilock",
+    "Airbag",
+    "Cushioning",
+    "ThisCarDam",
+    "Accident",
+    "DrivQuality",
+    "MedCost",
+    "ILiCost"
+  ],
+  "confidence": 0.78,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "GoodStudent",
+      "confidence": 0.9
+    },
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.85
+    },
+    {
+      "before": "Age",
+      "after": "SeniorTrain",
+      "confidence": 0.8
+    },
+    {
+      "before": "SocioEcon",
+      "after": "HomeBase",
+      "confidence": 0.75
+    },
+    {
+      "before": "SocioEcon",
+      "after": "MakeModel",
+      "confidence": 0.8
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivHist",
+      "confidence": 0.85
+    },
+    {
+      "before": "VehicleYear",
+      "after": "CarValue",
+      "confidence": 0.9
+    },
+    {
+      "before": "MakeModel",
+      "after": "CarValue",
+      "confidence": 0.85
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.95
+    },
+    {
+      "before": "CarValue",
+      "after": "PropCost",
+      "confidence": 0.9
+    },
+    {
+      "before": "HomeBase",
+      "after": "Theft",
+      "confidence": 0.85
+    },
+    {
+      "before": "AntiTheft",
+      "after": "Theft",
+      "confidence": 0.95
+    },
+    {
+      "before": "Theft",
+      "after": "OtherCar",
+      "confidence": 0.8
+    },
+    {
+      "before": "VehicleYear",
+      "after": "RuggedAuto",
+      "confidence": 0.8
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Antilock",
+      "confidence": 0.8
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Airbag",
+      "confidence": 0.8
+    },
+    {
+      "before": "RuggedAuto",
+      "after": "ThisCarDam",
+      "confidence": 0.9
+    },
+    {
+      "before": "Antilock",
+      "after": "Accident",
+      "confidence": 0.7
+    },
+    {
+      "before": "Airbag",
+      "after": "Accident",
+      "confidence": 0.7
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.95
+    },
+    {
+      "before": "ThisCarDam",
+      "after": "MedCost",
+      "confidence": 0.9
+    },
+    {
+      "before": "ThisCarDam",
+      "after": "ILiCost",
+      "confidence": 0.85
+    }
+  ],
+  "rationale": "The order follows a plausible insurance-style causal chain: demographics and socioeconomic context first, then driving propensity/training, then vehicle ownership and safety features, followed by theft/accident outcomes and resulting damage/cost variables. Some variables are proxies or effects of multiple upstream factors, so this is only a semantic prior, not ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"HomeBase\",\n    \"SocioEcon\",\n    \"GoodStudent\",\n    \"RiskAversion\",\n    \"DrivingSkill\",\n    \"SeniorTrain\",\n    \"DrivHist\",\n    \"VehicleYear\",\n    \"MakeModel\",\n    \"Mileage\",\n    \"CarValue\",\n    \"ThisCarCost\",\n    \"PropCost\",\n    \"OtherCarCost\",\n    \"OtherCar\",\n    \"AntiTheft\",\n    \"Theft\",\n    \"RuggedAuto\",\n    \"Antilock\",\n    \"Airbag\",\n    \"Cushioning\",\n    \"ThisCarDam\",\n    \"Accident\",\n    \"DrivQuality\",\n    \"MedCost\",\n    \"ILiCost\"\n  ],\n  \"confidence\": 0.78,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"GoodStudent\", \"confidence\": 0.9},\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.85},\n    {\"before\": \"Age\", \"after\": \"SeniorTrain\", \"confidence\": 0.8},\n    {\"before\": \"SocioEcon\", \"after\": \"HomeBase\", \"confidence\": 0.75},\n    {\"before\": \"SocioEcon\", \"after\": \"MakeModel\", \"confidence\": 0.8},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivHist\", \"confidence\": 0.85},\n    {\"before\": \"VehicleYear\", \"after\": \"CarValue\", \"confidence\": 0.9},\n    {\"before\": \"MakeModel\", \"after\": \"CarValue\", \"confidence\": 0.85},\n    {\"before\": \"CarValue\", \"after\": \"ThisCarCost\", \"confidence\": 0.95},\n    {\"before\": \"CarValue\", \"after\": \"PropCost\", \"confidence\": 0.9},\n    {\"before\": \"HomeBase\", \"after\": \"Theft\", \"confidence\": 0.85},\n    {\"before\": \"AntiTheft\", \"after\": \"Theft\", \"confidence\": 0.95},\n    {\"before\": \"Theft\", \"after\": \"OtherCar\", \"confidence\": 0.8},\n    {\"before\": \"VehicleYear\", \"after\": \"RuggedAuto\", \"confidence\": 0.8},\n    {\"before\": \"VehicleYear\", \"after\": \"Antilock\", \"confidence\": 0.8},\n    {\"before\": \"VehicleYear\", \"after\": \"Airbag\", \"confidence\": 0.8},\n    {\"before\": \"RuggedAuto\", \"after\": \"ThisCarDam\", \"confidence\": 0.9},\n    {\"before\": \"Antilock\", \"after\": \"Accident\", \"confidence\": 0.7},\n    {\"before\": \"Airbag\", \"after\": \"Accident\", \"confidence\": 0.7},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.95},\n    {\"before\": \"ThisCarDam\", \"after\": \"MedCost\", \"confidence\": 0.9},\n    {\"before\": \"ThisCarDam\", \"after\": \"ILiCost\", \"confidence\": 0.85}\n  ],\n  \"rationale\": \"The order follows a plausible insurance-style causal chain: demographics and socioeconomic context first, then driving propensity/training, then vehicle ownership and safety features, followed by theft/accident outcomes and resulting damage/cost variables. Some variables are proxies or effects of multiple upstream factors, so this is only a semantic prior, not ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 5.6007,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\gpt-5.4-mini__masked_descriptions__order.json"
+}

@@ -1,0 +1,114 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:38.133784+00:00",
+  "prompt_hash": "5ab335c8cfc9edfe",
+  "ordered_nodes": [
+    "MINVOLSET",
+    "INSUFFANESTH",
+    "FIO2",
+    "HISTORY",
+    "HYPOVOLEMIA",
+    "LVFAILURE",
+    "ANAPHYLAXIS",
+    "PULMEMBOLUS",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "VENTMACH",
+    "VENTTUBE",
+    "INTUBATION",
+    "PRESS",
+    "ERRCAUTER",
+    "MINVOL",
+    "VENTLUNG",
+    "VENTALV",
+    "SHUNT",
+    "EXPCO2",
+    "ARTCO2",
+    "SAO2",
+    "PVSAT",
+    "PAP",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME",
+    "STROKEVOLUME",
+    "TPR",
+    "CATECHOL",
+    "CO",
+    "HR",
+    "BP",
+    "HRSAT",
+    "HRBP",
+    "HREKG",
+    "ERRLOWOUTPUT"
+  ],
+  "confidence": 0.79,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.96
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "LVEDVOLUME",
+      "confidence": 0.94
+    },
+    {
+      "before": "LVEDVOLUME",
+      "after": "STROKEVOLUME",
+      "confidence": 0.91
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.93
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.92
+    },
+    {
+      "before": "VENTTUBE",
+      "after": "VENTLUNG",
+      "confidence": 0.95
+    },
+    {
+      "before": "VENTLUNG",
+      "after": "VENTALV",
+      "confidence": 0.93
+    },
+    {
+      "before": "VENTALV",
+      "after": "EXPCO2",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTALV",
+      "after": "ARTCO2",
+      "confidence": 0.89
+    },
+    {
+      "before": "SHUNT",
+      "after": "SAO2",
+      "confidence": 0.92
+    }
+  ],
+  "rationale": "I placed latent physiologic and ventilator conditions first, then causal emergencies and device failures, followed by hemodynamic and gas-exchange intermediates, and finally vital-sign and alarm/measurement outputs. The order is a plausible clinical causal prior for ALARM, not a claim of ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"MINVOLSET\",\n    \"INSUFFANESTH\",\n    \"FIO2\",\n    \"HISTORY\",\n    \"HYPOVOLEMIA\",\n    \"LVFAILURE\",\n    \"ANAPHYLAXIS\",\n    \"PULMEMBOLUS\",\n    \"KINKEDTUBE\",\n    \"DISCONNECT\",\n    \"VENTMACH\",\n    \"VENTTUBE\",\n    \"INTUBATION\",\n    \"PRESS\",\n    \"ERRCAUTER\",\n    \"MINVOL\",\n    \"VENTLUNG\",\n    \"VENTALV\",\n    \"SHUNT\",\n    \"EXPCO2\",\n    \"ARTCO2\",\n    \"SAO2\",\n    \"PVSAT\",\n    \"PAP\",\n    \"CVP\",\n    \"PCWP\",\n    \"LVEDVOLUME\",\n    \"STROKEVOLUME\",\n    \"TPR\",\n    \"CATECHOL\",\n    \"CO\",\n    \"HR\",\n    \"BP\",\n    \"HRSAT\",\n    \"HRBP\",\n    \"HREKG\",\n    \"ERRLOWOUTPUT\"\n  ],\n  \"confidence\": 0.79,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"HYPOVOLEMIA\",\n      \"after\": \"LVEDVOLUME\",\n      \"confidence\": 0.96\n    },\n    {\n      \"before\": \"LVFAILURE\",\n      \"after\": \"LVEDVOLUME\",\n      \"confidence\": 0.94\n    },\n    {\n      \"before\": \"LVEDVOLUME\",\n      \"after\": \"STROKEVOLUME\",\n      \"confidence\": 0.91\n    },\n    {\n      \"before\": \"STROKEVOLUME\",\n      \"after\": \"CO\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"CO\",\n      \"after\": \"BP\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"VENTTUBE\",\n      \"after\": \"VENTLUNG\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"VENTLUNG\",\n      \"after\": \"VENTALV\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"VENTALV\",\n      \"after\": \"EXPCO2\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"VENTALV\",\n      \"after\": \"ARTCO2\",\n      \"confidence\": 0.89\n    },\n    {\n      \"before\": \"SHUNT\",\n      \"after\": \"SAO2\",\n      \"confidence\": 0.92\n    }\n  ],\n  \"rationale\": \"I placed latent physiologic and ventilator conditions first, then causal emergencies and device failures, followed by hemodynamic and gas-exchange intermediates, and finally vital-sign and alarm/measurement outputs. The order is a plausible clinical causal prior for ALARM, not a claim of ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.7747,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\gpt-5.4-mini__names_only__order.json"
+}

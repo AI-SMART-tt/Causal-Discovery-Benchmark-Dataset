@@ -1,0 +1,48 @@
+{
+  "collection": "bnlearn",
+  "dataset": "survey",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:37.162664+00:00",
+  "prompt_hash": "fdfee0dd946ece9e",
+  "ordered_nodes": [
+    "R",
+    "O",
+    "E",
+    "S",
+    "A",
+    "T"
+  ],
+  "confidence": 0.61,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "O",
+      "after": "E",
+      "confidence": 0.84
+    },
+    {
+      "before": "E",
+      "after": "A",
+      "confidence": 0.7
+    },
+    {
+      "before": "S",
+      "after": "T",
+      "confidence": 0.69
+    }
+  ],
+  "rationale": "Likely survey-style variables: age and sex are upstream demographics, education is influenced by age, employment status may depend on education and demographics, and transport choice can be a downstream preference/behavior. The order is only a semantic prior, not ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"R\", \"O\", \"E\", \"S\", \"A\", \"T\"],\n  \"confidence\": 0.61,\n  \"high_confidence_pairs\": [\n    {\"before\": \"O\", \"after\": \"E\", \"confidence\": 0.84},\n    {\"before\": \"E\", \"after\": \"A\", \"confidence\": 0.7},\n    {\"before\": \"S\", \"after\": \"T\", \"confidence\": 0.69}\n  ],\n  \"rationale\": \"Likely survey-style variables: age and sex are upstream demographics, education is influenced by age, employment status may depend on education and demographics, and transport choice can be a downstream preference/behavior. The order is only a semantic prior, not ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.8193,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\survey\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

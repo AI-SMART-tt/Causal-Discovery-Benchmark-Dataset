@@ -1,0 +1,47 @@
+{
+  "collection": "bnlearn",
+  "dataset": "cancer",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:54:13.349186+00:00",
+  "prompt_hash": "e2be921c56a42de0",
+  "ordered_nodes": [
+    "Pollution",
+    "Smoker",
+    "Cancer",
+    "Dyspnoea",
+    "Xray"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Smoker",
+      "after": "Cancer",
+      "confidence": 0.8
+    },
+    {
+      "before": "Cancer",
+      "after": "Dyspnoea",
+      "confidence": 0.7
+    },
+    {
+      "before": "Cancer",
+      "after": "Xray",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Pollution and smoking are known risk factors for cancer. Cancer can cause symptoms like dyspnoea and lead to positive X-ray results. The order reflects a plausible causal pathway from environmental/lifestyle factors to disease and its manifestations/diagnostics.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Pollution\",\n    \"Smoker\",\n    \"Cancer\",\n    \"Dyspnoea\",\n    \"Xray\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Smoker\",\n      \"after\": \"Cancer\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Dyspnoea\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Xray\",\n      \"confidence\": 0.7\n    }\n  ],\n  \"rationale\": \"Pollution and smoking are known risk factors for cancer. Cancer can cause symptoms like dyspnoea and lead to positive X-ray results. The order reflects a plausible causal pathway from environmental/lifestyle factors to disease and its manifestations/diagnostics.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.2595,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\cancer\\gemini-2.5-flash-lite__full__order.json"
+}

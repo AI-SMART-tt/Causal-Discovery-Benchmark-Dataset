@@ -1,0 +1,58 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "survey_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:03:33.889970+00:00",
+  "prompt_hash": "da686b0afa26d9e6",
+  "ordered_nodes": [
+    "Age",
+    "Sex",
+    "Education",
+    "Occupation",
+    "Residence",
+    "Travel"
+  ],
+  "confidence": 0.67,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Education",
+      "confidence": 0.9
+    },
+    {
+      "before": "Age",
+      "after": "Occupation",
+      "confidence": 0.86
+    },
+    {
+      "before": "Education",
+      "after": "Occupation",
+      "confidence": 0.8
+    },
+    {
+      "before": "Residence",
+      "after": "Travel",
+      "confidence": 0.83
+    },
+    {
+      "before": "Occupation",
+      "after": "Travel",
+      "confidence": 0.62
+    }
+  ],
+  "rationale": "A plausible demographic/social ordering is Age and Sex first, followed by Education, then Occupation and Residence as downstream socioeconomic/location attributes. Travel is placed last as a likely behavior or outcome influenced by work and residence. This is only a semantic prior, not a claim of true causality.",
+  "raw_response": "{\"ordered_nodes\":[\"Age\",\"Sex\",\"Education\",\"Occupation\",\"Residence\",\"Travel\"],\"confidence\":0.67,\"high_confidence_pairs\":[{\"before\":\"Age\",\"after\":\"Education\",\"confidence\":0.9},{\"before\":\"Age\",\"after\":\"Occupation\",\"confidence\":0.86},{\"before\":\"Education\",\"after\":\"Occupation\",\"confidence\":0.8},{\"before\":\"Residence\",\"after\":\"Travel\",\"confidence\":0.83},{\"before\":\"Occupation\",\"after\":\"Travel\",\"confidence\":0.62}],\"rationale\":\"A plausible demographic/social ordering is Age and Sex first, followed by Education, then Occupation and Residence as downstream socioeconomic/location attributes. Travel is placed last as a likely behavior or outcome influenced by work and residence. This is only a semantic prior, not a claim of true causality.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.1222,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\survey_paper_repo\\gpt-5.4-mini__generic_descriptions__order.json"
+}

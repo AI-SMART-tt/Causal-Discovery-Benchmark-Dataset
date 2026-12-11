@@ -1,0 +1,51 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "cancer_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:39.960260+00:00",
+  "prompt_hash": "1db162b97fec6e55",
+  "ordered_nodes": [
+    "pollution",
+    "smoker",
+    "cancer",
+    "xray",
+    "dyspnoea"
+  ],
+  "confidence": 0.8,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "pollution",
+      "after": "cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoker",
+      "after": "cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "cancer",
+      "after": "xray",
+      "confidence": 0.8
+    },
+    {
+      "before": "cancer",
+      "after": "dyspnoea",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Pollution and smoking are known causes of cancer. Cancer can lead to positive x-ray results and dyspnoea as symptoms. Thus, causes precede effects.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"pollution\", \"smoker\", \"cancer\", \"xray\", \"dyspnoea\"],\n  \"confidence\": 0.8,\n  \"high_confidence_pairs\": [\n    {\"before\": \"pollution\", \"after\": \"cancer\", \"confidence\": 0.9},\n    {\"before\": \"smoker\", \"after\": \"cancer\", \"confidence\": 0.9},\n    {\"before\": \"cancer\", \"after\": \"xray\", \"confidence\": 0.8},\n    {\"before\": \"cancer\", \"after\": \"dyspnoea\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Pollution and smoking are known causes of cancer. Cancer can lead to positive x-ray results and dyspnoea as symptoms. Thus, causes precede effects.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.4026,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\cancer_paper_repo\\deepseek-v4-flash__full__order.json"
+}

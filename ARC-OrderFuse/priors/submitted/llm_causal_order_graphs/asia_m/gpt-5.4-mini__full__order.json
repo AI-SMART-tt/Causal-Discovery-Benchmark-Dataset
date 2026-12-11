@@ -1,0 +1,64 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "asia_m",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:08.178029+00:00",
+  "prompt_hash": "ddcf4951762b4ac4",
+  "ordered_nodes": [
+    "smoking",
+    "visit to Asia",
+    "tuberculosis",
+    "lung cancer",
+    "bronchitis",
+    "dyspnoea",
+    "positive X-ray"
+  ],
+  "confidence": 0.78,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "smoking",
+      "after": "lung cancer",
+      "confidence": 0.97
+    },
+    {
+      "before": "smoking",
+      "after": "bronchitis",
+      "confidence": 0.96
+    },
+    {
+      "before": "visit to Asia",
+      "after": "tuberculosis",
+      "confidence": 0.95
+    },
+    {
+      "before": "tuberculosis",
+      "after": "positive X-ray",
+      "confidence": 0.93
+    },
+    {
+      "before": "lung cancer",
+      "after": "dyspnoea",
+      "confidence": 0.9
+    },
+    {
+      "before": "bronchitis",
+      "after": "dyspnoea",
+      "confidence": 0.88
+    }
+  ],
+  "rationale": "Smoking and Asia travel are upstream risk factors. They can lead to lung cancer, bronchitis, or tuberculosis. Dyspnoea is a downstream symptom of lung disease, while positive X-ray is a diagnostic measurement typically following disease onset, so it is placed last.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"smoking\",\n    \"visit to Asia\",\n    \"tuberculosis\",\n    \"lung cancer\",\n    \"bronchitis\",\n    \"dyspnoea\",\n    \"positive X-ray\"\n  ],\n  \"confidence\": 0.78,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"smoking\",\n      \"after\": \"lung cancer\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"smoking\",\n      \"after\": \"bronchitis\",\n      \"confidence\": 0.96\n    },\n    {\n      \"before\": \"visit to Asia\",\n      \"after\": \"tuberculosis\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"tuberculosis\",\n      \"after\": \"positive X-ray\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"lung cancer\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"bronchitis\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.88\n    }\n  ],\n  \"rationale\": \"Smoking and Asia travel are upstream risk factors. They can lead to lung cancer, bronchitis, or tuberculosis. Dyspnoea is a downstream symptom of lung disease, while positive X-ray is a diagnostic measurement typically following disease onset, so it is placed last.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.715,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\asia_m\\gpt-5.4-mini__full__order.json"
+}

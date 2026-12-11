@@ -1,0 +1,58 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "survey_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:03.158241+00:00",
+  "prompt_hash": "3d8d818beac30a67",
+  "ordered_nodes": [
+    "Age",
+    "Sex",
+    "Education",
+    "Residence",
+    "Occupation",
+    "Travel"
+  ],
+  "confidence": 0.62,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Education",
+      "confidence": 0.91
+    },
+    {
+      "before": "Age",
+      "after": "Occupation",
+      "confidence": 0.84
+    },
+    {
+      "before": "Age",
+      "after": "Travel",
+      "confidence": 0.8
+    },
+    {
+      "before": "Education",
+      "after": "Occupation",
+      "confidence": 0.73
+    },
+    {
+      "before": "Residence",
+      "after": "Travel",
+      "confidence": 0.69
+    }
+  ],
+  "rationale": "Age and sex are upstream demographics. Education typically precedes occupation, and residence can shape travel behavior and work opportunities. Travel is placed later as a downstream behavior/choice that may be influenced by demographic and socioeconomic conditions. The ordering is a plausible prior rather than a claim of ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Age\", \"Sex\", \"Education\", \"Residence\", \"Occupation\", \"Travel\"],\n  \"confidence\": 0.62,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"Education\", \"confidence\": 0.91},\n    {\"before\": \"Age\", \"after\": \"Occupation\", \"confidence\": 0.84},\n    {\"before\": \"Age\", \"after\": \"Travel\", \"confidence\": 0.8},\n    {\"before\": \"Education\", \"after\": \"Occupation\", \"confidence\": 0.73},\n    {\"before\": \"Residence\", \"after\": \"Travel\", \"confidence\": 0.69}\n  ],\n  \"rationale\": \"Age and sex are upstream demographics. Education typically precedes occupation, and residence can shape travel behavior and work opportunities. Travel is placed later as a downstream behavior/choice that may be influenced by demographic and socioeconomic conditions. The ordering is a plausible prior rather than a claim of ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.7355,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\survey_paper_repo\\gpt-5.4-mini__state_only__order.json"
+}

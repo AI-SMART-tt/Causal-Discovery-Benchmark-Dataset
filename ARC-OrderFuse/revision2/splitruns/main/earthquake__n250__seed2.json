@@ -1,0 +1,1 @@
+{"dataset": "earthquake", "n": 250, "seed": 2, "variant": "main", "boot": {"pc_indep": {"reps": 20, "counts": {"Alarm||Burglary": [0, 0, 19]}}, "pc_split": {"reps": 20, "counts": {"Alarm||Burglary": [0, 0, 14]}}, "hc_split": {"reps": 20, "counts": {"Burglary||JohnCalls": [0, 0, 12], "Alarm||Burglary": [0, 0, 16], "Burglary||MaryCalls": [0, 0, 8]}}}, "time": 0.1}

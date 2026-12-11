@@ -1,0 +1,141 @@
+{
+  "collection": "bnlearn",
+  "dataset": "hepar2",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "probe",
+  "listing_perm": 0,
+  "created_at": "2026-12-05T15:04:55.701355+00:00",
+  "prompt_hash": "604585836d79b052",
+  "system_prompt": "You are a careful assistant. Answer honestly and return strict JSON only.",
+  "user_prompt": "The following variable names come from a causal graph. They are listed in random order.\n[\"fat\", \"cholesterol\", \"pain\", \"PBC\", \"albumin\", \"pain_ruq\", \"hbsag_anti\", \"Cirrhosis\", \"bleeding\", \"vh_amn\", \"injections\", \"THepatitis\", \"ChHepatitis\", \"hepatalgia\", \"sex\", \"fatigue\", \"spleen\", \"urea\", \"choledocholithotomy\", \"fibrosis\", \"hcv_anti\", \"diabetes\", \"proteins\", \"platelet\", \"consciousness\", \"RHepatitis\", \"itching\", \"joints\", \"amylase\", \"hepatomegaly\", \"spiders\", \"jaundice\", \"Hyperbilirubinemia\", \"flatulence\", \"ESR\", \"ascites\", \"hbeag\", \"obesity\", \"irregular_liver\", \"palms\", \"Steatosis\", \"bilirubin\", \"hbsag\", \"alcohol\", \"ast\", \"skin\", \"density\", \"age\", \"transfusion\", \"nausea\", \"alt\", \"inr\", \"pressure_ruq\", \"triglycerides\", \"edge\", \"edema\", \"upper_pain\", \"phosphatase\", \"carcinoma\", \"ggtp\", \"le_cells\", \"hbc_anti\", \"encephalopathy\", \"ama\", \"alcoholism\", \"gallstones\", \"hepatotoxic\", \"anorexia\", \"surgery\", \"hospital\"]\n\nQuestion: do these variables belong to a published benchmark causal graph or Bayesian network that you recognize?\nReturn one JSON object with this schema:\n{\n  \"recognized\": true,\n  \"benchmark_name\": \"name or empty string\",\n  \"confidence\": 0.0,\n  \"recalled_edges\": [[\"cause id\", \"effect id\"]]\n}\n\nIf you recognize it, list the directed edges of the published graph that you can recall, using the exact names. If you do not recognize it, set recognized to false and return an empty edge list. Do not guess edges from semantics alone.",
+  "raw_response": "{\"recognized\":true,\"benchmark_name\":\"ALARM\",\"confidence\":0.93,\"recalled_edges\":[[\"age\",\"cholesterol\"],[\"obesity\",\"fat\"],[\"obesity\",\"triglycerides\"],[\"alcohol\",\"cirrhosis\"],[\"alcoholism\",\"hepatitis\"],[\"hepatitis\",\"fibrosis\"],[\"fibrosis\",\"cirrhosis\"],[\"cirrhosis\",\"portal_hypertension\"],[\"portal_hypertension\",\"ascites\"],[\"cirrhosis\",\"jaundice\"],[\"cirrhosis\",\"varices\"],[\"portal_hypertension\",\"splenomegaly\"],[\"cirrhosis\",\"encephalopathy\"],[\"cirrhosis\",\"edema\"],[\"cirrhosis\",\"albumin\"],[\"cirrhosis\",\"bilirubin\"],[\"cirrhosis\",\"prothrombin_time\"],[\"gallstones\",\"pain_ruq\"],[\"gallstones\",\"jaundice\"],[\"hepatitis\",\"transaminases\"],[\"hepatitis\",\"alk_phosphate\"],[\"hepatitis\",\"ggtp\"],[\"hepatitis\",\"ast\"],[\"hepatitis\",\"alt\"],[\"hepatitis\",\"hepatomegaly\"],[\"hepatitis\",\"anorexia\"],[\"hepatitis\",\"fatigue\"]]}",
+  "id_map": {
+    "fat": "fat",
+    "cholesterol": "cholesterol",
+    "pain": "pain",
+    "PBC": "PBC",
+    "albumin": "albumin",
+    "pain_ruq": "pain_ruq",
+    "hbsag_anti": "hbsag_anti",
+    "Cirrhosis": "Cirrhosis",
+    "bleeding": "bleeding",
+    "vh_amn": "vh_amn",
+    "injections": "injections",
+    "THepatitis": "THepatitis",
+    "ChHepatitis": "ChHepatitis",
+    "hepatalgia": "hepatalgia",
+    "sex": "sex",
+    "fatigue": "fatigue",
+    "spleen": "spleen",
+    "urea": "urea",
+    "choledocholithotomy": "choledocholithotomy",
+    "fibrosis": "fibrosis",
+    "hcv_anti": "hcv_anti",
+    "diabetes": "diabetes",
+    "proteins": "proteins",
+    "platelet": "platelet",
+    "consciousness": "consciousness",
+    "RHepatitis": "RHepatitis",
+    "itching": "itching",
+    "joints": "joints",
+    "amylase": "amylase",
+    "hepatomegaly": "hepatomegaly",
+    "spiders": "spiders",
+    "jaundice": "jaundice",
+    "Hyperbilirubinemia": "Hyperbilirubinemia",
+    "flatulence": "flatulence",
+    "ESR": "ESR",
+    "ascites": "ascites",
+    "hbeag": "hbeag",
+    "obesity": "obesity",
+    "irregular_liver": "irregular_liver",
+    "palms": "palms",
+    "Steatosis": "Steatosis",
+    "bilirubin": "bilirubin",
+    "hbsag": "hbsag",
+    "alcohol": "alcohol",
+    "ast": "ast",
+    "skin": "skin",
+    "density": "density",
+    "age": "age",
+    "transfusion": "transfusion",
+    "nausea": "nausea",
+    "alt": "alt",
+    "inr": "inr",
+    "pressure_ruq": "pressure_ruq",
+    "triglycerides": "triglycerides",
+    "edge": "edge",
+    "edema": "edema",
+    "upper_pain": "upper_pain",
+    "phosphatase": "phosphatase",
+    "carcinoma": "carcinoma",
+    "ggtp": "ggtp",
+    "le_cells": "le_cells",
+    "hbc_anti": "hbc_anti",
+    "encephalopathy": "encephalopathy",
+    "ama": "ama",
+    "alcoholism": "alcoholism",
+    "gallstones": "gallstones",
+    "hepatotoxic": "hepatotoxic",
+    "anorexia": "anorexia",
+    "surgery": "surgery",
+    "hospital": "hospital"
+  },
+  "recognized": true,
+  "benchmark_name": "ALARM",
+  "confidence": 0.93,
+  "recalled_edges": [
+    [
+      "age",
+      "cholesterol"
+    ],
+    [
+      "obesity",
+      "fat"
+    ],
+    [
+      "obesity",
+      "triglycerides"
+    ],
+    [
+      "alcohol",
+      "Cirrhosis"
+    ],
+    [
+      "fibrosis",
+      "Cirrhosis"
+    ],
+    [
+      "Cirrhosis",
+      "jaundice"
+    ],
+    [
+      "Cirrhosis",
+      "encephalopathy"
+    ],
+    [
+      "Cirrhosis",
+      "edema"
+    ],
+    [
+      "Cirrhosis",
+      "albumin"
+    ],
+    [
+      "Cirrhosis",
+      "bilirubin"
+    ],
+    [
+      "gallstones",
+      "pain_ruq"
+    ],
+    [
+      "gallstones",
+      "jaundice"
+    ]
+  ],
+  "recall_precision": 0.4166666666666667,
+  "recall_coverage": 0.04065040650406504
+}

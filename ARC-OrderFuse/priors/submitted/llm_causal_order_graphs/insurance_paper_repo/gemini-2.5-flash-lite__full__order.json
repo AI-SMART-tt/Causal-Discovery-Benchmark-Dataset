@@ -1,0 +1,104 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "insurance_paper_repo",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:55:54.013034+00:00",
+  "prompt_hash": "a771010b7fc8afaf",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "RiskAversion",
+    "GoodStudent",
+    "SeniorTrain",
+    "DrivHist",
+    "DrivingSkill",
+    "DrivQuality",
+    "VehicleYear",
+    "MakeModel",
+    "RuggedAuto",
+    "Mileage",
+    "Cushioning",
+    "Airbag",
+    "Antilock",
+    "AntiTheft",
+    "CarValue",
+    "HomeBase",
+    "ThisCarCost",
+    "ILiCost",
+    "MedCost",
+    "OtherCarCost",
+    "PropCost",
+    "ThisCarDam",
+    "OtherCar",
+    "Accident",
+    "Theft"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.8
+    },
+    {
+      "before": "Age",
+      "after": "RiskAversion",
+      "confidence": 0.7
+    },
+    {
+      "before": "DrivHist",
+      "after": "DrivingSkill",
+      "confidence": 0.9
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivQuality",
+      "confidence": 0.9
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "ThisCarCost",
+      "after": "Accident",
+      "confidence": 0.7
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "MedCost",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "OtherCarCost",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "Theft",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Driver characteristics (Age, SocioEcon, RiskAversion, training, history, skills) influence driving quality and decisions. Vehicle features (year, make, safety, value) and location affect costs and accident/theft risk. Accidents and theft are downstream outcomes influenced by prior factors.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"SocioEcon\",\n    \"RiskAversion\",\n    \"GoodStudent\",\n    \"SeniorTrain\",\n    \"DrivHist\",\n    \"DrivingSkill\",\n    \"DrivQuality\",\n    \"VehicleYear\",\n    \"MakeModel\",\n    \"RuggedAuto\",\n    \"Mileage\",\n    \"Cushioning\",\n    \"Airbag\",\n    \"Antilock\",\n    \"AntiTheft\",\n    \"CarValue\",\n    \"HomeBase\",\n    \"ThisCarCost\",\n    \"ILiCost\",\n    \"MedCost\",\n    \"OtherCarCost\",\n    \"PropCost\",\n    \"ThisCarDam\",\n    \"OtherCar\",\n    \"Accident\",\n    \"Theft\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.8},\n    {\"before\": \"Age\", \"after\": \"RiskAversion\", \"confidence\": 0.7},\n    {\"before\": \"DrivHist\", \"after\": \"DrivingSkill\", \"confidence\": 0.9},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivQuality\", \"confidence\": 0.9},\n    {\"before\": \"CarValue\", \"after\": \"ThisCarCost\", \"confidence\": 0.8},\n    {\"before\": \"ThisCarCost\", \"after\": \"Accident\", \"confidence\": 0.7},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"MedCost\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"OtherCarCost\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"Theft\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Driver characteristics (Age, SocioEcon, RiskAversion, training, history, skills) influence driving quality and decisions. Vehicle features (year, make, safety, value) and location affect costs and accident/theft risk. Accidents and theft are downstream outcomes influenced by prior factors.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.9333,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\insurance_paper_repo\\gemini-2.5-flash-lite__full__order.json"
+}

@@ -1,0 +1,5 @@
+collection,dataset,nodes,edges,csv_files,path,notes
+bnlearn,hepar2,70,123,5,bnlearn/hepar2,BN CPT samples generated from BIF.
+bnlearn,win95pts,76,112,5,bnlearn/win95pts,BN CPT samples generated from BIF.
+bnlearn,hailfinder,56,66,5,bnlearn/hailfinder,BN CPT samples generated from BIF.
+bnlearn,water,32,66,5,bnlearn/water,BN CPT samples generated from BIF.

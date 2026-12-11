@@ -1,0 +1,63 @@
+{
+  "collection": "bnlearn",
+  "dataset": "sachs",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:56.206277+00:00",
+  "prompt_hash": "86755136bb485ba2",
+  "ordered_nodes": [
+    "PIP2",
+    "Plcg",
+    "PKC",
+    "PIP3",
+    "PKA",
+    "Raf",
+    "Mek",
+    "Erk",
+    "P38",
+    "Jnk",
+    "Akt"
+  ],
+  "confidence": 0.62,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "PIP2",
+      "after": "PIP3",
+      "confidence": 0.9
+    },
+    {
+      "before": "Plcg",
+      "after": "PKC",
+      "confidence": 0.85
+    },
+    {
+      "before": "Raf",
+      "after": "Mek",
+      "confidence": 0.9
+    },
+    {
+      "before": "Mek",
+      "after": "Erk",
+      "confidence": 0.9
+    },
+    {
+      "before": "PIP3",
+      "after": "Akt",
+      "confidence": 0.88
+    }
+  ],
+  "rationale": "Using known signaling semantics, membrane lipids and upstream enzymes are placed before kinase cascades. PIP2/PIP3 and Plcg are upstream of PKC and Akt-related signaling, while Raf is upstream of Mek and Erk. Stress kinases P38 and Jnk are treated as downstream MAPK outputs, with PKA placed earlier as a modulatory kinase. Exact ordering among parallel branches is uncertain.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"PIP2\", \"Plcg\", \"PKC\", \"PIP3\", \"PKA\", \"Raf\", \"Mek\", \"Erk\", \"P38\", \"Jnk\", \"Akt\"],\n  \"confidence\": 0.62,\n  \"high_confidence_pairs\": [\n    {\"before\": \"PIP2\", \"after\": \"PIP3\", \"confidence\": 0.9},\n    {\"before\": \"Plcg\", \"after\": \"PKC\", \"confidence\": 0.85},\n    {\"before\": \"Raf\", \"after\": \"Mek\", \"confidence\": 0.9},\n    {\"before\": \"Mek\", \"after\": \"Erk\", \"confidence\": 0.9},\n    {\"before\": \"PIP3\", \"after\": \"Akt\", \"confidence\": 0.88}\n  ],\n  \"rationale\": \"Using known signaling semantics, membrane lipids and upstream enzymes are placed before kinase cascades. PIP2/PIP3 and Plcg are upstream of PKC and Akt-related signaling, while Raf is upstream of Mek and Erk. Stress kinases P38 and Jnk are treated as downstream MAPK outputs, with PKA placed earlier as a modulatory kinase. Exact ordering among parallel branches is uncertain.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.1173,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\sachs\\gpt-5.4-mini__masked_descriptions__order.json"
+}

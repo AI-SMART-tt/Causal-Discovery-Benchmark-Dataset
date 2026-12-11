@@ -1,0 +1,51 @@
+{
+  "collection": "bnlearn",
+  "dataset": "cancer",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:08.343183+00:00",
+  "prompt_hash": "e2be921c56a42de0",
+  "ordered_nodes": [
+    "Pollution",
+    "Smoker",
+    "Cancer",
+    "Xray",
+    "Dyspnoea"
+  ],
+  "confidence": 0.8,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Pollution",
+      "after": "Cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "Smoker",
+      "after": "Cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "Cancer",
+      "after": "Xray",
+      "confidence": 0.8
+    },
+    {
+      "before": "Cancer",
+      "after": "Dyspnoea",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Pollution and smoking are known causes of lung cancer. Cancer can lead to abnormal X-ray findings and dyspnoea (shortness of breath). Thus, causes precede effects.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Pollution\", \"Smoker\", \"Cancer\", \"Xray\", \"Dyspnoea\"],\n  \"confidence\": 0.8,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Pollution\", \"after\": \"Cancer\", \"confidence\": 0.9},\n    {\"before\": \"Smoker\", \"after\": \"Cancer\", \"confidence\": 0.9},\n    {\"before\": \"Cancer\", \"after\": \"Xray\", \"confidence\": 0.8},\n    {\"before\": \"Cancer\", \"after\": \"Dyspnoea\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Pollution and smoking are known causes of lung cancer. Cancer can lead to abnormal X-ray findings and dyspnoea (shortness of breath). Thus, causes precede effects.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.2763,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\cancer\\deepseek-v4-flash__full__order.json"
+}

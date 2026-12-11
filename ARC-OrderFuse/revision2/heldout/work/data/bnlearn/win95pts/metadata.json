@@ -1,0 +1,33 @@
+{
+  "name": "win95pts",
+  "collection": "bnlearn",
+  "title": "WIN95PTS",
+  "source": "https://www.bnlearn.com/bnrepository/win95pts/",
+  "source_repository": "https://www.bnlearn.com/bnrepository/",
+  "license_note": "bnlearn repository pages are licensed CC BY-SA; check individual data references.",
+  "context": "Printer troubleshooting in Windows 95.",
+  "reference": "Microsoft Research printer troubleshooting network (bnlearn repository).",
+  "node_count_repository": 0,
+  "arc_count_repository": 0,
+  "parameter_count_repository": 0,
+  "node_count_parsed": 76,
+  "edge_count_parsed": 112,
+  "sample_sizes": [
+    250,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "csv_generation": "Samples generated from the downloaded BIF CPTs with a fixed seed.",
+  "raw_checksums_sha256": {
+    "win95pts.bif": "14d2195e0c4613e0beb1f06e9199c8cd39a1154171a215c38b47c0fd773d0b36",
+    "win95pts.bif.gz": "a4987cf8c09d3aa034504b03ea3e5dc01c57ca20228e2bd79ec9a861c3aef684",
+    "win95pts.dsc": "20833e8410e79b145bc8f31d7c4d90c236a4d904318db4a160e522f4ebccd723",
+    "win95pts.dsc.gz": "7d3b41265d4b683ef1a869b77158efcc979cf3e3f1bb414ce81f5a2f7356be34",
+    "win95pts.net": "1e5bf684177b5b5db8a872227e588162d0feafd554565863671c0388a6dafbd4",
+    "win95pts.net.gz": "c28f838774615a28a8f814343d6559aa4546b6d3e4797abe08fd077317841604",
+    "win95pts.rda": "70ec835e6386c8543cdacd5fc439ea517ff421852440ee71e2f692cd2f5e01ab",
+    "win95pts.rds": "747016318970b57000067ebe0e8bec002087093088e1fde6c8d7967e42931a98"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "insurance_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:21.159597+00:00",
+  "prompt_hash": "b6719d1ab9935aa7",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "HomeBase",
+    "DrivQuality",
+    "DrivingSkill",
+    "RiskAversion",
+    "SeniorTrain",
+    "GoodStudent",
+    "CarValue",
+    "Theft",
+    "RuggedAuto",
+    "VehicleYear",
+    "MakeModel",
+    "AntiTheft",
+    "PropCost",
+    "Antilock",
+    "Airbag",
+    "Cushioning",
+    "Mileage",
+    "DrivHist",
+    "Accident",
+    "ThisCarDam",
+    "OtherCar",
+    "OtherCarCost",
+    "MedCost",
+    "ILiCost",
+    "ThisCarCost"
+  ],
+  "confidence": 0.18,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.78
+    },
+    {
+      "before": "Age",
+      "after": "RiskAversion",
+      "confidence": 0.76
+    },
+    {
+      "before": "SocioEcon",
+      "after": "CarValue",
+      "confidence": 0.73
+    },
+    {
+      "before": "VehicleYear",
+      "after": "AntiTheft",
+      "confidence": 0.84
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Theft",
+      "confidence": 0.7
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "OtherCar",
+      "confidence": 0.88
+    },
+    {
+      "before": "Accident",
+      "after": "MedCost",
+      "confidence": 0.87
+    },
+    {
+      "before": "ThisCarDam",
+      "after": "ThisCarCost",
+      "confidence": 0.86
+    },
+    {
+      "before": "OtherCar",
+      "after": "OtherCarCost",
+      "confidence": 0.85
+    }
+  ],
+  "rationale": "I used a semantic prior: demographic and driver traits come first, then vehicle attributes and safety features, then accident/theft events, and finally damage and cost outcomes. Some descriptions are shuffled or ambiguous, so this ordering is only plausible rather than ground truth. Confidence is low because several variable meanings appear mismatched to their labels.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"SocioEcon\",\n    \"HomeBase\",\n    \"DrivQuality\",\n    \"DrivingSkill\",\n    \"RiskAversion\",\n    \"SeniorTrain\",\n    \"GoodStudent\",\n    \"CarValue\",\n    \"Theft\",\n    \"RuggedAuto\",\n    \"VehicleYear\",\n    \"MakeModel\",\n    \"AntiTheft\",\n    \"PropCost\",\n    \"Antilock\",\n    \"Airbag\",\n    \"Cushioning\",\n    \"Mileage\",\n    \"DrivHist\",\n    \"SeniorTrain\",\n    \"DrivingSkill\",\n    \"Accident\",\n    \"Theft\",\n    \"ThisCarDam\",\n    \"OtherCar\",\n    \"OtherCarCost\",\n    \"MedCost\",\n    \"ILiCost\",\n    \"ThisCarCost\"\n  ],\n  \"confidence\": 0.18,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.78},\n    {\"before\": \"Age\", \"after\": \"RiskAversion\", \"confidence\": 0.76},\n    {\"before\": \"SocioEcon\", \"after\": \"CarValue\", \"confidence\": 0.73},\n    {\"before\": \"VehicleYear\", \"after\": \"AntiTheft\", \"confidence\": 0.84},\n    {\"before\": \"VehicleYear\", \"after\": \"Theft\", \"confidence\": 0.7},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"OtherCar\", \"confidence\": 0.88},\n    {\"before\": \"Accident\", \"after\": \"MedCost\", \"confidence\": 0.87},\n    {\"before\": \"ThisCarDam\", \"after\": \"ThisCarCost\", \"confidence\": 0.86},\n    {\"before\": \"OtherCar\", \"after\": \"OtherCarCost\", \"confidence\": 0.85}\n  ],\n  \"rationale\": \"I used a semantic prior: demographic and driver traits come first, then vehicle attributes and safety features, then accident/theft events, and finally damage and cost outcomes. Some descriptions are shuffled or ambiguous, so this ordering is only plausible rather than ground truth. Confidence is low because several variable meanings appear mismatched to their labels.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 5.5031,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\insurance_paper_repo\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

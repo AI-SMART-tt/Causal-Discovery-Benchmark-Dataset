@@ -1,0 +1,62 @@
+{
+  "collection": "bnlearn",
+  "dataset": "sachs",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "created_at": "2026-06-15T20:41:50.741147+00:00",
+  "prompt_hash": "46663c9d86aa8ec7",
+  "ordered_nodes": [
+    "PIP2",
+    "Plcg",
+    "PIP3",
+    "PKC",
+    "PKA",
+    "Raf",
+    "Mek",
+    "Akt",
+    "Erk",
+    "Jnk",
+    "P38"
+  ],
+  "confidence": 0.8,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "PIP2",
+      "after": "PIP3",
+      "confidence": 0.95
+    },
+    {
+      "before": "Raf",
+      "after": "Mek",
+      "confidence": 0.95
+    },
+    {
+      "before": "Mek",
+      "after": "Erk",
+      "confidence": 0.95
+    },
+    {
+      "before": "PIP3",
+      "after": "Akt",
+      "confidence": 0.9
+    },
+    {
+      "before": "Plcg",
+      "after": "PKC",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Order reflects known biological signaling cascades. It starts with membrane lipids (PIP2) and early enzymes (Plcg), leading to intermediate products (PIP3) and kinases (PKC, PKA, Raf). It then progresses through core pathways (Mek, Akt, Erk) and concludes with stress-activated kinases (Jnk, P38).",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"PIP2\",\n    \"Plcg\",\n    \"PIP3\",\n    \"PKC\",\n    \"PKA\",\n    \"Raf\",\n    \"Mek\",\n    \"Akt\",\n    \"Erk\",\n    \"Jnk\",\n    \"P38\"\n  ],\n  \"confidence\": 0.8,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"PIP2\",\n      \"after\": \"PIP3\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Raf\",\n      \"after\": \"Mek\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Mek\",\n      \"after\": \"Erk\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"PIP3\",\n      \"after\": \"Akt\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Plcg\",\n      \"after\": \"PKC\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"rationale\": \"Order reflects known biological signaling cascades. It starts with membrane lipids (PIP2) and early enzymes (Plcg), leading to intermediate products (PIP3) and kinases (PKC, PKA, Raf). It then progresses through core pathways (Mek, Akt, Erk) and concludes with stress-activated kinases (Jnk, P38).\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 13.9654,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\sachs\\gemini-2.5-flash__full__order.json"
+}

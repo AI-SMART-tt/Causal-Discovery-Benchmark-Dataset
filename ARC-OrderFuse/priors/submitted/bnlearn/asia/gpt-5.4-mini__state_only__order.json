@@ -1,0 +1,70 @@
+{
+  "collection": "bnlearn",
+  "dataset": "asia",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:22.158386+00:00",
+  "prompt_hash": "1f0c94080d5e1f89",
+  "ordered_nodes": [
+    "asia",
+    "smoke",
+    "tub",
+    "lung",
+    "bronc",
+    "either",
+    "xray",
+    "dysp"
+  ],
+  "confidence": 0.82,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "smoke",
+      "after": "lung",
+      "confidence": 0.98
+    },
+    {
+      "before": "smoke",
+      "after": "bronc",
+      "confidence": 0.96
+    },
+    {
+      "before": "tub",
+      "after": "either",
+      "confidence": 0.95
+    },
+    {
+      "before": "lung",
+      "after": "either",
+      "confidence": 0.95
+    },
+    {
+      "before": "either",
+      "after": "xray",
+      "confidence": 0.97
+    },
+    {
+      "before": "either",
+      "after": "dysp",
+      "confidence": 0.9
+    },
+    {
+      "before": "xray",
+      "after": "dysp",
+      "confidence": 0.88
+    }
+  ],
+  "rationale": "This ordering follows a plausible medical causal flow: background/behavioral exposures first, disease conditions next, combined diagnostic condition, then imaging and symptoms. 'asia' is a geographic/environmental risk factor for tuberculosis, 'smoke' precedes lung disease and bronchitis, and 'either' (TB or lung cancer) plausibly drives xray findings and dyspnea.",
+  "raw_response": "{\"ordered_nodes\":[\"asia\",\"smoke\",\"tub\",\"lung\",\"bronc\",\"either\",\"xray\",\"dysp\"],\"confidence\":0.82,\"high_confidence_pairs\":[{\"before\":\"smoke\",\"after\":\"lung\",\"confidence\":0.98},{\"before\":\"smoke\",\"after\":\"bronc\",\"confidence\":0.96},{\"before\":\"tub\",\"after\":\"either\",\"confidence\":0.95},{\"before\":\"lung\",\"after\":\"either\",\"confidence\":0.95},{\"before\":\"either\",\"after\":\"xray\",\"confidence\":0.97},{\"before\":\"either\",\"after\":\"dysp\",\"confidence\":0.9},{\"before\":\"xray\",\"after\":\"dysp\",\"confidence\":0.88}],\"rationale\":\"This ordering follows a plausible medical causal flow: background/behavioral exposures first, disease conditions next, combined diagnostic condition, then imaging and symptoms. 'asia' is a geographic/environmental risk factor for tuberculosis, 'smoke' precedes lung disease and bronchitis, and 'either' (TB or lung cancer) plausibly drives xray findings and dyspnea.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.9019,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\asia\\gpt-5.4-mini__state_only__order.json"
+}

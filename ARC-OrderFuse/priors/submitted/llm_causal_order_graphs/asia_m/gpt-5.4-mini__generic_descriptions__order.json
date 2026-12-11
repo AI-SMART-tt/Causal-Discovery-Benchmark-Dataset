@@ -1,0 +1,69 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "asia_m",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:03:50.920866+00:00",
+  "prompt_hash": "0dbd59bd5d0f25b2",
+  "ordered_nodes": [
+    "smoking",
+    "visit to Asia",
+    "tuberculosis",
+    "lung cancer",
+    "bronchitis",
+    "positive X-ray",
+    "dyspnoea"
+  ],
+  "confidence": 0.84,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "smoking",
+      "after": "bronchitis",
+      "confidence": 0.98
+    },
+    {
+      "before": "smoking",
+      "after": "lung cancer",
+      "confidence": 0.97
+    },
+    {
+      "before": "visit to Asia",
+      "after": "tuberculosis",
+      "confidence": 0.98
+    },
+    {
+      "before": "tuberculosis",
+      "after": "positive X-ray",
+      "confidence": 0.9
+    },
+    {
+      "before": "lung cancer",
+      "after": "positive X-ray",
+      "confidence": 0.83
+    },
+    {
+      "before": "bronchitis",
+      "after": "dyspnoea",
+      "confidence": 0.88
+    },
+    {
+      "before": "tuberculosis",
+      "after": "dyspnoea",
+      "confidence": 0.75
+    }
+  ],
+  "rationale": "Smoking and travel history are upstream exposures. Travel to Asia can raise tuberculosis risk. Smoking plausibly causes bronchitis and lung cancer. Tuberculosis and lung cancer can lead to positive X-ray findings, and respiratory diseases can produce dyspnoea as a downstream symptom.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"smoking\",\n    \"visit to Asia\",\n    \"tuberculosis\",\n    \"lung cancer\",\n    \"bronchitis\",\n    \"positive X-ray\",\n    \"dyspnoea\"\n  ],\n  \"confidence\": 0.84,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"smoking\",\n      \"after\": \"bronchitis\",\n      \"confidence\": 0.98\n    },\n    {\n      \"before\": \"smoking\",\n      \"after\": \"lung cancer\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"visit to Asia\",\n      \"after\": \"tuberculosis\",\n      \"confidence\": 0.98\n    },\n    {\n      \"before\": \"tuberculosis\",\n      \"after\": \"positive X-ray\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"lung cancer\",\n      \"after\": \"positive X-ray\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"bronchitis\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.88\n    },\n    {\n      \"before\": \"tuberculosis\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.75\n    }\n  ],\n  \"rationale\": \"Smoking and travel history are upstream exposures. Travel to Asia can raise tuberculosis risk. Smoking plausibly causes bronchitis and lung cancer. Tuberculosis and lung cancer can lead to positive X-ray findings, and respiratory diseases can produce dyspnoea as a downstream symptom.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.7448,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\asia_m\\gpt-5.4-mini__generic_descriptions__order.json"
+}

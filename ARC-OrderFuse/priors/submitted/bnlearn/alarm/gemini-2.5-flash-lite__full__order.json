@@ -1,0 +1,169 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:54:59.539064+00:00",
+  "prompt_hash": "edc1b6db9bc15b3b",
+  "ordered_nodes": [
+    "ANAPHYLAXIS",
+    "INSUFFANESTH",
+    "HYPOVOLEMIA",
+    "PULMEMBOLUS",
+    "CATECHOL",
+    "HISTORY",
+    "INTUBATION",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "MINVOLSET",
+    "FIO2",
+    "VENTMACH",
+    "VENTTUBE",
+    "VENTLUNG",
+    "VENTALV",
+    "MINVOL",
+    "PRESS",
+    "EXPCO2",
+    "LVFAILURE",
+    "LVEDVOLUME",
+    "STROKEVOLUME",
+    "CO",
+    "HRBP",
+    "HR",
+    "HREKG",
+    "HRSAT",
+    "TPR",
+    "BP",
+    "CVP",
+    "PCWP",
+    "PAP",
+    "SAO2",
+    "PVSAT",
+    "ARTCO2",
+    "ERRLOWOUTPUT",
+    "ERRCAUTER",
+    "SHUNT"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "ANAPHYLAXIS",
+      "after": "BP",
+      "confidence": 0.8
+    },
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.8
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "STROKEVOLUME",
+      "confidence": 0.9
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.9
+    },
+    {
+      "before": "HR",
+      "after": "CO",
+      "confidence": 0.8
+    },
+    {
+      "before": "BP",
+      "after": "CVP",
+      "confidence": 0.7
+    },
+    {
+      "before": "BP",
+      "after": "PCWP",
+      "confidence": 0.7
+    },
+    {
+      "before": "BP",
+      "after": "PAP",
+      "confidence": 0.7
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.8
+    },
+    {
+      "before": "VENTMACH",
+      "after": "VENTTUBE",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTTUBE",
+      "after": "VENTLUNG",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTLUNG",
+      "after": "VENTALV",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTALV",
+      "after": "PRESS",
+      "confidence": 0.9
+    },
+    {
+      "before": "PRESS",
+      "after": "EXPCO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "SAO2",
+      "after": "PVSAT",
+      "confidence": 0.8
+    },
+    {
+      "before": "SAO2",
+      "after": "ARTCO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "DISCONNECT",
+      "after": "VENTTUBE",
+      "confidence": 0.8
+    },
+    {
+      "before": "KINKEDTUBE",
+      "after": "VENTTUBE",
+      "confidence": 0.8
+    },
+    {
+      "before": "INTUBATION",
+      "after": "VENTTUBE",
+      "confidence": 0.8
+    },
+    {
+      "before": "MINVOLSET",
+      "after": "MINVOL",
+      "confidence": 0.9
+    },
+    {
+      "before": "FIO2",
+      "after": "SAO2",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "This order reflects a plausible physiological flow. Systemic conditions (anaphylaxis, hypovolemia) and interventions (anesthesia, ventilation) precede physiological states (LV failure, CO) and measurements (BP, HR, CO2). Ventilation settings and issues are grouped, as are cardiovascular parameters and gas exchange measurements.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"ANAPHYLAXIS\",\n    \"INSUFFANESTH\",\n    \"HYPOVOLEMIA\",\n    \"PULMEMBOLUS\",\n    \"CATECHOL\",\n    \"HISTORY\",\n    \"INTUBATION\",\n    \"KINKEDTUBE\",\n    \"DISCONNECT\",\n    \"MINVOLSET\",\n    \"FIO2\",\n    \"VENTMACH\",\n    \"VENTTUBE\",\n    \"VENTLUNG\",\n    \"VENTALV\",\n    \"MINVOL\",\n    \"PRESS\",\n    \"EXPCO2\",\n    \"LVFAILURE\",\n    \"LVEDVOLUME\",\n    \"STROKEVOLUME\",\n    \"CO\",\n    \"HRBP\",\n    \"HR\",\n    \"HREKG\",\n    \"HRSAT\",\n    \"TPR\",\n    \"BP\",\n    \"CVP\",\n    \"PCWP\",\n    \"PAP\",\n    \"SAO2\",\n    \"PVSAT\",\n    \"ARTCO2\",\n    \"ERRLOWOUTPUT\",\n    \"ERRCAUTER\",\n    \"SHUNT\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"ANAPHYLAXIS\", \"after\": \"BP\", \"confidence\": 0.8},\n    {\"before\": \"HYPOVOLEMIA\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.8},\n    {\"before\": \"LVFAILURE\", \"after\": \"STROKEVOLUME\", \"confidence\": 0.9},\n    {\"before\": \"STROKEVOLUME\", \"after\": \"CO\", \"confidence\": 0.9},\n    {\"before\": \"HR\", \"after\": \"CO\", \"confidence\": 0.8},\n    {\"before\": \"BP\", \"after\": \"CVP\", \"confidence\": 0.7},\n    {\"before\": \"BP\", \"after\": \"PCWP\", \"confidence\": 0.7},\n    {\"before\": \"BP\", \"after\": \"PAP\", \"confidence\": 0.7},\n    {\"before\": \"CO\", \"after\": \"BP\", \"confidence\": 0.8},\n    {\"before\": \"VENTMACH\", \"after\": \"VENTTUBE\", \"confidence\": 0.9},\n    {\"before\": \"VENTTUBE\", \"after\": \"VENTLUNG\", \"confidence\": 0.9},\n    {\"before\": \"VENTLUNG\", \"after\": \"VENTALV\", \"confidence\": 0.9},\n    {\"before\": \"VENTALV\", \"after\": \"PRESS\", \"confidence\": 0.9},\n    {\"before\": \"PRESS\", \"after\": \"EXPCO2\", \"confidence\": 0.8},\n    {\"before\": \"SAO2\", \"after\": \"PVSAT\", \"confidence\": 0.8},\n    {\"before\": \"SAO2\", \"after\": \"ARTCO2\", \"confidence\": 0.8},\n    {\"before\": \"DISCONNECT\", \"after\": \"VENTTUBE\", \"confidence\": 0.8},\n    {\"before\": \"KINKEDTUBE\", \"after\": \"VENTTUBE\", \"confidence\": 0.8},\n    {\"before\": \"INTUBATION\", \"after\": \"VENTTUBE\", \"confidence\": 0.8},\n    {\"before\": \"MINVOLSET\", \"after\": \"MINVOL\", \"confidence\": 0.9},\n    {\"before\": \"FIO2\", \"after\": \"SAO2\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"This order reflects a plausible physiological flow. Systemic conditions (anaphylaxis, hypovolemia) and interventions (anesthesia, ventilation) precede physiological states (LV failure, CO) and measurements (BP, HR, CO2). Ventilation settings and issues are grouped, as are cardiovascular parameters and gas exchange measurements.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.7409,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\gemini-2.5-flash-lite__full__order.json"
+}

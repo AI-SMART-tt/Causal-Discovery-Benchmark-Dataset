@@ -1,0 +1,114 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:09.606338+00:00",
+  "prompt_hash": "3854a4c090ea279b",
+  "ordered_nodes": [
+    "FIO2",
+    "MINVOLSET",
+    "HISTORY",
+    "HYPOVOLEMIA",
+    "LVFAILURE",
+    "PULMEMBOLUS",
+    "INSUFFANESTH",
+    "ANAPHYLAXIS",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "ERRCAUTER",
+    "ERRLOWOUTPUT",
+    "INTUBATION",
+    "VENTMACH",
+    "PRESS",
+    "VENTTUBE",
+    "MINVOL",
+    "VENTLUNG",
+    "VENTALV",
+    "SHUNT",
+    "PVSAT",
+    "EXPCO2",
+    "SAO2",
+    "ARTCO2",
+    "PAP",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME",
+    "STROKEVOLUME",
+    "TPR",
+    "CATECHOL",
+    "CO",
+    "HR",
+    "BP",
+    "HRSAT",
+    "HREKG",
+    "HRBP"
+  ],
+  "confidence": 0.72,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.98
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "LVEDVOLUME",
+      "confidence": 0.95
+    },
+    {
+      "before": "LVEDVOLUME",
+      "after": "STROKEVOLUME",
+      "confidence": 0.9
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.96
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.93
+    },
+    {
+      "before": "PULMEMBOLUS",
+      "after": "PAP",
+      "confidence": 0.9
+    },
+    {
+      "before": "SHUNT",
+      "after": "SAO2",
+      "confidence": 0.94
+    },
+    {
+      "before": "VENTMACH",
+      "after": "VENTTUBE",
+      "confidence": 0.88
+    },
+    {
+      "before": "VENTTUBE",
+      "after": "VENTLUNG",
+      "confidence": 0.88
+    },
+    {
+      "before": "VENTLUNG",
+      "after": "VENTALV",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Early nodes are patient conditions, equipment settings, and anesthesia/ventilation faults; these affect lung volumes, gas exchange, and hemodynamics. Intermediate physiologic states (pressures, volumes, shunt, CO) precede measured vitals and alarm-like outputs. History and sensor/measurement variables are placed upstream of derived indicators. This is a plausible semantic order, not a ground-truth causal graph.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"FIO2\", \"MINVOLSET\", \"HISTORY\", \"HYPOVOLEMIA\", \"LVFAILURE\", \"PULMEMBOLUS\", \"INSUFFANESTH\", \"ANAPHYLAXIS\", \"KINKEDTUBE\", \"DISCONNECT\", \"ERRCAUTER\", \"ERRLOWOUTPUT\", \"INTUBATION\", \"VENTMACH\", \"PRESS\", \"VENTTUBE\", \"MINVOL\", \"VENTLUNG\", \"VENTALV\", \"SHUNT\", \"PVSAT\", \"EXPCO2\", \"SAO2\", \"ARTCO2\", \"PAP\", \"CVP\", \"PCWP\", \"LVEDVOLUME\", \"STROKEVOLUME\", \"TPR\", \"CATECHOL\", \"CO\", \"HR\", \"BP\", \"HRSAT\", \"HREKG\", \"HRBP\"],\n  \"confidence\": 0.72,\n  \"high_confidence_pairs\": [\n    {\"before\": \"HYPOVOLEMIA\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.98},\n    {\"before\": \"LVFAILURE\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.95},\n    {\"before\": \"LVEDVOLUME\", \"after\": \"STROKEVOLUME\", \"confidence\": 0.9},\n    {\"before\": \"STROKEVOLUME\", \"after\": \"CO\", \"confidence\": 0.96},\n    {\"before\": \"CO\", \"after\": \"BP\", \"confidence\": 0.93},\n    {\"before\": \"PULMEMBOLUS\", \"after\": \"PAP\", \"confidence\": 0.9},\n    {\"before\": \"SHUNT\", \"after\": \"SAO2\", \"confidence\": 0.94},\n    {\"before\": \"VENTMACH\", \"after\": \"VENTTUBE\", \"confidence\": 0.88},\n    {\"before\": \"VENTTUBE\", \"after\": \"VENTLUNG\", \"confidence\": 0.88},\n    {\"before\": \"VENTLUNG\", \"after\": \"VENTALV\", \"confidence\": 0.9}\n  ],\n  \"rationale\": \"Early nodes are patient conditions, equipment settings, and anesthesia/ventilation faults; these affect lung volumes, gas exchange, and hemodynamics. Intermediate physiologic states (pressures, volumes, shunt, CO) precede measured vitals and alarm-like outputs. History and sensor/measurement variables are placed upstream of derived indicators. This is a plausible semantic order, not a ground-truth causal graph.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.562,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\gpt-5.4-mini__masked_descriptions__order.json"
+}

@@ -1,0 +1,123 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "neuropathic_observable_c6c7",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:49.992211+00:00",
+  "prompt_hash": "fe8e854758321ced",
+  "ordered_nodes": [
+    "DLS C6-C7",
+    "L C7",
+    "R C7",
+    "L Neck problems",
+    "neck pain",
+    "R neck",
+    "L Shoulder problems",
+    "R Shoulder problems",
+    "L Shoulder trouble",
+    "R Shoulder trouble",
+    "L Elbow problems",
+    "R Elbow trouble",
+    "L Arm",
+    "L bend of arm problems",
+    "R Armband",
+    "R bend of arm discomfort",
+    "L Medial elbow problems",
+    "R Medial elbow problems",
+    "L lower arm disorders",
+    "R lower arm disorders",
+    "L Wrist problems",
+    "R Wrist problems",
+    "L Hand problems",
+    "R Hand problems",
+    "L Finger trouble",
+    "R Finger trouble"
+  ],
+  "confidence": 0.41,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "DLS C6-C7",
+      "after": "L C7",
+      "confidence": 0.8
+    },
+    {
+      "before": "DLS C6-C7",
+      "after": "R C7",
+      "confidence": 0.8
+    },
+    {
+      "before": "L C7",
+      "after": "L Neck problems",
+      "confidence": 0.7
+    },
+    {
+      "before": "R C7",
+      "after": "R neck",
+      "confidence": 0.7
+    },
+    {
+      "before": "L Neck problems",
+      "after": "L Shoulder problems",
+      "confidence": 0.62
+    },
+    {
+      "before": "R Shoulder problems",
+      "after": "R Shoulder trouble",
+      "confidence": 0.75
+    },
+    {
+      "before": "L Elbow problems",
+      "after": "L lower arm disorders",
+      "confidence": 0.64
+    },
+    {
+      "before": "R Elbow trouble",
+      "after": "R lower arm disorders",
+      "confidence": 0.64
+    },
+    {
+      "before": "L lower arm disorders",
+      "after": "L Wrist problems",
+      "confidence": 0.66
+    },
+    {
+      "before": "R lower arm disorders",
+      "after": "R Wrist problems",
+      "confidence": 0.66
+    },
+    {
+      "before": "L Wrist problems",
+      "after": "L Hand problems",
+      "confidence": 0.68
+    },
+    {
+      "before": "R Wrist problems",
+      "after": "R Hand problems",
+      "confidence": 0.68
+    },
+    {
+      "before": "L Hand problems",
+      "after": "L Finger trouble",
+      "confidence": 0.72
+    },
+    {
+      "before": "R Hand problems",
+      "after": "R Finger trouble",
+      "confidence": 0.72
+    }
+  ],
+  "rationale": "Prioritize spinal/root level conditions first, then side-specific neck and proximal upper-limb symptoms, followed by elbow/forearm/wrist/hand/finger manifestations. When duplicate labels exist, place the more generic/problem terms before more specific trouble/discomfort terms as downstream symptom reports.",
+  "raw_response": "{\"ordered_nodes\":[\"DLS C6-C7\",\"L C7\",\"R C7\",\"L Neck problems\",\"neck pain\",\"R neck\",\"L Shoulder problems\",\"R Shoulder problems\",\"L Shoulder trouble\",\"R Shoulder trouble\",\"L Elbow problems\",\"R Elbow trouble\",\"L Arm\",\"L bend of arm problems\",\"R Armband\",\"R bend of arm discomfort\",\"L Medial elbow problems\",\"R Medial elbow problems\",\"L lower arm disorders\",\"R lower arm disorders\",\"L Wrist problems\",\"R Wrist problems\",\"L Hand problems\",\"R Hand problems\",\"L Finger trouble\",\"R Finger trouble\"],\"confidence\":0.41,\"high_confidence_pairs\":[{\"before\":\"DLS C6-C7\",\"after\":\"L C7\",\"confidence\":0.8},{\"before\":\"DLS C6-C7\",\"after\":\"R C7\",\"confidence\":0.8},{\"before\":\"L C7\",\"after\":\"L Neck problems\",\"confidence\":0.7},{\"before\":\"R C7\",\"after\":\"R neck\",\"confidence\":0.7},{\"before\":\"L Neck problems\",\"after\":\"L Shoulder problems\",\"confidence\":0.62},{\"before\":\"R Shoulder problems\",\"after\":\"R Shoulder trouble\",\"confidence\":0.75},{\"before\":\"L Elbow problems\",\"after\":\"L lower arm disorders\",\"confidence\":0.64},{\"before\":\"R Elbow trouble\",\"after\":\"R lower arm disorders\",\"confidence\":0.64},{\"before\":\"L lower arm disorders\",\"after\":\"L Wrist problems\",\"confidence\":0.66},{\"before\":\"R lower arm disorders\",\"after\":\"R Wrist problems\",\"confidence\":0.66},{\"before\":\"L Wrist problems\",\"after\":\"L Hand problems\",\"confidence\":0.68},{\"before\":\"R Wrist problems\",\"after\":\"R Hand problems\",\"confidence\":0.68},{\"before\":\"L Hand problems\",\"after\":\"L Finger trouble\",\"confidence\":0.72},{\"before\":\"R Hand problems\",\"after\":\"R Finger trouble\",\"confidence\":0.72}],\"rationale\":\"Prioritize spinal/root level conditions first, then side-specific neck and proximal upper-limb symptoms, followed by elbow/forearm/wrist/hand/finger manifestations. When duplicate labels exist, place the more generic/problem terms before more specific trouble/discomfort terms as downstream symptom reports.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.8286,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\neuropathic_observable_c6c7\\gpt-5.4-mini__masked_descriptions__order.json"
+}

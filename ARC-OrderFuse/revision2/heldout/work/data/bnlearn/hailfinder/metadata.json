@@ -1,0 +1,33 @@
+{
+  "name": "hailfinder",
+  "collection": "bnlearn",
+  "title": "HAILFINDER",
+  "source": "https://www.bnlearn.com/bnrepository/hailfinder/",
+  "source_repository": "https://www.bnlearn.com/bnrepository/",
+  "license_note": "bnlearn repository pages are licensed CC BY-SA; check individual data references.",
+  "context": "Forecasting severe summer hail in northeastern Colorado.",
+  "reference": "B. Abramson et al., Hailfinder: A Bayesian system for forecasting severe weather, 1996.",
+  "node_count_repository": 0,
+  "arc_count_repository": 0,
+  "parameter_count_repository": 0,
+  "node_count_parsed": 56,
+  "edge_count_parsed": 66,
+  "sample_sizes": [
+    250,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "csv_generation": "Samples generated from the downloaded BIF CPTs with a fixed seed.",
+  "raw_checksums_sha256": {
+    "hailfinder.bif": "cf09960af33dd643771c61e23a89c7815448047f335ffa9ba7d57359bc755548",
+    "hailfinder.bif.gz": "efa122a88c4b550569ec821c7879bed9007f2b1e012e1ea52ea26069c7f26099",
+    "hailfinder.dsc": "95c9e56f7bf3247670e7ae9155cd79e398e4cae4db572f419d6f2b9d47721416",
+    "hailfinder.dsc.gz": "b2153bed6959c84e3d8d6a98df16d942ee6d8dcd7c70e0c5f2f753f7206e38d1",
+    "hailfinder.net": "9766ac238807c987215bce8037b3a9f5a59e2f6d9970a22f37eecf24930d7141",
+    "hailfinder.net.gz": "59d8b0a70b2f2d69e4ab1a427988fd4e838e1d705c35cd4d444cbffaad27cff7",
+    "hailfinder.rda": "add42df9ce0a44e2fbb15e773075625d1e3268ec8ab56ea0df27dbdbabb8afbd",
+    "hailfinder.rds": "602fd3da583a1f8189666d6dd0d895ff66a3e4e4ba4f240941335111514413a3"
+  }
+}

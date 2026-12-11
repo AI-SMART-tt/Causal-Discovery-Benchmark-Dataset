@@ -1,0 +1,134 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:34.006619+00:00",
+  "prompt_hash": "c3d9debc22562f91",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "RiskAversion",
+    "DrivingSkill",
+    "GoodStudent",
+    "SeniorTrain",
+    "DrivHist",
+    "HomeBase",
+    "Mileage",
+    "VehicleYear",
+    "MakeModel",
+    "CarValue",
+    "RuggedAuto",
+    "AntiTheft",
+    "Airbag",
+    "Antilock",
+    "Cushioning",
+    "Accident",
+    "Theft",
+    "OtherCar",
+    "OtherCarCost",
+    "DrivQuality",
+    "PropCost",
+    "MedCost",
+    "ILiCost",
+    "ThisCarDam",
+    "ThisCarCost"
+  ],
+  "confidence": 0.39,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "GoodStudent",
+      "confidence": 0.92
+    },
+    {
+      "before": "Age",
+      "after": "SeniorTrain",
+      "confidence": 0.9
+    },
+    {
+      "before": "SocioEcon",
+      "after": "CarValue",
+      "confidence": 0.78
+    },
+    {
+      "before": "RiskAversion",
+      "after": "Accident",
+      "confidence": 0.76
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "Accident",
+      "confidence": 0.85
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Airbag",
+      "confidence": 0.83
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Antilock",
+      "confidence": 0.8
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Cushioning",
+      "confidence": 0.79
+    },
+    {
+      "before": "VehicleYear",
+      "after": "ThisCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "CarValue",
+      "after": "Theft",
+      "confidence": 0.81
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.84
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.93
+    },
+    {
+      "before": "Accident",
+      "after": "DrivHist",
+      "confidence": 0.88
+    },
+    {
+      "before": "AntiTheft",
+      "after": "Theft",
+      "confidence": 0.9
+    },
+    {
+      "before": "Airbag",
+      "after": "MedCost",
+      "confidence": 0.74
+    },
+    {
+      "before": "Antilock",
+      "after": "Accident",
+      "confidence": 0.68
+    }
+  ],
+  "rationale": "Early nodes are demographic/behavioral traits and vehicle/home context; these precede choices like vehicle type and safety equipment, which in turn affect accident, theft, damage, and insurance cost outcomes. I placed uncertain variables in a plausible upstream-to-downstream sequence without claiming ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"SocioEcon\",\n    \"RiskAversion\",\n    \"DrivingSkill\",\n    \"GoodStudent\",\n    \"SeniorTrain\",\n    \"DrivHist\",\n    \"HomeBase\",\n    \"Mileage\",\n    \"VehicleYear\",\n    \"MakeModel\",\n    \"CarValue\",\n    \"RuggedAuto\",\n    \"AntiTheft\",\n    \"Airbag\",\n    \"Antilock\",\n    \"Cushioning\",\n    \"Accident\",\n    \"Theft\",\n    \"OtherCar\",\n    \"OtherCarCost\",\n    \"DrivQuality\",\n    \"DrivHist\",\n    \"SeniorTrain\",\n    \"PropCost\",\n    \"MedCost\",\n    \"ILiCost\",\n    \"ThisCarDam\",\n    \"ThisCarCost\"\n  ],\n  \"confidence\": 0.39,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"GoodStudent\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"SeniorTrain\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"SocioEcon\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"RiskAversion\",\n      \"after\": \"Accident\",\n      \"confidence\": 0.76\n    },\n    {\n      \"before\": \"DrivingSkill\",\n      \"after\": \"Accident\",\n      \"confidence\": 0.85\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"Airbag\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"Antilock\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"Cushioning\",\n      \"confidence\": 0.79\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"ThisCarCost\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"CarValue\",\n      \"after\": \"Theft\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"CarValue\",\n      \"after\": \"ThisCarCost\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ThisCarDam\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"DrivHist\",\n      \"confidence\": 0.88\n    },\n    {\n      \"before\": \"AntiTheft\",\n      \"after\": \"Theft\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Airbag\",\n      \"after\": \"MedCost\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"Antilock\",\n      \"after\": \"Accident\",\n      \"confidence\": 0.68\n    }\n  ],\n  \"rationale\": \"Early nodes are demographic/behavioral traits and vehicle/home context; these precede choices like vehicle type and safety equipment, which in turn affect accident, theft, damage, and insurance cost outcomes. I placed uncertain variables in a plausible upstream-to-downstream sequence without claiming ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 5.0645,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\gpt-5.4-mini__names_only__order.json"
+}

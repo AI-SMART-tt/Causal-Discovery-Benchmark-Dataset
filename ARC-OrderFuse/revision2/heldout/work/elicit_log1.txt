@@ -1,0 +1,79 @@
+﻿openai key found: True
+[ok] gpt      hepar2                       blind_full   perm0 -> 0.691057
+[ok] gpt      hepar2                       blind_full   perm1 -> 0.707317
+[ok] gpt      hepar2                       blind_full   perm2 -> 0.764228
+[ok] gpt      hepar2                       blind_full   perm3 -> 0.788618
+[ok] gpt      hepar2                       blind_full   perm4 -> 0.861789
+[ok] gpt      hepar2                       blind_names  perm0 -> 0.674797
+[ok] gpt      hepar2                       blind_names  perm1 -> 0.406504
+[ok] gpt      hepar2                       blind_names  perm2 -> 0.756098
+[ok] gpt      hepar2                       blind_names  perm3 -> 0.626016
+[ok] gpt      hepar2                       blind_names  perm4 -> 0.821138
+[ok] gpt      hepar2                       anon_full    perm0 -> 0.479675
+[ok] gpt      hepar2                       anon_full    perm1 -> 0.520325
+[ok] gpt      hepar2                       anon_full    perm2 -> 0.626016
+[ok] gpt      hepar2                       anon_full    perm3 -> 0.739837
+[ok] gpt      hepar2                       anon_full    perm4 -> 0.780488
+[ok] gpt      hepar2                       named_full   perm0 -> 0.333333
+[ok] gpt      hepar2                       probe        perm0 -> True
+[ok] gpt      win95pts                     blind_full   perm0 -> 0.678571
+[ok] gpt      win95pts                     blind_full   perm1 -> 0.651786
+[ok] gpt      win95pts                     blind_full   perm2 -> 0.696429
+[ok] gpt      win95pts                     blind_full   perm3 -> 0.625
+[ok] gpt      win95pts                     blind_full   perm4 -> 0.758929
+[ok] gpt      win95pts                     blind_names  perm0 -> 0.6875
+[ok] gpt      win95pts                     blind_names  perm1 -> 0.473214
+[ok] gpt      win95pts                     blind_names  perm2 -> 0.6875
+[ok] gpt      win95pts                     blind_names  perm3 -> 0.732143
+[ok] gpt      win95pts                     blind_names  perm4 -> 0.723214
+[ok] gpt      win95pts                     anon_full    perm0 -> 0.607143
+[ok] gpt      win95pts                     anon_full    perm1 -> 0.508929
+[ok] gpt      win95pts                     anon_full    perm2 -> 0.660714
+[ok] gpt      win95pts                     anon_full    perm3 -> 0.821429
+[ok] gpt      win95pts                     anon_full    perm4 -> 0.732143
+[ok] gpt      win95pts                     named_full   perm0 -> 0.678571
+[ok] gpt      win95pts                     probe        perm0 -> False
+[ok] gpt      hailfinder                   blind_full   perm0 -> 0.727273
+[ok] gpt      hailfinder                   blind_full   perm1 -> 0.636364
+[ok] gpt      hailfinder                   blind_full   perm2 -> 0.666667
+[ok] gpt      hailfinder                   blind_full   perm3 -> 0.712121
+[ok] gpt      hailfinder                   blind_full   perm4 -> 0.712121
+[ok] gpt      hailfinder                   blind_names  perm0 -> 0.590909
+[ok] gpt      hailfinder                   blind_names  perm1 -> 0.666667
+[ok] gpt      hailfinder                   blind_names  perm2 -> 0.636364
+[ok] gpt      hailfinder                   blind_names  perm3 -> 0.606061
+[ok] gpt      hailfinder                   blind_names  perm4 -> 0.621212
+[ok] gpt      hailfinder                   anon_full    perm0 -> 0.69697
+[ok] gpt      hailfinder                   anon_full    perm1 -> 0.621212
+[ok] gpt      hailfinder                   anon_full    perm2 -> 0.666667
+[ok] gpt      hailfinder                   anon_full    perm3 -> 0.636364
+[ok] gpt      hailfinder                   anon_full    perm4 -> 0.666667
+[ok] gpt      hailfinder                   named_full   perm0 -> 0.666667
+[ok] gpt      hailfinder                   probe        perm0 -> True
+[ok] gpt      water                        blind_full   perm0 -> 0.727273
+[ok] gpt      water                        blind_full   perm1 -> 0.727273
+[ok] gpt      water                        blind_full   perm2 -> 0.590909
+[ok] gpt      water                        blind_full   perm3 -> 0.590909
+[ok] gpt      water                        blind_full   perm4 -> 0.772727
+[ok] gpt      water                        blind_names  perm0 -> 0.681818
+[ok] gpt      water                        blind_names  perm1 -> 1.0
+[ok] gpt      water                        blind_names  perm2 -> 1.0
+[ok] gpt      water                        blind_names  perm3 -> 1.0
+[ok] gpt      water                        blind_names  perm4 -> 1.0
+[ok] gpt      water                        anon_full    perm0 -> 0.681818
+[ok] gpt      water                        anon_full    perm1 -> 0.848485
+[ok] gpt      water                        anon_full    perm2 -> 0.681818
+[ok] gpt      water                        anon_full    perm3 -> 0.651515
+[ok] gpt      water                        anon_full    perm4 -> 0.636364
+[ok] gpt      water                        named_full   perm0 -> 0.727273
+[ok] gpt      water                        probe        perm0 -> False
+
+Mean direct-edge order accuracy (model | collection | mode | n | mean)
+  gpt-5.4-mini             bnlearn                    anon_full     20  0.663
+  gpt-5.4-mini             bnlearn                    blind_full    20  0.704
+  gpt-5.4-mini             bnlearn                    blind_names   20  0.720
+  gpt-5.4-mini             bnlearn                    named_full     4  0.601
+
+Probe: recognized 2/4 graphs
+
+Finished with 0 failed calls.

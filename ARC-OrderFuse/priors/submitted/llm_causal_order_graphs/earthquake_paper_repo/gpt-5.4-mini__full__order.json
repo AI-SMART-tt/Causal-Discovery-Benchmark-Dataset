@@ -1,0 +1,52 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "earthquake_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:49.616355+00:00",
+  "prompt_hash": "9e8fe10fb16ae53f",
+  "ordered_nodes": [
+    "Burglary",
+    "Earthquake",
+    "Alarm",
+    "JohnCalls",
+    "Marycalls"
+  ],
+  "confidence": 0.92,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Burglary",
+      "after": "Alarm",
+      "confidence": 0.98
+    },
+    {
+      "before": "Earthquake",
+      "after": "Alarm",
+      "confidence": 0.98
+    },
+    {
+      "before": "Alarm",
+      "after": "JohnCalls",
+      "confidence": 0.97
+    },
+    {
+      "before": "Alarm",
+      "after": "Marycalls",
+      "confidence": 0.97
+    }
+  ],
+  "rationale": "Burglary and earthquake are upstream events that can trigger the home alarm. The alarm is then observed by neighbors, leading to calls from John and Mary. Burglary and earthquake are placed first as alternative causes rather than asserting a fixed order between them.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Burglary\", \"Earthquake\", \"Alarm\", \"JohnCalls\", \"Marycalls\"],\n  \"confidence\": 0.92,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Burglary\", \"after\": \"Alarm\", \"confidence\": 0.98},\n    {\"before\": \"Earthquake\", \"after\": \"Alarm\", \"confidence\": 0.98},\n    {\"before\": \"Alarm\", \"after\": \"JohnCalls\", \"confidence\": 0.97},\n    {\"before\": \"Alarm\", \"after\": \"Marycalls\", \"confidence\": 0.97}\n  ],\n  \"rationale\": \"Burglary and earthquake are upstream events that can trigger the home alarm. The alarm is then observed by neighbors, leading to calls from John and Mary. Burglary and earthquake are placed first as alternative causes rather than asserting a fixed order between them.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.7055,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\earthquake_paper_repo\\gpt-5.4-mini__full__order.json"
+}

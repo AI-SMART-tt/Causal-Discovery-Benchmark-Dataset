@@ -1,0 +1,52 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "earthquake_paper_repo",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:55:38.840727+00:00",
+  "prompt_hash": "9e8fe10fb16ae53f",
+  "ordered_nodes": [
+    "Earthquake",
+    "Burglary",
+    "Alarm",
+    "JohnCalls",
+    "Marycalls"
+  ],
+  "confidence": 0.8,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Earthquake",
+      "after": "Alarm",
+      "confidence": 0.9
+    },
+    {
+      "before": "Burglary",
+      "after": "Alarm",
+      "confidence": 0.9
+    },
+    {
+      "before": "Alarm",
+      "after": "JohnCalls",
+      "confidence": 0.8
+    },
+    {
+      "before": "Alarm",
+      "after": "Marycalls",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Earthquakes and burglaries can independently trigger alarms. The alarm sounding is a direct cause for neighbors calling. The order of JohnCalls and Marycalls is less certain, but they are both downstream from the alarm.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Earthquake\",\n    \"Burglary\",\n    \"Alarm\",\n    \"JohnCalls\",\n    \"Marycalls\"\n  ],\n  \"confidence\": 0.8,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Earthquake\",\n      \"after\": \"Alarm\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Burglary\",\n      \"after\": \"Alarm\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Alarm\",\n      \"after\": \"JohnCalls\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Alarm\",\n      \"after\": \"Marycalls\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"rationale\": \"Earthquakes and burglaries can independently trigger alarms. The alarm sounding is a direct cause for neighbors calling. The order of JohnCalls and Marycalls is less certain, but they are both downstream from the alarm.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 0.9765,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\earthquake_paper_repo\\gemini-2.5-flash-lite__full__order.json"
+}

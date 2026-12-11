@@ -1,0 +1,114 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:52.341331+00:00",
+  "prompt_hash": "cf3db4fb58215f86",
+  "ordered_nodes": [
+    "MINVOLSET",
+    "FIO2",
+    "INTUBATION",
+    "PULMEMBOLUS",
+    "ANAPHYLAXIS",
+    "INSUFFANESTH",
+    "HYPOVOLEMIA",
+    "LVFAILURE",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "VENTMACH",
+    "VENTTUBE",
+    "SHUNT",
+    "CATECHOL",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME",
+    "TPR",
+    "PAP",
+    "VENTLUNG",
+    "VENTALV",
+    "MINVOL",
+    "EXPCO2",
+    "ARTCO2",
+    "PVSAT",
+    "SAO2",
+    "CO",
+    "STROKEVOLUME",
+    "HR",
+    "HREKG",
+    "HRBP",
+    "HRSAT",
+    "BP",
+    "PRESS",
+    "ERRCAUTER",
+    "ERRLOWOUTPUT",
+    "HISTORY"
+  ],
+  "confidence": 0.14,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.95
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "LVEDVOLUME",
+      "confidence": 0.93
+    },
+    {
+      "before": "VENTMACH",
+      "after": "VENTTUBE",
+      "confidence": 0.9
+    },
+    {
+      "before": "DISCONNECT",
+      "after": "VENTALV",
+      "confidence": 0.9
+    },
+    {
+      "before": "INTUBATION",
+      "after": "ARTCO2",
+      "confidence": 0.88
+    },
+    {
+      "before": "PULMEMBOLUS",
+      "after": "PAP",
+      "confidence": 0.9
+    },
+    {
+      "before": "SHUNT",
+      "after": "PVSAT",
+      "confidence": 0.85
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.9
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.9
+    },
+    {
+      "before": "CATECHOL",
+      "after": "HR",
+      "confidence": 0.86
+    }
+  ],
+  "rationale": "I placed upstream physiologic or iatrogenic conditions first, then cardiopulmonary mechanics, blood gas/oxygenation, hemodynamics, and finally alarms/observed symptoms and outcomes. This is only a semantic prior; the true DAG may differ, especially for the alarm/monitoring nodes and duplicate entries were avoided in the final intended ordering.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"MINVOLSET\", \"FIO2\", \"INTUBATION\", \"PULMEMBOLUS\", \"ANAPHYLAXIS\", \"INSUFFANESTH\", \"HYPOVOLEMIA\", \"LVFAILURE\", \"KINKEDTUBE\", \"DISCONNECT\", \"VENTMACH\", \"VENTTUBE\", \"SHUNT\", \"CATECHOL\", \"CVP\", \"PCWP\", \"LVEDVOLUME\", \"TPR\", \"PULMEMBOLUS\", \"PAP\", \"VENTLUNG\", \"VENTALV\", \"MINVOL\", \"EXPCO2\", \"ARTCO2\", \"PVSAT\", \"SAO2\", \"CO\", \"STROKEVOLUME\", \"HR\", \"HREKG\", \"HRBP\", \"HRSAT\", \"BP\", \"PRESS\", \"CATECHOL\", \"ERRCAUTER\", \"ERRLOWOUTPUT\", \"HISTORY\", \"PAP\", \"HISTORY\", \"HR\", \"CO\", \"BP\"],\n  \"confidence\": 0.14,\n  \"high_confidence_pairs\": [\n    {\"before\": \"HYPOVOLEMIA\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.95},\n    {\"before\": \"LVFAILURE\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.93},\n    {\"before\": \"VENTMACH\", \"after\": \"VENTTUBE\", \"confidence\": 0.9},\n    {\"before\": \"DISCONNECT\", \"after\": \"VENTALV\", \"confidence\": 0.9},\n    {\"before\": \"INTUBATION\", \"after\": \"ARTCO2\", \"confidence\": 0.88},\n    {\"before\": \"PULMEMBOLUS\", \"after\": \"PAP\", \"confidence\": 0.9},\n    {\"before\": \"SHUNT\", \"after\": \"PVSAT\", \"confidence\": 0.85},\n    {\"before\": \"CO\", \"after\": \"BP\", \"confidence\": 0.9},\n    {\"before\": \"STROKEVOLUME\", \"after\": \"CO\", \"confidence\": 0.9},\n    {\"before\": \"CATECHOL\", \"after\": \"HR\", \"confidence\": 0.86}\n  ],\n  \"rationale\": \"I placed upstream physiologic or iatrogenic conditions first, then cardiopulmonary mechanics, blood gas/oxygenation, hemodynamics, and finally alarms/observed symptoms and outcomes. This is only a semantic prior; the true DAG may differ, especially for the alarm/monitoring nodes and duplicate entries were avoided in the final intended ordering.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.5736,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

@@ -1,0 +1,259 @@
+{
+  "collection": "bnlearn",
+  "dataset": "hailfinder",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "anon_full",
+  "listing_perm": 2,
+  "created_at": "2026-12-05T15:07:58.829265+00:00",
+  "prompt_hash": "d9119944cf558c0d",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"V01\",\n    \"description\": \"LLIW\",\n    \"states\": \"Unfavorable|Weak|Moderate|Strong\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V02\",\n    \"description\": \"AMCINInScen\",\n    \"states\": \"LessThanAve|Average|MoreThanAve\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V03\",\n    \"description\": \"Date\",\n    \"states\": \"May15_Jun14|Jun15_Jul1|Jul2_Jul15|Jul16_Aug10|Aug11_Aug20|Aug20_Sep15\",\n    \"state_count\": \"6\"\n  },\n  {\n    \"id\": \"V04\",\n    \"description\": \"N34StarFcst\",\n    \"states\": \"XNIL|SIG|SVR\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V05\",\n    \"description\": \"InsSclInScen\",\n    \"states\": \"LessUnstable|Average|MoreUnstable\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V06\",\n    \"description\": \"ScenRelAMIns\",\n    \"states\": \"ABI|CDEJ|F|G|H|K\",\n    \"state_count\": \"6\"\n  },\n  {\n    \"id\": \"V07\",\n    \"description\": \"IRCloudCover\",\n    \"states\": \"Cloudy|PC|Clear\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V08\",\n    \"description\": \"CapInScen\",\n    \"states\": \"LessThanAve|Average|MoreThanAve\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V09\",\n    \"description\": \"TempDis\",\n    \"states\": \"QStationary|Moving|None|Other\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V10\",\n    \"description\": \"RaoContMoist\",\n    \"states\": \"VeryWet|Wet|Neutral|Dry\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V11\",\n    \"description\": \"CldShadeConv\",\n    \"states\": \"None|Some|Marked\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V12\",\n    \"description\": \"QGVertMotion\",\n    \"states\": \"StrongUp|WeakUp|Neutral|Down\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V13\",\n    \"description\": \"Scenario\",\n    \"states\": \"A|B|C|D|E|F|G|H|I|J|K\",\n    \"state_count\": \"11\"\n  },\n  {\n    \"id\": \"V14\",\n    \"description\": \"N0_7muVerMo\",\n    \"states\": \"StrongUp|WeakUp|Neutral|Down\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V15\",\n    \"description\": \"MidLLapse\",\n    \"states\": \"CloseToDryAd|Steep|ModerateOrLe\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V16\",\n    \"description\": \"LoLevMoistAd\",\n    \"states\": \"StrongPos|WeakPos|Neutral|Negative\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V17\",\n    \"description\": \"InsInMt\",\n    \"states\": \"None|Weak|Strong\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V18\",\n    \"description\": \"SatContMoist\",\n    \"states\": \"VeryWet|Wet|Neutral|Dry\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V19\",\n    \"description\": \"WndHodograph\",\n    \"states\": \"DCVZFavor|StrongWest|Westerly|Other\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V20\",\n    \"description\": \"Dewpoints\",\n    \"states\": \"LowEvrywhere|LowAtStation|LowSHighN|LowNHighS|LowMtsHighPl|HighEvrywher|Other\",\n    \"state_count\": \"7\"\n  },\n  {\n    \"id\": \"V21\",\n    \"description\": \"ScnRelPlFcst\",\n    \"states\": \"A|B|C|D|E|F|G|H|I|J|K\",\n    \"state_count\": \"11\"\n  },\n  {\n    \"id\": \"V22\",\n    \"description\": \"LowLLapse\",\n    \"states\": \"CloseToDryAd|Steep|ModerateOrLe|Stable\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V23\",\n    \"description\": \"CapChange\",\n    \"states\": \"Decreasing|LittleChange|Increasing\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V24\",\n    \"description\": \"Boundaries\",\n    \"states\": \"None|Weak|Strong\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V25\",\n    \"description\": \"AMDewptCalPl\",\n    \"states\": \"Instability|Neutral|Stability\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V26\",\n    \"description\": \"CombVerMo\",\n    \"states\": \"StrongUp|WeakUp|Neutral|Down\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V27\",\n    \"description\": \"WindFieldPln\",\n    \"states\": \"LV|DenvCyclone|LongAnticyc|E_NE|SEQuad|WidespdDnsl\",\n    \"state_count\": \"6\"\n  },\n  {\n    \"id\": \"V28\",\n    \"description\": \"LatestCIN\",\n    \"states\": \"None|PartInhibit|Stifling|TotalInhibit\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V29\",\n    \"description\": \"MorningCIN\",\n    \"states\": \"None|PartInhibit|Stifling|TotalInhibit\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V30\",\n    \"description\": \"AreaMeso_ALS\",\n    \"states\": \"StrongUp|WeakUp|Neutral|Down\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V31\",\n    \"description\": \"OutflowFrMt\",\n    \"states\": \"None|Weak|Strong\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V32\",\n    \"description\": \"R5Fcst\",\n    \"states\": \"XNIL|SIG|SVR\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V33\",\n    \"description\": \"CombMoisture\",\n    \"states\": \"VeryWet|Wet|Neutral|Dry\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V34\",\n    \"description\": \"CurPropConv\",\n    \"states\": \"None|Slight|Moderate|Strong\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V35\",\n    \"description\": \"AMInsWliScen\",\n    \"states\": \"LessUnstable|Average|MoreUnstable\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V36\",\n    \"description\": \"LIfr12ZDENSd\",\n    \"states\": \"LIGt0|N1GtLIGt_4|N5GtLIGt_8|LILt_8\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V37\",\n    \"description\": \"ScenRelAMCIN\",\n    \"states\": \"AB|CThruK\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V38\",\n    \"description\": \"SubjVertMo\",\n    \"states\": \"StronUp|WeakUp|Neutral|Down\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V39\",\n    \"description\": \"CompPlFcst\",\n    \"states\": \"IncCapDecIns|LittleChange|DecCapIncIns\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V40\",\n    \"description\": \"CldShadeOth\",\n    \"states\": \"Cloudy|PC|Clear\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V41\",\n    \"description\": \"ScenRel3_4\",\n    \"states\": \"ACEFK|B|D|GJ|HI\",\n    \"state_count\": \"5\"\n  },\n  {\n    \"id\": \"V42\",\n    \"description\": \"MeanRH\",\n    \"states\": \"VeryMoist|Average|Dry\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V43\",\n    \"description\": \"AreaMoDryAir\",\n    \"states\": \"VeryWet|Wet|Neutral|Dry\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V44\",\n    \"description\": \"PlainsFcst\",\n    \"states\": \"XNIL|SIG|SVR\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V45\",\n    \"description\": \"WindFieldMt\",\n    \"states\": \"Westerly|LVorOther\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V46\",\n    \"description\": \"InsChange\",\n    \"states\": \"Decreasing|LittleChange|Increasing\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V47\",\n    \"description\": \"MvmtFeatures\",\n    \"states\": \"StrongFront|MarkedUpper|OtherRapid|NoMajor\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V48\",\n    \"description\": \"SfcWndShfDis\",\n    \"states\": \"DenvCyclone|E_W_N|E_W_S|MovingFtorOt|DryLine|None|Other\",\n    \"state_count\": \"7\"\n  },\n  {\n    \"id\": \"V49\",\n    \"description\": \"MountainFcst\",\n    \"states\": \"XNIL|SIG|SVR\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V50\",\n    \"description\": \"AMInstabMt\",\n    \"states\": \"None|Weak|Strong\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V51\",\n    \"description\": \"WindAloft\",\n    \"states\": \"LV|SWQuad|NWQuad|AllElse\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V52\",\n    \"description\": \"SynForcng\",\n    \"states\": \"SigNegative|NegToPos|SigPositive|PosToNeg|LittleChange\",\n    \"state_count\": \"5\"\n  },\n  {\n    \"id\": \"V53\",\n    \"description\": \"MorningBound\",\n    \"states\": \"None|Weak|Strong\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V54\",\n    \"description\": \"RHRatio\",\n    \"states\": \"MoistMDryL|DryMMoistL|Other\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V55\",\n    \"description\": \"CombClouds\",\n    \"states\": \"Cloudy|PC|Clear\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V56\",\n    \"description\": \"VISCloudCov\",\n    \"states\": \"Cloudy|PC|Clear\",\n    \"state_count\": \"3\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"V03\",\n    \"V13\",\n    \"V41\",\n    \"V37\",\n    \"V06\",\n    \"V21\",\n    \"V11\",\n    \"V40\",\n    \"V55\",\n    \"V56\",\n    \"V07\",\n    \"V18\",\n    \"V10\",\n    \"V33\",\n    \"V42\",\n    \"V43\",\n    \"V54\",\n    \"V20\",\n    \"V16\",\n    \"V15\",\n    \"V22\",\n    \"V25\",\n    \"V35\",\n    \"V05\",\n    \"V02\",\n    \"V08\",\n    \"V17\",\n    \"V24\",\n    \"V31\",\n    \"V53\",\n    \"V29\",\n    \"V28\",\n    \"V23\",\n    \"V46\",\n    \"V52\",\n    \"V09\",\n    \"V47\",\n    \"V19\",\n    \"V51\",\n    \"V45\",\n    \"V27\",\n    \"V48\",\n    \"V14\",\n    \"V12\",\n    \"V26\",\n    \"V30\",\n    \"V38\",\n    \"V34\",\n    \"V36\",\n    \"V39\",\n    \"V1\",\n    \"V44\",\n    \"V49\",\n    \"V50\",\n    \"V4\",\n    \"V32\"\n  ],\n  \"confidence\": 0.42,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"V03\",\n      \"after\": \"V13\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"V13\",\n      \"after\": \"V41\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"V13\",\n      \"after\": \"V37\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"V13\",\n      \"after\": \"V21\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"V13\",\n      \"after\": \"V06\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"V10\",\n      \"after\": \"V33\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"V18\",\n      \"after\": \"V33\",\n      \"confidence\": 0.75\n    },\n    {\n      \"before\": \"V11\",\n      \"after\": \"V55\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"V11\",\n      \"after\": \"V56\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"V23\",\n      \"after\": \"V28\",\n      \"confidence\": 0.77\n    },\n    {\n      \"before\": \"V29\",\n      \"after\": \"V28\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"V52\",\n      \"after\": \"V12\",\n      \"confidence\": 0.76\n    },\n    {\n      \"before\": \"V47\",\n      \"after\": \"V19\",\n      \"confidence\": 0.79\n    },\n    {\n      \"before\": \"V47\",\n      \"after\": \"V51\",\n      \"confidence\": 0.79\n    },\n    {\n      \"before\": \"V47\",\n      \"after\": \"V27\",\n      \"confidence\": 0.79\n    },\n    {\n      \"before\": \"V47\",\n      \"after\": \"V48\",\n      \"confidence\": 0.79\n    },\n    {\n      \"before\": \"V14\",\n      \"after\": \"V26\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"V12\",\n      \"after\": \"V34\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"V12\",\n      \"after\": \"V36\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"V34\",\n      \"after\": \"V44\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"V34\",\n      \"after\": \"V49\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"V34\",\n      \"after\": \"V50\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"V34\",\n      \"after\": \"V4\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"V34\",\n      \"after\": \"V32\",\n      \"confidence\": 0.81\n    }\n  ],\n  \"rationale\": \"Order starts with date, scenario labels, and scenario-relational descriptors, then environmental/moisture/lapse and instability features, followed by convergence, CIN, boundary, wind/motion, vertical motion, and composite forecasts. Forecast variables are last as downstream outcomes. Confidence is moderate because many variables are domain-specific and some causal directions are inferred from semantic roles rather than direct evidence.\"\n}",
+  "id_map": {
+    "V01": "LLIW",
+    "V02": "AMCINInScen",
+    "V03": "Date",
+    "V04": "N34StarFcst",
+    "V05": "InsSclInScen",
+    "V06": "ScenRelAMIns",
+    "V07": "IRCloudCover",
+    "V08": "CapInScen",
+    "V09": "TempDis",
+    "V10": "RaoContMoist",
+    "V11": "CldShadeConv",
+    "V12": "QGVertMotion",
+    "V13": "Scenario",
+    "V14": "N0_7muVerMo",
+    "V15": "MidLLapse",
+    "V16": "LoLevMoistAd",
+    "V17": "InsInMt",
+    "V18": "SatContMoist",
+    "V19": "WndHodograph",
+    "V20": "Dewpoints",
+    "V21": "ScnRelPlFcst",
+    "V22": "LowLLapse",
+    "V23": "CapChange",
+    "V24": "Boundaries",
+    "V25": "AMDewptCalPl",
+    "V26": "CombVerMo",
+    "V27": "WindFieldPln",
+    "V28": "LatestCIN",
+    "V29": "MorningCIN",
+    "V30": "AreaMeso_ALS",
+    "V31": "OutflowFrMt",
+    "V32": "R5Fcst",
+    "V33": "CombMoisture",
+    "V34": "CurPropConv",
+    "V35": "AMInsWliScen",
+    "V36": "LIfr12ZDENSd",
+    "V37": "ScenRelAMCIN",
+    "V38": "SubjVertMo",
+    "V39": "CompPlFcst",
+    "V40": "CldShadeOth",
+    "V41": "ScenRel3_4",
+    "V42": "MeanRH",
+    "V43": "AreaMoDryAir",
+    "V44": "PlainsFcst",
+    "V45": "WindFieldMt",
+    "V46": "InsChange",
+    "V47": "MvmtFeatures",
+    "V48": "SfcWndShfDis",
+    "V49": "MountainFcst",
+    "V50": "AMInstabMt",
+    "V51": "WindAloft",
+    "V52": "SynForcng",
+    "V53": "MorningBound",
+    "V54": "RHRatio",
+    "V55": "CombClouds",
+    "V56": "VISCloudCov"
+  },
+  "ordered_nodes": [
+    "Date",
+    "Scenario",
+    "ScenRel3_4",
+    "ScenRelAMCIN",
+    "ScenRelAMIns",
+    "ScnRelPlFcst",
+    "CldShadeConv",
+    "CldShadeOth",
+    "CombClouds",
+    "VISCloudCov",
+    "IRCloudCover",
+    "SatContMoist",
+    "RaoContMoist",
+    "CombMoisture",
+    "MeanRH",
+    "AreaMoDryAir",
+    "RHRatio",
+    "Dewpoints",
+    "LoLevMoistAd",
+    "MidLLapse",
+    "LowLLapse",
+    "AMDewptCalPl",
+    "AMInsWliScen",
+    "InsSclInScen",
+    "AMCINInScen",
+    "CapInScen",
+    "InsInMt",
+    "Boundaries",
+    "OutflowFrMt",
+    "MorningBound",
+    "MorningCIN",
+    "LatestCIN",
+    "CapChange",
+    "InsChange",
+    "SynForcng",
+    "TempDis",
+    "MvmtFeatures",
+    "WndHodograph",
+    "WindAloft",
+    "WindFieldMt",
+    "WindFieldPln",
+    "SfcWndShfDis",
+    "N0_7muVerMo",
+    "QGVertMotion",
+    "CombVerMo",
+    "AreaMeso_ALS",
+    "SubjVertMo",
+    "CurPropConv",
+    "LIfr12ZDENSd",
+    "CompPlFcst",
+    "PlainsFcst",
+    "MountainFcst",
+    "AMInstabMt",
+    "R5Fcst",
+    "LLIW",
+    "N34StarFcst"
+  ],
+  "confidence": 0.42,
+  "missing_nodes_appended": [
+    "LLIW",
+    "N34StarFcst"
+  ],
+  "unknown_nodes_ignored": [
+    "V1",
+    "V4"
+  ],
+  "high_confidence_pairs": [
+    {
+      "before": "Date",
+      "after": "Scenario",
+      "confidence": 0.97
+    },
+    {
+      "before": "Scenario",
+      "after": "ScenRel3_4",
+      "confidence": 0.82
+    },
+    {
+      "before": "Scenario",
+      "after": "ScenRelAMCIN",
+      "confidence": 0.82
+    },
+    {
+      "before": "Scenario",
+      "after": "ScnRelPlFcst",
+      "confidence": 0.82
+    },
+    {
+      "before": "Scenario",
+      "after": "ScenRelAMIns",
+      "confidence": 0.82
+    },
+    {
+      "before": "RaoContMoist",
+      "after": "CombMoisture",
+      "confidence": 0.9
+    },
+    {
+      "before": "SatContMoist",
+      "after": "CombMoisture",
+      "confidence": 0.75
+    },
+    {
+      "before": "CldShadeConv",
+      "after": "CombClouds",
+      "confidence": 0.78
+    },
+    {
+      "before": "CldShadeConv",
+      "after": "VISCloudCov",
+      "confidence": 0.78
+    },
+    {
+      "before": "CapChange",
+      "after": "LatestCIN",
+      "confidence": 0.77
+    },
+    {
+      "before": "MorningCIN",
+      "after": "LatestCIN",
+      "confidence": 0.8
+    },
+    {
+      "before": "SynForcng",
+      "after": "QGVertMotion",
+      "confidence": 0.76
+    },
+    {
+      "before": "MvmtFeatures",
+      "after": "WndHodograph",
+      "confidence": 0.79
+    },
+    {
+      "before": "MvmtFeatures",
+      "after": "WindAloft",
+      "confidence": 0.79
+    },
+    {
+      "before": "MvmtFeatures",
+      "after": "WindFieldPln",
+      "confidence": 0.79
+    },
+    {
+      "before": "MvmtFeatures",
+      "after": "SfcWndShfDis",
+      "confidence": 0.79
+    },
+    {
+      "before": "N0_7muVerMo",
+      "after": "CombVerMo",
+      "confidence": 0.83
+    },
+    {
+      "before": "QGVertMotion",
+      "after": "CurPropConv",
+      "confidence": 0.74
+    },
+    {
+      "before": "QGVertMotion",
+      "after": "LIfr12ZDENSd",
+      "confidence": 0.74
+    },
+    {
+      "before": "CurPropConv",
+      "after": "PlainsFcst",
+      "confidence": 0.81
+    },
+    {
+      "before": "CurPropConv",
+      "after": "MountainFcst",
+      "confidence": 0.81
+    },
+    {
+      "before": "CurPropConv",
+      "after": "AMInstabMt",
+      "confidence": 0.81
+    },
+    {
+      "before": "CurPropConv",
+      "after": "R5Fcst",
+      "confidence": 0.81
+    }
+  ],
+  "rationale": "Order starts with date, scenario labels, and scenario-relational descriptors, then environmental/moisture/lapse and instability features, followed by convergence, CIN, boundary, wind/motion, vertical motion, and composite forecasts. Forecast variables are last as downstream outcomes. Confidence is moderate because many variables are domain-specific and some causal directions are inferred from semantic roles rather than direct evidence.",
+  "direct_edge_accuracy": 0.666667,
+  "pair_accuracy": 0.717172
+}

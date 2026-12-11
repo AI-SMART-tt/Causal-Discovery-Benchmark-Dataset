@@ -1,0 +1,62 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "survey_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:52.761835+00:00",
+  "prompt_hash": "adae1e89dfae8f27",
+  "ordered_nodes": [
+    "Age",
+    "Sex",
+    "Education",
+    "Occupation",
+    "Residence",
+    "Travel"
+  ],
+  "confidence": 0.7,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Education",
+      "confidence": 0.8
+    },
+    {
+      "before": "Age",
+      "after": "Occupation",
+      "confidence": 0.7
+    },
+    {
+      "before": "Sex",
+      "after": "Occupation",
+      "confidence": 0.6
+    },
+    {
+      "before": "Education",
+      "after": "Occupation",
+      "confidence": 0.9
+    },
+    {
+      "before": "Occupation",
+      "after": "Residence",
+      "confidence": 0.5
+    },
+    {
+      "before": "Residence",
+      "after": "Travel",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Demographics (Age, Sex) are fixed background. Education precedes Occupation. Residence may be influenced by Occupation. Travel mode is a downstream choice influenced by demographics, education, occupation, and residence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Age\", \"Sex\", \"Education\", \"Occupation\", \"Residence\", \"Travel\"],\n  \"confidence\": 0.7,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"Education\", \"confidence\": 0.8},\n    {\"before\": \"Age\", \"after\": \"Occupation\", \"confidence\": 0.7},\n    {\"before\": \"Sex\", \"after\": \"Occupation\", \"confidence\": 0.6},\n    {\"before\": \"Education\", \"after\": \"Occupation\", \"confidence\": 0.9},\n    {\"before\": \"Occupation\", \"after\": \"Residence\", \"confidence\": 0.5},\n    {\"before\": \"Residence\", \"after\": \"Travel\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Demographics (Age, Sex) are fixed background. Education precedes Occupation. Residence may be influenced by Occupation. Travel mode is a downstream choice influenced by demographics, education, occupation, and residence.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.4827,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\survey_paper_repo\\deepseek-v4-flash__full__order.json"
+}

@@ -1,0 +1,73 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "alzheimers_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:16.770635+00:00",
+  "prompt_hash": "5e665c9405cd5541",
+  "ordered_nodes": [
+    "sex",
+    "APOE4",
+    "education",
+    "age",
+    "slice number",
+    "av45",
+    "tau",
+    "brain MRI",
+    "brain volume",
+    "ventricular volume",
+    "moca"
+  ],
+  "confidence": 0.62,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "age",
+      "after": "brain volume",
+      "confidence": 0.86
+    },
+    {
+      "before": "age",
+      "after": "ventricular volume",
+      "confidence": 0.86
+    },
+    {
+      "before": "age",
+      "after": "moca",
+      "confidence": 0.8
+    },
+    {
+      "before": "APOE4",
+      "after": "av45",
+      "confidence": 0.82
+    },
+    {
+      "before": "APOE4",
+      "after": "tau",
+      "confidence": 0.78
+    },
+    {
+      "before": "brain MRI",
+      "after": "brain volume",
+      "confidence": 0.84
+    },
+    {
+      "before": "brain MRI",
+      "after": "ventricular volume",
+      "confidence": 0.84
+    }
+  ],
+  "rationale": "Demographics and genetics are upstream; age and APOE4 plausibly affect AD biomarkers, imaging, and cognition. Education is a pre-morbid factor influencing cognitive reserve. Imaging acquisition/processing variables precede derived MRI measures. Amyloid (av45) and tau are biomarker states before structural atrophy, which in turn precedes cognitive score (moca).",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"sex\",\n    \"APOE4\",\n    \"education\",\n    \"age\",\n    \"slice number\",\n    \"av45\",\n    \"tau\",\n    \"brain MRI\",\n    \"brain volume\",\n    \"ventricular volume\",\n    \"moca\"\n  ],\n  \"confidence\": 0.62,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"age\",\n      \"after\": \"brain volume\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"age\",\n      \"after\": \"ventricular volume\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"age\",\n      \"after\": \"moca\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"APOE4\",\n      \"after\": \"av45\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"APOE4\",\n      \"after\": \"tau\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"brain MRI\",\n      \"after\": \"brain volume\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"brain MRI\",\n      \"after\": \"ventricular volume\",\n      \"confidence\": 0.84\n    }\n  ],\n  \"rationale\": \"Demographics and genetics are upstream; age and APOE4 plausibly affect AD biomarkers, imaging, and cognition. Education is a pre-morbid factor influencing cognitive reserve. Imaging acquisition/processing variables precede derived MRI measures. Amyloid (av45) and tau are biomarker states before structural atrophy, which in turn precedes cognitive score (moca).\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 4.5091,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\alzheimers_paper_repo\\gpt-5.4-mini__state_only__order.json"
+}

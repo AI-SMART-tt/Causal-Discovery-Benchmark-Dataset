@@ -1,0 +1,95 @@
+{
+  "collection": "bnlearn",
+  "dataset": "mildew",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:37.797440+00:00",
+  "prompt_hash": "94fccd5cf36577f3",
+  "ordered_nodes": [
+    "straaling_1",
+    "temp_1",
+    "nedboer_1",
+    "mikro_1",
+    "middel_1",
+    "straaling_2",
+    "temp_2",
+    "nedboer_2",
+    "mikro_2",
+    "middel_2",
+    "straaling_3",
+    "temp_3",
+    "nedboer_3",
+    "mikro_3",
+    "middel_3",
+    "dm_1",
+    "foto_1",
+    "lai_0",
+    "dm_2",
+    "foto_2",
+    "lai_1",
+    "dm_3",
+    "foto_3",
+    "lai_2",
+    "dm_4",
+    "foto_4",
+    "lai_3",
+    "lai_4",
+    "meldug_1",
+    "meldug_2",
+    "meldug_3",
+    "meldug_4",
+    "udbytte",
+    "straaling_4",
+    "temp_4"
+  ],
+  "confidence": 0.62,
+  "missing_nodes_appended": [
+    "straaling_4",
+    "temp_4"
+  ],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "straaling_1",
+      "after": "temp_1",
+      "confidence": 0.78
+    },
+    {
+      "before": "temp_1",
+      "after": "mikro_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "nedboer_1",
+      "after": "mikro_1",
+      "confidence": 0.72
+    },
+    {
+      "before": "mikro_1",
+      "after": "meldug_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "lai_0",
+      "after": "meldug_1",
+      "confidence": 0.74
+    },
+    {
+      "before": "meldug_1",
+      "after": "udbytte",
+      "confidence": 0.77
+    }
+  ],
+  "rationale": "Weather and spray conditions are upstream, then crop canopy/disease progression, then final yield. Radiation and temperature plausibly affect microclimate; rainfall and microclimate affect mildew; leaf area and prior mildew stages feed later stages. Yield is an aggregate downstream outcome influenced by disease and canopy state. Exact temporal structure is uncertain, so this is only a semantic prior.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"straaling_1\",\n    \"temp_1\",\n    \"nedboer_1\",\n    \"mikro_1\",\n    \"middel_1\",\n    \"straaling_2\",\n    \"temp_2\",\n    \"nedboer_2\",\n    \"mikro_2\",\n    \"middel_2\",\n    \"straaling_3\",\n    \"temp_3\",\n    \"nedboer_3\",\n    \"mikro_3\",\n    \"middel_3\",\n    \"dm_1\",\n    \"foto_1\",\n    \"lai_0\",\n    \"dm_2\",\n    \"foto_2\",\n    \"lai_1\",\n    \"dm_3\",\n    \"foto_3\",\n    \"lai_2\",\n    \"dm_4\",\n    \"foto_4\",\n    \"lai_3\",\n    \"lai_4\",\n    \"meldug_1\",\n    \"meldug_2\",\n    \"meldug_3\",\n    \"meldug_4\",\n    \"udbytte\"\n  ],\n  \"confidence\": 0.62,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"straaling_1\",\n      \"after\": \"temp_1\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"temp_1\",\n      \"after\": \"mikro_1\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"nedboer_1\",\n      \"after\": \"mikro_1\",\n      \"confidence\": 0.72\n    },\n    {\n      \"before\": \"mikro_1\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"lai_0\",\n      \"after\": \"meldug_1\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"meldug_1\",\n      \"after\": \"udbytte\",\n      \"confidence\": 0.77\n    }\n  ],\n  \"rationale\": \"Weather and spray conditions are upstream, then crop canopy/disease progression, then final yield. Radiation and temperature plausibly affect microclimate; rainfall and microclimate affect mildew; leaf area and prior mildew stages feed later stages. Yield is an aggregate downstream outcome influenced by disease and canopy state. Exact temporal structure is uncertain, so this is only a semantic prior.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.4706,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\mildew\\gpt-5.4-mini__full__order.json"
+}

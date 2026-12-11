@@ -1,0 +1,78 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "covid_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:04.901737+00:00",
+  "prompt_hash": "92ecb3eb7b501439",
+  "ordered_nodes": [
+    "Virus Enters Upper Respiratory Tract",
+    "Upper Respiratory Tract epithelial infection",
+    "Infection of olfactory epithelium",
+    "Viremia",
+    "Alveolar epithelial infection",
+    "Alveolar endothelial infection",
+    "Systemic immune/inflammatory response",
+    "Pulmonary capillary leakage",
+    "Dry cough",
+    "Productive cough",
+    "Anosmia and/or aguesia"
+  ],
+  "confidence": 0.72,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Virus Enters Upper Respiratory Tract",
+      "after": "Upper Respiratory Tract epithelial infection",
+      "confidence": 0.98
+    },
+    {
+      "before": "Upper Respiratory Tract epithelial infection",
+      "after": "Infection of olfactory epithelium",
+      "confidence": 0.84
+    },
+    {
+      "before": "Infection of olfactory epithelium",
+      "after": "Anosmia and/or aguesia",
+      "confidence": 0.93
+    },
+    {
+      "before": "Viremia",
+      "after": "Systemic immune/inflammatory response",
+      "confidence": 0.81
+    },
+    {
+      "before": "Alveolar epithelial infection",
+      "after": "Dry cough",
+      "confidence": 0.75
+    },
+    {
+      "before": "Alveolar epithelial infection",
+      "after": "Productive cough",
+      "confidence": 0.7
+    },
+    {
+      "before": "Alveolar endothelial infection",
+      "after": "Pulmonary capillary leakage",
+      "confidence": 0.88
+    },
+    {
+      "before": "Systemic immune/inflammatory response",
+      "after": "Pulmonary capillary leakage",
+      "confidence": 0.73
+    }
+  ],
+  "rationale": "The virus must enter before epithelial infection; olfactory involvement can follow upper-airway infection and precede anosmia. Viremia and local lung infection can contribute to systemic inflammation and pulmonary vascular leakage. Cough symptoms are downstream clinical manifestations of airway/alveolar involvement. Order reflects plausible progression rather than certain timing or exclusivity.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Virus Enters Upper Respiratory Tract\",\n    \"Upper Respiratory Tract epithelial infection\",\n    \"Infection of olfactory epithelium\",\n    \"Viremia\",\n    \"Alveolar epithelial infection\",\n    \"Alveolar endothelial infection\",\n    \"Systemic immune/inflammatory response\",\n    \"Pulmonary capillary leakage\",\n    \"Dry cough\",\n    \"Productive cough\",\n    \"Anosmia and/or aguesia\"\n  ],\n  \"confidence\": 0.72,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Virus Enters Upper Respiratory Tract\",\n      \"after\": \"Upper Respiratory Tract epithelial infection\",\n      \"confidence\": 0.98\n    },\n    {\n      \"before\": \"Upper Respiratory Tract epithelial infection\",\n      \"after\": \"Infection of olfactory epithelium\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"Infection of olfactory epithelium\",\n      \"after\": \"Anosmia and/or aguesia\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"Viremia\",\n      \"after\": \"Systemic immune/inflammatory response\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"Alveolar epithelial infection\",\n      \"after\": \"Dry cough\",\n      \"confidence\": 0.75\n    },\n    {\n      \"before\": \"Alveolar epithelial infection\",\n      \"after\": \"Productive cough\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"Alveolar endothelial infection\",\n      \"after\": \"Pulmonary capillary leakage\",\n      \"confidence\": 0.88\n    },\n    {\n      \"before\": \"Systemic immune/inflammatory response\",\n      \"after\": \"Pulmonary capillary leakage\",\n      \"confidence\": 0.73\n    }\n  ],\n  \"rationale\": \"The virus must enter before epithelial infection; olfactory involvement can follow upper-airway infection and precede anosmia. Viremia and local lung infection can contribute to systemic inflammation and pulmonary vascular leakage. Cough symptoms are downstream clinical manifestations of airway/alveolar involvement. Order reflects plausible progression rather than certain timing or exclusivity.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.9258,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\covid_paper_repo\\gpt-5.4-mini__names_only__order.json"
+}

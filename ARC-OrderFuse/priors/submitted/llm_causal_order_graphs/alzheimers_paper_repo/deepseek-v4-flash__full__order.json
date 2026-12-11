@@ -1,0 +1,72 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "alzheimers_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:39:01.954511+00:00",
+  "prompt_hash": "185e8fc3a01e726b",
+  "ordered_nodes": [
+    "sex",
+    "age",
+    "APOE4",
+    "education",
+    "brain volume",
+    "ventricular volume",
+    "av45",
+    "tau",
+    "brain MRI",
+    "slice number",
+    "moca"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "sex",
+      "after": "age",
+      "confidence": 0.9
+    },
+    {
+      "before": "age",
+      "after": "brain volume",
+      "confidence": 0.8
+    },
+    {
+      "before": "APOE4",
+      "after": "av45",
+      "confidence": 0.7
+    },
+    {
+      "before": "av45",
+      "after": "tau",
+      "confidence": 0.7
+    },
+    {
+      "before": "brain volume",
+      "after": "ventricular volume",
+      "confidence": 0.6
+    },
+    {
+      "before": "brain MRI",
+      "after": "slice number",
+      "confidence": 0.9
+    },
+    {
+      "before": "tau",
+      "after": "moca",
+      "confidence": 0.6
+    }
+  ],
+  "rationale": "Demographics and genetics precede biomarkers; brain structure changes precede cognitive decline; imaging measurements are downstream of biological processes.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"sex\", \"age\", \"APOE4\", \"education\", \"brain volume\", \"ventricular volume\", \"av45\", \"tau\", \"brain MRI\", \"slice number\", \"moca\"],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"sex\", \"after\": \"age\", \"confidence\": 0.9},\n    {\"before\": \"age\", \"after\": \"brain volume\", \"confidence\": 0.8},\n    {\"before\": \"APOE4\", \"after\": \"av45\", \"confidence\": 0.7},\n    {\"before\": \"av45\", \"after\": \"tau\", \"confidence\": 0.7},\n    {\"before\": \"brain volume\", \"after\": \"ventricular volume\", \"confidence\": 0.6},\n    {\"before\": \"brain MRI\", \"after\": \"slice number\", \"confidence\": 0.9},\n    {\"before\": \"tau\", \"after\": \"moca\", \"confidence\": 0.6}\n  ],\n  \"rationale\": \"Demographics and genetics precede biomarkers; brain structure changes precede cognitive decline; imaging measurements are downstream of biological processes.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.5917,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\alzheimers_paper_repo\\deepseek-v4-flash__full__order.json"
+}

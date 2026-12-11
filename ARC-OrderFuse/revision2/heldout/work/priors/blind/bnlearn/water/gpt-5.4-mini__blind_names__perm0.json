@@ -1,0 +1,210 @@
+{
+  "collection": "bnlearn",
+  "dataset": "water",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "blind_names",
+  "listing_perm": 0,
+  "created_at": "2026-12-05T15:09:04.774558+00:00",
+  "prompt_hash": "3f1330c4d31c7a28",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"CNOD_12_15\"\n  },\n  {\n    \"id\": \"CKNN_12_00\"\n  },\n  {\n    \"id\": \"CBODN_12_00\"\n  },\n  {\n    \"id\": \"CBODN_12_15\"\n  },\n  {\n    \"id\": \"CKND_12_30\"\n  },\n  {\n    \"id\": \"C_NI_12_45\"\n  },\n  {\n    \"id\": \"CKNI_12_45\"\n  },\n  {\n    \"id\": \"CKNI_12_15\"\n  },\n  {\n    \"id\": \"CKND_12_15\"\n  },\n  {\n    \"id\": \"CNON_12_00\"\n  },\n  {\n    \"id\": \"CNON_12_30\"\n  },\n  {\n    \"id\": \"CBODD_12_45\"\n  },\n  {\n    \"id\": \"CKNI_12_30\"\n  },\n  {\n    \"id\": \"CBODD_12_00\"\n  },\n  {\n    \"id\": \"CBODD_12_15\"\n  },\n  {\n    \"id\": \"CNOD_12_30\"\n  },\n  {\n    \"id\": \"CKNN_12_45\"\n  },\n  {\n    \"id\": \"C_NI_12_30\"\n  },\n  {\n    \"id\": \"CKNN_12_30\"\n  },\n  {\n    \"id\": \"CKND_12_45\"\n  },\n  {\n    \"id\": \"CKND_12_00\"\n  },\n  {\n    \"id\": \"CNOD_12_00\"\n  },\n  {\n    \"id\": \"CKNI_12_00\"\n  },\n  {\n    \"id\": \"C_NI_12_00\"\n  },\n  {\n    \"id\": \"CBODN_12_30\"\n  },\n  {\n    \"id\": \"CBODN_12_45\"\n  },\n  {\n    \"id\": \"CNON_12_45\"\n  },\n  {\n    \"id\": \"C_NI_12_15\"\n  },\n  {\n    \"id\": \"CNOD_12_45\"\n  },\n  {\n    \"id\": \"CNON_12_15\"\n  },\n  {\n    \"id\": \"CBODD_12_30\"\n  },\n  {\n    \"id\": \"CKNN_12_15\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"CNOD_12_00\",\n    \"CNOD_12_15\",\n    \"CNOD_12_30\",\n    \"CNOD_12_45\",\n    \"CNON_12_00\",\n    \"CNON_12_15\",\n    \"CNON_12_30\",\n    \"CNON_12_45\",\n    \"C_NI_12_00\",\n    \"C_NI_12_15\",\n    \"C_NI_12_30\",\n    \"C_NI_12_45\",\n    \"CKND_12_00\",\n    \"CKND_12_15\",\n    \"CKND_12_30\",\n    \"CKND_12_45\",\n    \"CKNI_12_00\",\n    \"CKNI_12_15\",\n    \"CKNI_12_30\",\n    \"CKNI_12_45\",\n    \"CKNN_12_00\",\n    \"CKNN_12_15\",\n    \"CKNN_12_30\",\n    \"CKNN_12_45\",\n    \"CBODD_12_00\",\n    \"CBODD_12_15\",\n    \"CBODD_12_30\",\n    \"CBODD_12_45\",\n    \"CBODN_12_00\",\n    \"CBODN_12_15\",\n    \"CBODN_12_30\",\n    \"CBODN_12_45\"\n  ],\n  \"confidence\": 0.32,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"CNOD_12_00\",\n      \"after\": \"CNOD_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CNOD_12_15\",\n      \"after\": \"CNOD_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CNOD_12_30\",\n      \"after\": \"CNOD_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CNON_12_00\",\n      \"after\": \"CNON_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CNON_12_15\",\n      \"after\": \"CNON_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CNON_12_30\",\n      \"after\": \"CNON_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"C_NI_12_00\",\n      \"after\": \"C_NI_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"C_NI_12_15\",\n      \"after\": \"C_NI_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"C_NI_12_30\",\n      \"after\": \"C_NI_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKND_12_00\",\n      \"after\": \"CKND_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKND_12_15\",\n      \"after\": \"CKND_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKND_12_30\",\n      \"after\": \"CKND_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNI_12_00\",\n      \"after\": \"CKNI_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNI_12_15\",\n      \"after\": \"CKNI_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNI_12_30\",\n      \"after\": \"CKNI_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNN_12_00\",\n      \"after\": \"CKNN_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNN_12_15\",\n      \"after\": \"CKNN_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CKNN_12_30\",\n      \"after\": \"CKNN_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODD_12_00\",\n      \"after\": \"CBODD_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODD_12_15\",\n      \"after\": \"CBODD_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODD_12_30\",\n      \"after\": \"CBODD_12_45\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODN_12_00\",\n      \"after\": \"CBODN_12_15\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODN_12_15\",\n      \"after\": \"CBODN_12_30\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CBODN_12_30\",\n      \"after\": \"CBODN_12_45\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"rationale\": \"All variables appear to be repeated measurements across time points, so earlier timestamps are placed before later ones. Within each time block, the same prefix is kept contiguous because the suffixes likely denote related constructs rather than causal precedence. Confidence is modest because the exact meanings of the prefixes are unknown.\"\n}",
+  "id_map": {
+    "CNOD_12_15": "CNOD_12_15",
+    "CKNN_12_00": "CKNN_12_00",
+    "CBODN_12_00": "CBODN_12_00",
+    "CBODN_12_15": "CBODN_12_15",
+    "CKND_12_30": "CKND_12_30",
+    "C_NI_12_45": "C_NI_12_45",
+    "CKNI_12_45": "CKNI_12_45",
+    "CKNI_12_15": "CKNI_12_15",
+    "CKND_12_15": "CKND_12_15",
+    "CNON_12_00": "CNON_12_00",
+    "CNON_12_30": "CNON_12_30",
+    "CBODD_12_45": "CBODD_12_45",
+    "CKNI_12_30": "CKNI_12_30",
+    "CBODD_12_00": "CBODD_12_00",
+    "CBODD_12_15": "CBODD_12_15",
+    "CNOD_12_30": "CNOD_12_30",
+    "CKNN_12_45": "CKNN_12_45",
+    "C_NI_12_30": "C_NI_12_30",
+    "CKNN_12_30": "CKNN_12_30",
+    "CKND_12_45": "CKND_12_45",
+    "CKND_12_00": "CKND_12_00",
+    "CNOD_12_00": "CNOD_12_00",
+    "CKNI_12_00": "CKNI_12_00",
+    "C_NI_12_00": "C_NI_12_00",
+    "CBODN_12_30": "CBODN_12_30",
+    "CBODN_12_45": "CBODN_12_45",
+    "CNON_12_45": "CNON_12_45",
+    "C_NI_12_15": "C_NI_12_15",
+    "CNOD_12_45": "CNOD_12_45",
+    "CNON_12_15": "CNON_12_15",
+    "CBODD_12_30": "CBODD_12_30",
+    "CKNN_12_15": "CKNN_12_15"
+  },
+  "ordered_nodes": [
+    "CNOD_12_00",
+    "CNOD_12_15",
+    "CNOD_12_30",
+    "CNOD_12_45",
+    "CNON_12_00",
+    "CNON_12_15",
+    "CNON_12_30",
+    "CNON_12_45",
+    "C_NI_12_00",
+    "C_NI_12_15",
+    "C_NI_12_30",
+    "C_NI_12_45",
+    "CKND_12_00",
+    "CKND_12_15",
+    "CKND_12_30",
+    "CKND_12_45",
+    "CKNI_12_00",
+    "CKNI_12_15",
+    "CKNI_12_30",
+    "CKNI_12_45",
+    "CKNN_12_00",
+    "CKNN_12_15",
+    "CKNN_12_30",
+    "CKNN_12_45",
+    "CBODD_12_00",
+    "CBODD_12_15",
+    "CBODD_12_30",
+    "CBODD_12_45",
+    "CBODN_12_00",
+    "CBODN_12_15",
+    "CBODN_12_30",
+    "CBODN_12_45"
+  ],
+  "confidence": 0.32,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "CNOD_12_00",
+      "after": "CNOD_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CNOD_12_15",
+      "after": "CNOD_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CNOD_12_30",
+      "after": "CNOD_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CNON_12_00",
+      "after": "CNON_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CNON_12_15",
+      "after": "CNON_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CNON_12_30",
+      "after": "CNON_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "C_NI_12_00",
+      "after": "C_NI_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "C_NI_12_15",
+      "after": "C_NI_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "C_NI_12_30",
+      "after": "C_NI_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKND_12_00",
+      "after": "CKND_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKND_12_15",
+      "after": "CKND_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKND_12_30",
+      "after": "CKND_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNI_12_00",
+      "after": "CKNI_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNI_12_15",
+      "after": "CKNI_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNI_12_30",
+      "after": "CKNI_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNN_12_00",
+      "after": "CKNN_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNN_12_15",
+      "after": "CKNN_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CKNN_12_30",
+      "after": "CKNN_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODD_12_00",
+      "after": "CBODD_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODD_12_15",
+      "after": "CBODD_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODD_12_30",
+      "after": "CBODD_12_45",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODN_12_00",
+      "after": "CBODN_12_15",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODN_12_15",
+      "after": "CBODN_12_30",
+      "confidence": 0.9
+    },
+    {
+      "before": "CBODN_12_30",
+      "after": "CBODN_12_45",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "All variables appear to be repeated measurements across time points, so earlier timestamps are placed before later ones. Within each time block, the same prefix is kept contiguous because the suffixes likely denote related constructs rather than causal precedence. Confidence is modest because the exact meanings of the prefixes are unknown.",
+  "direct_edge_accuracy": 0.681818,
+  "pair_accuracy": 0.635838
+}

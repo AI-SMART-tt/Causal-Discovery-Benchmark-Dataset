@@ -1,0 +1,139 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:43.589303+00:00",
+  "prompt_hash": "b54f8969db8126c6",
+  "ordered_nodes": [
+    "FIO2",
+    "MINVOLSET",
+    "INSUFFANESTH",
+    "HISTORY",
+    "HYPOVOLEMIA",
+    "LVFAILURE",
+    "ANAPHYLAXIS",
+    "PULMEMBOLUS",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "INTUBATION",
+    "VENTMACH",
+    "VENTTUBE",
+    "PRESS",
+    "MINVOL",
+    "VENTLUNG",
+    "VENTALV",
+    "SHUNT",
+    "PVSAT",
+    "SAO2",
+    "ARTCO2",
+    "EXPCO2",
+    "PAP",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME",
+    "STROKEVOLUME",
+    "CO",
+    "TPR",
+    "CATECHOL",
+    "HR",
+    "BP",
+    "HRBP",
+    "HREKG",
+    "HRSAT",
+    "ERRCAUTER",
+    "ERRLOWOUTPUT"
+  ],
+  "confidence": 0.82,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.98
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "LVEDVOLUME",
+      "confidence": 0.97
+    },
+    {
+      "before": "LVEDVOLUME",
+      "after": "PCWP",
+      "confidence": 0.95
+    },
+    {
+      "before": "LVEDVOLUME",
+      "after": "STROKEVOLUME",
+      "confidence": 0.94
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.96
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.95
+    },
+    {
+      "before": "TPR",
+      "after": "BP",
+      "confidence": 0.94
+    },
+    {
+      "before": "PULMEMBOLUS",
+      "after": "PAP",
+      "confidence": 0.95
+    },
+    {
+      "before": "ANAPHYLAXIS",
+      "after": "TPR",
+      "confidence": 0.93
+    },
+    {
+      "before": "KINKEDTUBE",
+      "after": "VENTLUNG",
+      "confidence": 0.97
+    },
+    {
+      "before": "DISCONNECT",
+      "after": "EXPCO2",
+      "confidence": 0.96
+    },
+    {
+      "before": "VENTMACH",
+      "after": "VENTTUBE",
+      "confidence": 0.95
+    },
+    {
+      "before": "VENTTUBE",
+      "after": "VENTLUNG",
+      "confidence": 0.95
+    },
+    {
+      "before": "VENTLUNG",
+      "after": "VENTALV",
+      "confidence": 0.94
+    },
+    {
+      "before": "VENTALV",
+      "after": "ARTCO2",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Order starts with baseline/context and treatment settings, then diseases and mechanical/ventilation faults, followed by physiological derangements, measurements, and vital-sign outcomes. Cardio-pulmonary causes precede hemodynamic and gas-exchange measures; monitor/alert variables are placed last as downstream observations. This is a semantic prior, not a claim of ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"FIO2\",\n    \"MINVOLSET\",\n    \"INSUFFANESTH\",\n    \"HISTORY\",\n    \"HYPOVOLEMIA\",\n    \"LVFAILURE\",\n    \"ANAPHYLAXIS\",\n    \"PULMEMBOLUS\",\n    \"KINKEDTUBE\",\n    \"DISCONNECT\",\n    \"INTUBATION\",\n    \"VENTMACH\",\n    \"VENTTUBE\",\n    \"PRESS\",\n    \"MINVOL\",\n    \"VENTLUNG\",\n    \"VENTALV\",\n    \"SHUNT\",\n    \"PVSAT\",\n    \"SAO2\",\n    \"ARTCO2\",\n    \"EXPCO2\",\n    \"PAP\",\n    \"CVP\",\n    \"PCWP\",\n    \"LVEDVOLUME\",\n    \"STROKEVOLUME\",\n    \"CO\",\n    \"TPR\",\n    \"CATECHOL\",\n    \"HR\",\n    \"BP\",\n    \"HRBP\",\n    \"HREKG\",\n    \"HRSAT\",\n    \"ERRCAUTER\",\n    \"ERRLOWOUTPUT\"\n  ],\n  \"confidence\": 0.82,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"HYPOVOLEMIA\",\n      \"after\": \"LVEDVOLUME\",\n      \"confidence\": 0.98\n    },\n    {\n      \"before\": \"LVFAILURE\",\n      \"after\": \"LVEDVOLUME\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"LVEDVOLUME\",\n      \"after\": \"PCWP\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"LVEDVOLUME\",\n      \"after\": \"STROKEVOLUME\",\n      \"confidence\": 0.94\n    },\n    {\n      \"before\": \"STROKEVOLUME\",\n      \"after\": \"CO\",\n      \"confidence\": 0.96\n    },\n    {\n      \"before\": \"CO\",\n      \"after\": \"BP\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"TPR\",\n      \"after\": \"BP\",\n      \"confidence\": 0.94\n    },\n    {\n      \"before\": \"PULMEMBOLUS\",\n      \"after\": \"PAP\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"ANAPHYLAXIS\",\n      \"after\": \"TPR\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"KINKEDTUBE\",\n      \"after\": \"VENTLUNG\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"DISCONNECT\",\n      \"after\": \"EXPCO2\",\n      \"confidence\": 0.96\n    },\n    {\n      \"before\": \"VENTMACH\",\n      \"after\": \"VENTTUBE\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"VENTTUBE\",\n      \"after\": \"VENTLUNG\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"VENTLUNG\",\n      \"after\": \"VENTALV\",\n      \"confidence\": 0.94\n    },\n    {\n      \"before\": \"VENTALV\",\n      \"after\": \"ARTCO2\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"rationale\": \"Order starts with baseline/context and treatment settings, then diseases and mechanical/ventilation faults, followed by physiological derangements, measurements, and vital-sign outcomes. Cardio-pulmonary causes precede hemodynamic and gas-exchange measures; monitor/alert variables are placed last as downstream observations. This is a semantic prior, not a claim of ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 4.5069,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\gpt-5.4-mini__state_only__order.json"
+}

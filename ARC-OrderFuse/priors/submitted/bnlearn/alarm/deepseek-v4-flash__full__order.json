@@ -1,0 +1,183 @@
+{
+  "collection": "bnlearn",
+  "dataset": "alarm",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:32.409239+00:00",
+  "prompt_hash": "edc1b6db9bc15b3b",
+  "ordered_nodes": [
+    "HYPOVOLEMIA",
+    "LVFAILURE",
+    "ANAPHYLAXIS",
+    "INSUFFANESTH",
+    "PULMEMBOLUS",
+    "INTUBATION",
+    "KINKEDTUBE",
+    "DISCONNECT",
+    "MINVOLSET",
+    "VENTMACH",
+    "VENTTUBE",
+    "VENTLUNG",
+    "VENTALV",
+    "FIO2",
+    "PRESS",
+    "MINVOL",
+    "EXPCO2",
+    "ARTCO2",
+    "SHUNT",
+    "PVSAT",
+    "SAO2",
+    "PAP",
+    "TPR",
+    "CVP",
+    "PCWP",
+    "LVEDVOLUME",
+    "STROKEVOLUME",
+    "CO",
+    "HR",
+    "BP",
+    "HRSAT",
+    "HREKG",
+    "HRBP",
+    "CATECHOL",
+    "ERRLOWOUTPUT",
+    "ERRCAUTER",
+    "HISTORY"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "HYPOVOLEMIA",
+      "after": "LVEDVOLUME",
+      "confidence": 0.9
+    },
+    {
+      "before": "LVFAILURE",
+      "after": "STROKEVOLUME",
+      "confidence": 0.9
+    },
+    {
+      "before": "PULMEMBOLUS",
+      "after": "PAP",
+      "confidence": 0.8
+    },
+    {
+      "before": "INTUBATION",
+      "after": "VENTTUBE",
+      "confidence": 0.9
+    },
+    {
+      "before": "KINKEDTUBE",
+      "after": "VENTTUBE",
+      "confidence": 0.8
+    },
+    {
+      "before": "DISCONNECT",
+      "after": "VENTMACH",
+      "confidence": 0.8
+    },
+    {
+      "before": "MINVOLSET",
+      "after": "VENTMACH",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTMACH",
+      "after": "VENTLUNG",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTLUNG",
+      "after": "VENTALV",
+      "confidence": 0.9
+    },
+    {
+      "before": "VENTALV",
+      "after": "MINVOL",
+      "confidence": 0.8
+    },
+    {
+      "before": "VENTALV",
+      "after": "EXPCO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "VENTALV",
+      "after": "ARTCO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "FIO2",
+      "after": "PVSAT",
+      "confidence": 0.7
+    },
+    {
+      "before": "SHUNT",
+      "after": "SAO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "PVSAT",
+      "after": "SAO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "STROKEVOLUME",
+      "after": "CO",
+      "confidence": 0.9
+    },
+    {
+      "before": "CO",
+      "after": "HR",
+      "confidence": 0.7
+    },
+    {
+      "before": "CO",
+      "after": "BP",
+      "confidence": 0.8
+    },
+    {
+      "before": "HR",
+      "after": "HRSAT",
+      "confidence": 0.7
+    },
+    {
+      "before": "HR",
+      "after": "HREKG",
+      "confidence": 0.7
+    },
+    {
+      "before": "HR",
+      "after": "HRBP",
+      "confidence": 0.7
+    },
+    {
+      "before": "CATECHOL",
+      "after": "HR",
+      "confidence": 0.8
+    },
+    {
+      "before": "CATECHOL",
+      "after": "BP",
+      "confidence": 0.8
+    },
+    {
+      "before": "ERRLOWOUTPUT",
+      "after": "HISTORY",
+      "confidence": 0.6
+    }
+  ],
+  "rationale": "Order based on clinical causality: underlying conditions (hypovolemia, LV failure, anaphylaxis) affect hemodynamics (LVEDV, stroke volume, CO, HR, BP). Ventilation issues (intubation, kinked tube, disconnect) affect lung volumes and gas exchange. Measurements (CVP, PCWP, PAP) are downstream. Error indicators and history are final.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"HYPOVOLEMIA\",\n    \"LVFAILURE\",\n    \"ANAPHYLAXIS\",\n    \"INSUFFANESTH\",\n    \"PULMEMBOLUS\",\n    \"INTUBATION\",\n    \"KINKEDTUBE\",\n    \"DISCONNECT\",\n    \"MINVOLSET\",\n    \"VENTMACH\",\n    \"VENTTUBE\",\n    \"VENTLUNG\",\n    \"VENTALV\",\n    \"FIO2\",\n    \"PRESS\",\n    \"MINVOL\",\n    \"EXPCO2\",\n    \"ARTCO2\",\n    \"SHUNT\",\n    \"PVSAT\",\n    \"SAO2\",\n    \"PAP\",\n    \"TPR\",\n    \"CVP\",\n    \"PCWP\",\n    \"LVEDVOLUME\",\n    \"STROKEVOLUME\",\n    \"CO\",\n    \"HR\",\n    \"BP\",\n    \"HRSAT\",\n    \"HREKG\",\n    \"HRBP\",\n    \"CATECHOL\",\n    \"ERRLOWOUTPUT\",\n    \"ERRCAUTER\",\n    \"HISTORY\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"HYPOVOLEMIA\", \"after\": \"LVEDVOLUME\", \"confidence\": 0.9},\n    {\"before\": \"LVFAILURE\", \"after\": \"STROKEVOLUME\", \"confidence\": 0.9},\n    {\"before\": \"PULMEMBOLUS\", \"after\": \"PAP\", \"confidence\": 0.8},\n    {\"before\": \"INTUBATION\", \"after\": \"VENTTUBE\", \"confidence\": 0.9},\n    {\"before\": \"KINKEDTUBE\", \"after\": \"VENTTUBE\", \"confidence\": 0.8},\n    {\"before\": \"DISCONNECT\", \"after\": \"VENTMACH\", \"confidence\": 0.8},\n    {\"before\": \"MINVOLSET\", \"after\": \"VENTMACH\", \"confidence\": 0.9},\n    {\"before\": \"VENTMACH\", \"after\": \"VENTLUNG\", \"confidence\": 0.9},\n    {\"before\": \"VENTLUNG\", \"after\": \"VENTALV\", \"confidence\": 0.9},\n    {\"before\": \"VENTALV\", \"after\": \"MINVOL\", \"confidence\": 0.8},\n    {\"before\": \"VENTALV\", \"after\": \"EXPCO2\", \"confidence\": 0.8},\n    {\"before\": \"VENTALV\", \"after\": \"ARTCO2\", \"confidence\": 0.8},\n    {\"before\": \"FIO2\", \"after\": \"PVSAT\", \"confidence\": 0.7},\n    {\"before\": \"SHUNT\", \"after\": \"SAO2\", \"confidence\": 0.8},\n    {\"before\": \"PVSAT\", \"after\": \"SAO2\", \"confidence\": 0.8},\n    {\"before\": \"STROKEVOLUME\", \"after\": \"CO\", \"confidence\": 0.9},\n    {\"before\": \"CO\", \"after\": \"HR\", \"confidence\": 0.7},\n    {\"before\": \"CO\", \"after\": \"BP\", \"confidence\": 0.8},\n    {\"before\": \"HR\", \"after\": \"HRSAT\", \"confidence\": 0.7},\n    {\"before\": \"HR\", \"after\": \"HREKG\", \"confidence\": 0.7},\n    {\"before\": \"HR\", \"after\": \"HRBP\", \"confidence\": 0.7},\n    {\"before\": \"CATECHOL\", \"after\": \"HR\", \"confidence\": 0.8},\n    {\"before\": \"CATECHOL\", \"after\": \"BP\", \"confidence\": 0.8},\n    {\"before\": \"ERRLOWOUTPUT\", \"after\": \"HISTORY\", \"confidence\": 0.6}\n  ],\n  \"rationale\": \"Order based on clinical causality: underlying conditions (hypovolemia, LV failure, anaphylaxis) affect hemodynamics (LVEDV, stroke volume, CO, HR, BP). Ventilation issues (intubation, kinked tube, disconnect) affect lung volumes and gas exchange. Measurements (CVP, PCWP, PAP) are downstream. Error indicators and history are final.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 7.5026,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\alarm\\deepseek-v4-flash__full__order.json"
+}

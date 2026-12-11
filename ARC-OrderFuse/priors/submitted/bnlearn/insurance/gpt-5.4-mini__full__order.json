@@ -1,0 +1,119 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:29.610356+00:00",
+  "prompt_hash": "92d3fac034187077",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "HomeBase",
+    "GoodStudent",
+    "RiskAversion",
+    "DrivingSkill",
+    "SeniorTrain",
+    "Mileage",
+    "VehicleYear",
+    "MakeModel",
+    "CarValue",
+    "ThisCarCost",
+    "PropCost",
+    "OtherCar",
+    "OtherCarCost",
+    "RuggedAuto",
+    "Airbag",
+    "Antilock",
+    "Cushioning",
+    "AntiTheft",
+    "Theft",
+    "Accident",
+    "DrivHist",
+    "DrivQuality",
+    "ThisCarDam",
+    "MedCost",
+    "ILiCost"
+  ],
+  "confidence": 0.74,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "GoodStudent",
+      "confidence": 0.97
+    },
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.95
+    },
+    {
+      "before": "Age",
+      "after": "SeniorTrain",
+      "confidence": 0.9
+    },
+    {
+      "before": "SocioEcon",
+      "after": "HomeBase",
+      "confidence": 0.78
+    },
+    {
+      "before": "RiskAversion",
+      "after": "DrivingSkill",
+      "confidence": 0.86
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "Accident",
+      "confidence": 0.88
+    },
+    {
+      "before": "VehicleYear",
+      "after": "CarValue",
+      "confidence": 0.92
+    },
+    {
+      "before": "MakeModel",
+      "after": "CarValue",
+      "confidence": 0.96
+    },
+    {
+      "before": "CarValue",
+      "after": "Theft",
+      "confidence": 0.83
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.97
+    },
+    {
+      "before": "Accident",
+      "after": "DrivHist",
+      "confidence": 0.89
+    },
+    {
+      "before": "ThisCarDam",
+      "after": "MedCost",
+      "confidence": 0.93
+    },
+    {
+      "before": "Accident",
+      "after": "ILiCost",
+      "confidence": 0.85
+    }
+  ],
+  "rationale": "Older, socioeconomic, and preference variables plausibly shape driving behavior and training. Vehicle attributes affect car value, theft risk, and safety equipment. Accidents and theft then generate damage and insurance costs. Post-event variables like damage history and liability cost are downstream outcomes. This is a semantic prior, not a verified causal graph.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"SocioEcon\",\n    \"HomeBase\",\n    \"GoodStudent\",\n    \"RiskAversion\",\n    \"DrivingSkill\",\n    \"SeniorTrain\",\n    \"Mileage\",\n    \"VehicleYear\",\n    \"MakeModel\",\n    \"CarValue\",\n    \"ThisCarCost\",\n    \"PropCost\",\n    \"OtherCar\",\n    \"OtherCarCost\",\n    \"RuggedAuto\",\n    \"Airbag\",\n    \"Antilock\",\n    \"Cushioning\",\n    \"AntiTheft\",\n    \"Theft\",\n    \"Accident\",\n    \"DrivHist\",\n    \"DrivQuality\",\n    \"ThisCarDam\",\n    \"MedCost\",\n    \"ILiCost\"\n  ],\n  \"confidence\": 0.74,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"GoodStudent\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"DrivingSkill\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"SeniorTrain\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"SocioEcon\",\n      \"after\": \"HomeBase\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"RiskAversion\",\n      \"after\": \"DrivingSkill\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"DrivingSkill\",\n      \"after\": \"Accident\",\n      \"confidence\": 0.88\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"MakeModel\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.96\n    },\n    {\n      \"before\": \"CarValue\",\n      \"after\": \"Theft\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ThisCarDam\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"DrivHist\",\n      \"confidence\": 0.89\n    },\n    {\n      \"before\": \"ThisCarDam\",\n      \"after\": \"MedCost\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ILiCost\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"rationale\": \"Older, socioeconomic, and preference variables plausibly shape driving behavior and training. Vehicle attributes affect car value, theft risk, and safety equipment. Accidents and theft then generate damage and insurance costs. Post-event variables like damage history and liability cost are downstream outcomes. This is a semantic prior, not a verified causal graph.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.7749,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\gpt-5.4-mini__full__order.json"
+}

@@ -1,0 +1,74 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "asia_m",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:24.161434+00:00",
+  "prompt_hash": "b13b600f4ab89322",
+  "ordered_nodes": [
+    "smoking",
+    "visit to Asia",
+    "tuberculosis",
+    "lung cancer",
+    "bronchitis",
+    "positive X-ray",
+    "dyspnoea"
+  ],
+  "confidence": 0.79,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "visit to Asia",
+      "after": "tuberculosis",
+      "confidence": 0.95
+    },
+    {
+      "before": "smoking",
+      "after": "lung cancer",
+      "confidence": 0.97
+    },
+    {
+      "before": "smoking",
+      "after": "bronchitis",
+      "confidence": 0.92
+    },
+    {
+      "before": "tuberculosis",
+      "after": "positive X-ray",
+      "confidence": 0.9
+    },
+    {
+      "before": "lung cancer",
+      "after": "dyspnoea",
+      "confidence": 0.86
+    },
+    {
+      "before": "bronchitis",
+      "after": "dyspnoea",
+      "confidence": 0.84
+    },
+    {
+      "before": "tuberculosis",
+      "after": "dyspnoea",
+      "confidence": 0.78
+    },
+    {
+      "before": "lung cancer",
+      "after": "positive X-ray",
+      "confidence": 0.83
+    }
+  ],
+  "rationale": "Smoking and Asia travel are upstream risk factors. Tuberculosis and lung cancer are disease causes, with bronchitis also upstream of symptoms. Positive X-ray is a diagnostic result downstream of disease, while dyspnoea is a later symptom/outcome influenced by lung conditions and bronchitis.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"smoking\",\n    \"visit to Asia\",\n    \"tuberculosis\",\n    \"lung cancer\",\n    \"bronchitis\",\n    \"positive X-ray\",\n    \"dyspnoea\"\n  ],\n  \"confidence\": 0.79,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"visit to Asia\",\n      \"after\": \"tuberculosis\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"smoking\",\n      \"after\": \"lung cancer\",\n      \"confidence\": 0.97\n    },\n    {\n      \"before\": \"smoking\",\n      \"after\": \"bronchitis\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"tuberculosis\",\n      \"after\": \"positive X-ray\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"lung cancer\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"bronchitis\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"tuberculosis\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"lung cancer\",\n      \"after\": \"positive X-ray\",\n      \"confidence\": 0.83\n    }\n  ],\n  \"rationale\": \"Smoking and Asia travel are upstream risk factors. Tuberculosis and lung cancer are disease causes, with bronchitis also upstream of symptoms. Positive X-ray is a diagnostic result downstream of disease, while dyspnoea is a later symptom/outcome influenced by lung conditions and bronchitis.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.9131,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\asia_m\\gpt-5.4-mini__state_only__order.json"
+}

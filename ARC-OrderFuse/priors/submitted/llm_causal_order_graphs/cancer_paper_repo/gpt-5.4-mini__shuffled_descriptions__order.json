@@ -1,0 +1,52 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "cancer_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:04.430207+00:00",
+  "prompt_hash": "971300b98259c89c",
+  "ordered_nodes": [
+    "smoker",
+    "pollution",
+    "cancer",
+    "xray",
+    "dyspnoea"
+  ],
+  "confidence": 0.31,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "smoker",
+      "after": "cancer",
+      "confidence": 0.82
+    },
+    {
+      "before": "pollution",
+      "after": "cancer",
+      "confidence": 0.8
+    },
+    {
+      "before": "cancer",
+      "after": "xray",
+      "confidence": 0.72
+    },
+    {
+      "before": "xray",
+      "after": "dyspnoea",
+      "confidence": 0.68
+    }
+  ],
+  "rationale": "Using the semantic labels as a causal prior, smoking habit and pollution are upstream risk factors, cancer is a downstream disease outcome, and xray/positive xray result and dyspnoea are later manifestations or measurements. The descriptions are shuffled, so this ordering is only a plausible prior rather than ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"smoker\", \"pollution\", \"cancer\", \"xray\", \"dyspnoea\"],\n  \"confidence\": 0.31,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"smoker\",\n      \"after\": \"cancer\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"pollution\",\n      \"after\": \"cancer\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"cancer\",\n      \"after\": \"xray\",\n      \"confidence\": 0.72\n    },\n    {\n      \"before\": \"xray\",\n      \"after\": \"dyspnoea\",\n      \"confidence\": 0.68\n    }\n  ],\n  \"rationale\": \"Using the semantic labels as a causal prior, smoking habit and pollution are upstream risk factors, cancer is a downstream disease outcome, and xray/positive xray result and dyspnoea are later manifestations or measurements. The descriptions are shuffled, so this ordering is only a plausible prior rather than ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.1167,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\cancer_paper_repo\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

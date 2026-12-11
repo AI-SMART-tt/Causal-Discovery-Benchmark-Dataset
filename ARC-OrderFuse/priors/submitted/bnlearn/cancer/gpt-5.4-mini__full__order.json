@@ -1,0 +1,52 @@
+{
+  "collection": "bnlearn",
+  "dataset": "cancer",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:57:12.228668+00:00",
+  "prompt_hash": "e2be921c56a42de0",
+  "ordered_nodes": [
+    "Pollution",
+    "Smoker",
+    "Cancer",
+    "Xray",
+    "Dyspnoea"
+  ],
+  "confidence": 0.91,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Pollution",
+      "after": "Cancer",
+      "confidence": 0.92
+    },
+    {
+      "before": "Smoker",
+      "after": "Cancer",
+      "confidence": 0.92
+    },
+    {
+      "before": "Cancer",
+      "after": "Xray",
+      "confidence": 0.95
+    },
+    {
+      "before": "Cancer",
+      "after": "Dyspnoea",
+      "confidence": 0.95
+    }
+  ],
+  "rationale": "Pollution and smoking are upstream risk factors. Cancer is the disease outcome caused by those risks. Xray is a diagnostic measurement taken after cancer exists, and dyspnoea is a downstream symptom or effect of cancer. The exact ordering between Pollution and Smoker is uncertain, so they are placed first as parallel causes.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Pollution\", \"Smoker\", \"Cancer\", \"Xray\", \"Dyspnoea\"],\n  \"confidence\": 0.91,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Pollution\", \"after\": \"Cancer\", \"confidence\": 0.92},\n    {\"before\": \"Smoker\", \"after\": \"Cancer\", \"confidence\": 0.92},\n    {\"before\": \"Cancer\", \"after\": \"Xray\", \"confidence\": 0.95},\n    {\"before\": \"Cancer\", \"after\": \"Dyspnoea\", \"confidence\": 0.95}\n  ],\n  \"rationale\": \"Pollution and smoking are upstream risk factors. Cancer is the disease outcome caused by those risks. Xray is a diagnostic measurement taken after cancer exists, and dyspnoea is a downstream symptom or effect of cancer. The exact ordering between Pollution and Smoker is uncertain, so they are placed first as parallel causes.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.293,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\cancer\\gpt-5.4-mini__full__order.json"
+}

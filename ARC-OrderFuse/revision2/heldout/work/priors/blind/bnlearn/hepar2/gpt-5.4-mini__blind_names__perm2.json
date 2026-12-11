@@ -1,0 +1,286 @@
+{
+  "collection": "bnlearn",
+  "dataset": "hepar2",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "blind_names",
+  "listing_perm": 2,
+  "created_at": "2026-12-05T15:04:01.650996+00:00",
+  "prompt_hash": "ad78bbdd809d0265",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"amylase\"\n  },\n  {\n    \"id\": \"carcinoma\"\n  },\n  {\n    \"id\": \"THepatitis\"\n  },\n  {\n    \"id\": \"vh_amn\"\n  },\n  {\n    \"id\": \"ggtp\"\n  },\n  {\n    \"id\": \"anorexia\"\n  },\n  {\n    \"id\": \"age\"\n  },\n  {\n    \"id\": \"alcoholism\"\n  },\n  {\n    \"id\": \"hbsag_anti\"\n  },\n  {\n    \"id\": \"phosphatase\"\n  },\n  {\n    \"id\": \"hbeag\"\n  },\n  {\n    \"id\": \"ascites\"\n  },\n  {\n    \"id\": \"transfusion\"\n  },\n  {\n    \"id\": \"hospital\"\n  },\n  {\n    \"id\": \"fatigue\"\n  },\n  {\n    \"id\": \"joints\"\n  },\n  {\n    \"id\": \"nausea\"\n  },\n  {\n    \"id\": \"density\"\n  },\n  {\n    \"id\": \"hepatomegaly\"\n  },\n  {\n    \"id\": \"fat\"\n  },\n  {\n    \"id\": \"le_cells\"\n  },\n  {\n    \"id\": \"proteins\"\n  },\n  {\n    \"id\": \"PBC\"\n  },\n  {\n    \"id\": \"obesity\"\n  },\n  {\n    \"id\": \"gallstones\"\n  },\n  {\n    \"id\": \"upper_pain\"\n  },\n  {\n    \"id\": \"itching\"\n  },\n  {\n    \"id\": \"Cirrhosis\"\n  },\n  {\n    \"id\": \"cholesterol\"\n  },\n  {\n    \"id\": \"pain\"\n  },\n  {\n    \"id\": \"bilirubin\"\n  },\n  {\n    \"id\": \"ast\"\n  },\n  {\n    \"id\": \"pain_ruq\"\n  },\n  {\n    \"id\": \"flatulence\"\n  },\n  {\n    \"id\": \"Steatosis\"\n  },\n  {\n    \"id\": \"irregular_liver\"\n  },\n  {\n    \"id\": \"edge\"\n  },\n  {\n    \"id\": \"alcohol\"\n  },\n  {\n    \"id\": \"inr\"\n  },\n  {\n    \"id\": \"injections\"\n  },\n  {\n    \"id\": \"alt\"\n  },\n  {\n    \"id\": \"consciousness\"\n  },\n  {\n    \"id\": \"Hyperbilirubinemia\"\n  },\n  {\n    \"id\": \"edema\"\n  },\n  {\n    \"id\": \"albumin\"\n  },\n  {\n    \"id\": \"encephalopathy\"\n  },\n  {\n    \"id\": \"hcv_anti\"\n  },\n  {\n    \"id\": \"surgery\"\n  },\n  {\n    \"id\": \"triglycerides\"\n  },\n  {\n    \"id\": \"RHepatitis\"\n  },\n  {\n    \"id\": \"choledocholithotomy\"\n  },\n  {\n    \"id\": \"sex\"\n  },\n  {\n    \"id\": \"ama\"\n  },\n  {\n    \"id\": \"palms\"\n  },\n  {\n    \"id\": \"urea\"\n  },\n  {\n    \"id\": \"jaundice\"\n  },\n  {\n    \"id\": \"ESR\"\n  },\n  {\n    \"id\": \"diabetes\"\n  },\n  {\n    \"id\": \"hbsag\"\n  },\n  {\n    \"id\": \"hbc_anti\"\n  },\n  {\n    \"id\": \"hepatotoxic\"\n  },\n  {\n    \"id\": \"skin\"\n  },\n  {\n    \"id\": \"spleen\"\n  },\n  {\n    \"id\": \"fibrosis\"\n  },\n  {\n    \"id\": \"ChHepatitis\"\n  },\n  {\n    \"id\": \"hepatalgia\"\n  },\n  {\n    \"id\": \"platelet\"\n  },\n  {\n    \"id\": \"bleeding\"\n  },\n  {\n    \"id\": \"pressure_ruq\"\n  },\n  {\n    \"id\": \"spiders\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"age\",\n    \"sex\",\n    \"alcohol\",\n    \"alcoholism\",\n    \"obesity\",\n    \"diabetes\",\n    \"transfusion\",\n    \"injections\",\n    \"surgery\",\n    \"hospital\",\n    \"choledocholithotomy\",\n    \"hepatotoxic\",\n    \"fat\",\n    \"gallstones\",\n    \"hbsag\",\n    \"hbc_anti\",\n    \"hbsag_anti\",\n    \"hbeag\",\n    \"hcv_anti\",\n    \"ama\",\n    \"vh_amn\",\n    \"fibrosis\",\n    \"Steatosis\",\n    \"PBC\",\n    \"RHepatitis\",\n    \"ChHepatitis\",\n    \"THepatitis\",\n    \"carcinoma\",\n    \"Cirrhosis\",\n    \"gallstones\",\n    \"cholesterol\",\n    \"triglycerides\",\n    \"density\",\n    \"fatigue\",\n    \"nausea\",\n    \"pain\",\n    \"upper_pain\",\n    \"hepatalgia\",\n    \"pain_ruq\",\n    \"pressure_ruq\",\n    \"flatulence\",\n    \"anorexia\",\n    \"joints\",\n    \"itching\",\n    \"jaundice\",\n    \"Hyperbilirubinemia\",\n    \"bilirubin\",\n    \"ast\",\n    \"alt\",\n    \"ggtp\",\n    \"phosphatase\",\n    \"amylase\",\n    \"albumin\",\n    \"proteins\",\n    \"urea\",\n    \"inr\",\n    \"platelet\",\n    \"ESR\",\n    \"edema\",\n    \"ascites\",\n    \"hepatomegaly\",\n    \"irregular_liver\",\n    \"edge\",\n    \"spleen\",\n    \"palms\",\n    \"spiders\",\n    \"skin\",\n    \"bleeding\",\n    \"encephalopathy\",\n    \"consciousness\",\n    \"le_cells\"\n  ],\n  \"confidence\": 0.44,\n  \"high_confidence_pairs\": [\n    {\"before\": \"age\", \"after\": \"Cirrhosis\", \"confidence\": 0.72},\n    {\"before\": \"sex\", \"after\": \"alcoholism\", \"confidence\": 0.6},\n    {\"before\": \"alcohol\", \"after\": \"alcoholism\", \"confidence\": 0.8},\n    {\"before\": \"alcoholism\", \"after\": \"Cirrhosis\", \"confidence\": 0.67},\n    {\"before\": \"obesity\", \"after\": \"Steatosis\", \"confidence\": 0.74},\n    {\"before\": \"diabetes\", \"after\": \"Steatosis\", \"confidence\": 0.64},\n    {\"before\": \"transfusion\", \"after\": \"hcv_anti\", \"confidence\": 0.68},\n    {\"before\": \"injections\", \"after\": \"hcv_anti\", \"confidence\": 0.62},\n    {\"before\": \"hbsag\", \"after\": \"hbeag\", \"confidence\": 0.73},\n    {\"before\": \"hbsag\", \"after\": \"hbc_anti\", \"confidence\": 0.7},\n    {\"before\": \"hcv_anti\", \"after\": \"ChHepatitis\", \"confidence\": 0.7},\n    {\"before\": \"fibrosis\", \"after\": \"Cirrhosis\", \"confidence\": 0.77},\n    {\"before\": \"Cirrhosis\", \"after\": \"ascites\", \"confidence\": 0.82},\n    {\"before\": \"Cirrhosis\", \"after\": \"encephalopathy\", \"confidence\": 0.8},\n    {\"before\": \"Cirrhosis\", \"after\": \"edema\", \"confidence\": 0.68},\n    {\"before\": \"bilirubin\", \"after\": \"jaundice\", \"confidence\": 0.84},\n    {\"before\": \"bilirubin\", \"after\": \"Hyperbilirubinemia\", \"confidence\": 0.9},\n    {\"before\": \"alt\", \"after\": \"bilirubin\", \"confidence\": 0.42},\n    {\"before\": \"albumin\", \"after\": \"ascites\", \"confidence\": 0.76},\n    {\"before\": \"inr\", \"after\": \"bleeding\", \"confidence\": 0.7},\n    {\"before\": \"platelet\", \"after\": \"bleeding\", \"confidence\": 0.74},\n    {\"before\": \"pressure_ruq\", \"after\": \"pain_ruq\", \"confidence\": 0.63},\n    {\"before\": \"hepatomegaly\", \"after\": \"irregular_liver\", \"confidence\": 0.58},\n    {\"before\": \"spiders\", \"after\": \"Cirrhosis\", \"confidence\": 0.57}\n  ],\n  \"rationale\": \"I ordered demographic and exposure/risk factors first, then infection markers and chronic liver disease etiologies, followed by fibrosis/cirrhosis and metabolic liver disease, then symptoms, labs, physical findings, and complications. Some nodes are ambiguous or overlapping across hepatitis and liver disease entities, so this is only a plausible causal prior, not ground truth.\"\n}",
+  "id_map": {
+    "amylase": "amylase",
+    "carcinoma": "carcinoma",
+    "THepatitis": "THepatitis",
+    "vh_amn": "vh_amn",
+    "ggtp": "ggtp",
+    "anorexia": "anorexia",
+    "age": "age",
+    "alcoholism": "alcoholism",
+    "hbsag_anti": "hbsag_anti",
+    "phosphatase": "phosphatase",
+    "hbeag": "hbeag",
+    "ascites": "ascites",
+    "transfusion": "transfusion",
+    "hospital": "hospital",
+    "fatigue": "fatigue",
+    "joints": "joints",
+    "nausea": "nausea",
+    "density": "density",
+    "hepatomegaly": "hepatomegaly",
+    "fat": "fat",
+    "le_cells": "le_cells",
+    "proteins": "proteins",
+    "PBC": "PBC",
+    "obesity": "obesity",
+    "gallstones": "gallstones",
+    "upper_pain": "upper_pain",
+    "itching": "itching",
+    "Cirrhosis": "Cirrhosis",
+    "cholesterol": "cholesterol",
+    "pain": "pain",
+    "bilirubin": "bilirubin",
+    "ast": "ast",
+    "pain_ruq": "pain_ruq",
+    "flatulence": "flatulence",
+    "Steatosis": "Steatosis",
+    "irregular_liver": "irregular_liver",
+    "edge": "edge",
+    "alcohol": "alcohol",
+    "inr": "inr",
+    "injections": "injections",
+    "alt": "alt",
+    "consciousness": "consciousness",
+    "Hyperbilirubinemia": "Hyperbilirubinemia",
+    "edema": "edema",
+    "albumin": "albumin",
+    "encephalopathy": "encephalopathy",
+    "hcv_anti": "hcv_anti",
+    "surgery": "surgery",
+    "triglycerides": "triglycerides",
+    "RHepatitis": "RHepatitis",
+    "choledocholithotomy": "choledocholithotomy",
+    "sex": "sex",
+    "ama": "ama",
+    "palms": "palms",
+    "urea": "urea",
+    "jaundice": "jaundice",
+    "ESR": "ESR",
+    "diabetes": "diabetes",
+    "hbsag": "hbsag",
+    "hbc_anti": "hbc_anti",
+    "hepatotoxic": "hepatotoxic",
+    "skin": "skin",
+    "spleen": "spleen",
+    "fibrosis": "fibrosis",
+    "ChHepatitis": "ChHepatitis",
+    "hepatalgia": "hepatalgia",
+    "platelet": "platelet",
+    "bleeding": "bleeding",
+    "pressure_ruq": "pressure_ruq",
+    "spiders": "spiders"
+  },
+  "ordered_nodes": [
+    "age",
+    "sex",
+    "alcohol",
+    "alcoholism",
+    "obesity",
+    "diabetes",
+    "transfusion",
+    "injections",
+    "surgery",
+    "hospital",
+    "choledocholithotomy",
+    "hepatotoxic",
+    "fat",
+    "gallstones",
+    "hbsag",
+    "hbc_anti",
+    "hbsag_anti",
+    "hbeag",
+    "hcv_anti",
+    "ama",
+    "vh_amn",
+    "fibrosis",
+    "Steatosis",
+    "PBC",
+    "RHepatitis",
+    "ChHepatitis",
+    "THepatitis",
+    "carcinoma",
+    "Cirrhosis",
+    "cholesterol",
+    "triglycerides",
+    "density",
+    "fatigue",
+    "nausea",
+    "pain",
+    "upper_pain",
+    "hepatalgia",
+    "pain_ruq",
+    "pressure_ruq",
+    "flatulence",
+    "anorexia",
+    "joints",
+    "itching",
+    "jaundice",
+    "Hyperbilirubinemia",
+    "bilirubin",
+    "ast",
+    "alt",
+    "ggtp",
+    "phosphatase",
+    "amylase",
+    "albumin",
+    "proteins",
+    "urea",
+    "inr",
+    "platelet",
+    "ESR",
+    "edema",
+    "ascites",
+    "hepatomegaly",
+    "irregular_liver",
+    "edge",
+    "spleen",
+    "palms",
+    "spiders",
+    "skin",
+    "bleeding",
+    "encephalopathy",
+    "consciousness",
+    "le_cells"
+  ],
+  "confidence": 0.44,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "age",
+      "after": "Cirrhosis",
+      "confidence": 0.72
+    },
+    {
+      "before": "sex",
+      "after": "alcoholism",
+      "confidence": 0.6
+    },
+    {
+      "before": "alcohol",
+      "after": "alcoholism",
+      "confidence": 0.8
+    },
+    {
+      "before": "alcoholism",
+      "after": "Cirrhosis",
+      "confidence": 0.67
+    },
+    {
+      "before": "obesity",
+      "after": "Steatosis",
+      "confidence": 0.74
+    },
+    {
+      "before": "diabetes",
+      "after": "Steatosis",
+      "confidence": 0.64
+    },
+    {
+      "before": "transfusion",
+      "after": "hcv_anti",
+      "confidence": 0.68
+    },
+    {
+      "before": "injections",
+      "after": "hcv_anti",
+      "confidence": 0.62
+    },
+    {
+      "before": "hbsag",
+      "after": "hbeag",
+      "confidence": 0.73
+    },
+    {
+      "before": "hbsag",
+      "after": "hbc_anti",
+      "confidence": 0.7
+    },
+    {
+      "before": "hcv_anti",
+      "after": "ChHepatitis",
+      "confidence": 0.7
+    },
+    {
+      "before": "fibrosis",
+      "after": "Cirrhosis",
+      "confidence": 0.77
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "ascites",
+      "confidence": 0.82
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "encephalopathy",
+      "confidence": 0.8
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "edema",
+      "confidence": 0.68
+    },
+    {
+      "before": "bilirubin",
+      "after": "jaundice",
+      "confidence": 0.84
+    },
+    {
+      "before": "bilirubin",
+      "after": "Hyperbilirubinemia",
+      "confidence": 0.9
+    },
+    {
+      "before": "alt",
+      "after": "bilirubin",
+      "confidence": 0.42
+    },
+    {
+      "before": "albumin",
+      "after": "ascites",
+      "confidence": 0.76
+    },
+    {
+      "before": "inr",
+      "after": "bleeding",
+      "confidence": 0.7
+    },
+    {
+      "before": "platelet",
+      "after": "bleeding",
+      "confidence": 0.74
+    },
+    {
+      "before": "pressure_ruq",
+      "after": "pain_ruq",
+      "confidence": 0.63
+    },
+    {
+      "before": "hepatomegaly",
+      "after": "irregular_liver",
+      "confidence": 0.58
+    },
+    {
+      "before": "spiders",
+      "after": "Cirrhosis",
+      "confidence": 0.57
+    }
+  ],
+  "rationale": "I ordered demographic and exposure/risk factors first, then infection markers and chronic liver disease etiologies, followed by fibrosis/cirrhosis and metabolic liver disease, then symptoms, labs, physical findings, and complications. Some nodes are ambiguous or overlapping across hepatitis and liver disease entities, so this is only a plausible causal prior, not ground truth.",
+  "direct_edge_accuracy": 0.756098,
+  "pair_accuracy": 0.924409
+}

@@ -1,0 +1,33 @@
+{
+  "collection": "bnlearn",
+  "dataset": "asia",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:39:27.649884+00:00",
+  "prompt_hash": "c2016fd9b5ca31e0",
+  "ordered_nodes": [
+    "asia",
+    "smoke",
+    "tub",
+    "lung",
+    "bronc",
+    "either",
+    "xray",
+    "dysp"
+  ],
+  "confidence": 0.9,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [],
+  "rationale": "Repaired malformed JSON, completing missing fields and arrays.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"asia\",\n    \"smoke\",\n    \"tub\",\n    \"lung\",\n    \"bronc\",\n    \"either\",\n    \"xray\",\n    \"dysp\"\n  ],\n  \"confidence\": 0.9,\n  \"high_",
+  "repair_response": "{\n  \"ordered_nodes\": [\n    \"asia\",\n    \"smoke\",\n    \"tub\",\n    \"lung\",\n    \"bronc\",\n    \"either\",\n    \"xray\",\n    \"dysp\"\n  ],\n  \"confidence\": 0.9,\n  \"high_confidence_pairs\": [],\n  \"rationale\": \"Repaired malformed JSON, completing missing fields and arrays.\"\n}",
+  "elapsed_sec": 13.7379,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\asia\\gemini-2.5-flash__full__order.json"
+}

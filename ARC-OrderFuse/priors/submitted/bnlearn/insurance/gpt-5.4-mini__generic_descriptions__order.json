@@ -1,0 +1,117 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:03:10.541759+00:00",
+  "prompt_hash": "f5b1a2ae1b900195",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "HomeBase",
+    "GoodStudent",
+    "RiskAversion",
+    "DrivingSkill",
+    "DrivHist",
+    "SeniorTrain",
+    "Mileage",
+    "VehicleYear",
+    "CarValue",
+    "MakeModel",
+    "RuggedAuto",
+    "Airbag",
+    "Antilock",
+    "Cushioning",
+    "AntiTheft",
+    "Theft",
+    "OtherCar",
+    "OtherCarCost",
+    "DrivQuality",
+    "Accident",
+    "MedCost",
+    "ThisCarDam",
+    "ThisCarCost",
+    "ILiCost",
+    "PropCost"
+  ],
+  "confidence": 0.31,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [
+    "Cost",
+    "Insurance"
+  ],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "SeniorTrain",
+      "confidence": 0.92
+    },
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.84
+    },
+    {
+      "before": "SocioEcon",
+      "after": "CarValue",
+      "confidence": 0.78
+    },
+    {
+      "before": "VehicleYear",
+      "after": "CarValue",
+      "confidence": 0.83
+    },
+    {
+      "before": "MakeModel",
+      "after": "RuggedAuto",
+      "confidence": 0.86
+    },
+    {
+      "before": "MakeModel",
+      "after": "Airbag",
+      "confidence": 0.8
+    },
+    {
+      "before": "MakeModel",
+      "after": "Antilock",
+      "confidence": 0.8
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.93
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarCost",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "ILiCost",
+      "confidence": 0.88
+    },
+    {
+      "before": "Theft",
+      "after": "AntiTheft",
+      "confidence": 0.85
+    },
+    {
+      "before": "CarValue",
+      "after": "Theft",
+      "confidence": 0.76
+    }
+  ],
+  "rationale": "Older, demographic, and socioeconomic factors are upstream of driving behavior, vehicle choice, and home context. Vehicle attributes and safety features precede accident/theft outcomes, which then drive damage and insurance cost components. Some labels are generic or ambiguous, so the order is only a semantic prior rather than a ground-truth structure.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"SocioEcon\",\n    \"HomeBase\",\n    \"GoodStudent\",\n    \"RiskAversion\",\n    \"DrivingSkill\",\n    \"DrivHist\",\n    \"SeniorTrain\",\n    \"Mileage\",\n    \"VehicleYear\",\n    \"CarValue\",\n    \"MakeModel\",\n    \"RuggedAuto\",\n    \"Airbag\",\n    \"Antilock\",\n    \"Cushioning\",\n    \"AntiTheft\",\n    \"Theft\",\n    \"OtherCar\",\n    \"OtherCarCost\",\n    \"DrivQuality\",\n    \"Accident\",\n    \"MedCost\",\n    \"ThisCarDam\",\n    \"ThisCarCost\",\n    \"ILiCost\",\n    \"PropCost\",\n    \"Cost\",\n    \"Insurance\"\n  ],\n  \"confidence\": 0.31,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"SeniorTrain\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"DrivingSkill\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"SocioEcon\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"MakeModel\",\n      \"after\": \"RuggedAuto\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"MakeModel\",\n      \"after\": \"Airbag\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"MakeModel\",\n      \"after\": \"Antilock\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ThisCarDam\",\n      \"confidence\": 0.93\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ThisCarCost\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ILiCost\",\n      \"confidence\": 0.88\n    },\n    {\n      \"before\": \"Theft\",\n      \"after\": \"AntiTheft\",\n      \"confidence\": 0.85\n    },\n    {\n      \"before\": \"CarValue\",\n      \"after\": \"Theft\",\n      \"confidence\": 0.76\n    }\n  ],\n  \"rationale\": \"Older, demographic, and socioeconomic factors are upstream of driving behavior, vehicle choice, and home context. Vehicle attributes and safety features precede accident/theft outcomes, which then drive damage and insurance cost components. Some labels are generic or ambiguous, so the order is only a semantic prior rather than a ground-truth structure.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.6445,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\gpt-5.4-mini__generic_descriptions__order.json"
+}

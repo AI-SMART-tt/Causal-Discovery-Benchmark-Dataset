@@ -1,0 +1,104 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:38.728985+00:00",
+  "prompt_hash": "d9eef3bcac865bc2",
+  "ordered_nodes": [
+    "Age",
+    "HomeBase",
+    "SocioEcon",
+    "RiskAversion",
+    "DrivingSkill",
+    "GoodStudent",
+    "SeniorTrain",
+    "VehicleYear",
+    "Mileage",
+    "MakeModel",
+    "CarValue",
+    "RuggedAuto",
+    "AntiTheft",
+    "Antilock",
+    "Airbag",
+    "Cushioning",
+    "ThisCarCost",
+    "Theft",
+    "Accident",
+    "DrivHist",
+    "DrivQuality",
+    "ThisCarDam",
+    "OtherCar",
+    "OtherCarCost",
+    "MedCost",
+    "ILiCost",
+    "PropCost"
+  ],
+  "confidence": 0.74,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "GoodStudent",
+      "confidence": 0.95
+    },
+    {
+      "before": "Age",
+      "after": "SeniorTrain",
+      "confidence": 0.9
+    },
+    {
+      "before": "SocioEcon",
+      "after": "HomeBase",
+      "confidence": 0.75
+    },
+    {
+      "before": "RiskAversion",
+      "after": "DrivingSkill",
+      "confidence": 0.8
+    },
+    {
+      "before": "VehicleYear",
+      "after": "Mileage",
+      "confidence": 0.85
+    },
+    {
+      "before": "VehicleYear",
+      "after": "CarValue",
+      "confidence": 0.9
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "AntiTheft",
+      "after": "Theft",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.95
+    },
+    {
+      "before": "Accident",
+      "after": "DrivHist",
+      "confidence": 0.85
+    }
+  ],
+  "rationale": "Older/household traits plausibly precede training, driving style, vehicle choice, and location. Vehicle age and value affect mileage, cost, and theft protections. Safety features precede damage/outcomes. Accidents and driving history are downstream consequences. Insurance-relevant cost variables are typically determined by upstream vehicle, driver, and loss factors.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"HomeBase\",\n    \"SocioEcon\",\n    \"RiskAversion\",\n    \"DrivingSkill\",\n    \"GoodStudent\",\n    \"SeniorTrain\",\n    \"VehicleYear\",\n    \"Mileage\",\n    \"MakeModel\",\n    \"CarValue\",\n    \"RuggedAuto\",\n    \"AntiTheft\",\n    \"Antilock\",\n    \"Airbag\",\n    \"Cushioning\",\n    \"ThisCarCost\",\n    \"Theft\",\n    \"Accident\",\n    \"DrivHist\",\n    \"DrivQuality\",\n    \"DrivHist\",\n    \"ThisCarDam\",\n    \"OtherCar\",\n    \"OtherCarCost\",\n    \"MedCost\",\n    \"ILiCost\",\n    \"PropCost\"\n  ],\n  \"confidence\": 0.74,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"GoodStudent\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Age\",\n      \"after\": \"SeniorTrain\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"SocioEcon\",\n      \"after\": \"HomeBase\",\n      \"confidence\": 0.75\n    },\n    {\n      \"before\": \"RiskAversion\",\n      \"after\": \"DrivingSkill\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"Mileage\",\n      \"confidence\": 0.85\n    },\n    {\n      \"before\": \"VehicleYear\",\n      \"after\": \"CarValue\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"CarValue\",\n      \"after\": \"ThisCarCost\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"AntiTheft\",\n      \"after\": \"Theft\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"ThisCarDam\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Accident\",\n      \"after\": \"DrivHist\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"rationale\": \"Older/household traits plausibly precede training, driving style, vehicle choice, and location. Vehicle age and value affect mileage, cost, and theft protections. Safety features precede damage/outcomes. Accidents and driving history are downstream consequences. Insurance-relevant cost variables are typically determined by upstream vehicle, driver, and loss factors.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.0001,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\gpt-5.4-mini__state_only__order.json"
+}

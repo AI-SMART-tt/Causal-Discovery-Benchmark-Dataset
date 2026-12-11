@@ -1,0 +1,56 @@
+{
+  "collection": "bnlearn",
+  "dataset": "cancer",
+  "model": "gemini-2.5-flash",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:39:34.564545+00:00",
+  "prompt_hash": "e2be921c56a42de0",
+  "ordered_nodes": [
+    "Pollution",
+    "Smoker",
+    "Cancer",
+    "Dyspnoea",
+    "Xray"
+  ],
+  "confidence": 0.9,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Pollution",
+      "after": "Cancer",
+      "confidence": 0.95
+    },
+    {
+      "before": "Smoker",
+      "after": "Cancer",
+      "confidence": 0.95
+    },
+    {
+      "before": "Cancer",
+      "after": "Dyspnoea",
+      "confidence": 0.95
+    },
+    {
+      "before": "Cancer",
+      "after": "Xray",
+      "confidence": 0.9
+    },
+    {
+      "before": "Dyspnoea",
+      "after": "Xray",
+      "confidence": 0.85
+    }
+  ],
+  "rationale": "Environmental and behavioral factors (Pollution, Smoker) are upstream causes of Cancer. Cancer then leads to symptoms (Dyspnoea) and is detected by diagnostic tests (Xray), which may be prompted by symptoms.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Pollution\",\n    \"Smoker\",\n    \"Cancer\",\n    \"Dyspnoea\",\n    \"Xray\"\n  ],\n  \"confidence\": 0.9,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Pollution\",\n      \"after\": \"Cancer\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Smoker\",\n      \"after\": \"Cancer\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Dyspnoea\",\n      \"confidence\": 0.95\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Xray\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Dyspnoea\",\n      \"after\": \"Xray\",\n      \"confidence\": 0.85\n    }\n  ],\n  \"rationale\": \"Environmental and behavioral factors (Pollution, Smoker) are upstream causes of Cancer. Cancer then leads to symptoms (Dyspnoea) and is detected by diagnostic tests (Xray), which may be prompted by symptoms.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 6.9113,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\cancer\\gemini-2.5-flash__full__order.json"
+}

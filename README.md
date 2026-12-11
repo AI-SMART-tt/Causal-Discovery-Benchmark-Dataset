@@ -91,6 +91,13 @@ python generators/download_public_datasets.py
 The script writes to the repository's `datasets/` and `metadata/` directories.
 Review those locations before replacing an existing release.
 
+## ARC-OrderFuse
+
+The [`ARC-OrderFuse/`](ARC-OrderFuse/README.md) folder contains the ARC-OrderFuse code, the cached LLM
+responses, the cached base-learner outputs and the per-run results. Its README gives step-by-step commands
+that rebuild every result from these files, and `ARC-OrderFuse/revision2/` holds the additional analyses,
+including the held-out benchmark.
+
 ## License and attribution
 
 The repository's MIT license covers original code and documentation. Source

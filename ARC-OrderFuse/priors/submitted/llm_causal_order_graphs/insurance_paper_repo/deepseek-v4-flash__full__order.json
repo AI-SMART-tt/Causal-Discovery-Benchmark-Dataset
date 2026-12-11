@@ -1,0 +1,88 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "insurance_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:56.386199+00:00",
+  "prompt_hash": "a771010b7fc8afaf",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "HomeBase",
+    "GoodStudent",
+    "DrivingSkill",
+    "SeniorTrain",
+    "RiskAversion",
+    "DrivHist",
+    "DrivQuality",
+    "VehicleYear",
+    "MakeModel",
+    "CarValue",
+    "RuggedAuto",
+    "Mileage",
+    "Antilock",
+    "Airbag",
+    "Cushioning",
+    "AntiTheft",
+    "ThisCarDam",
+    "Accident",
+    "OtherCar",
+    "Theft",
+    "ThisCarCost",
+    "OtherCarCost",
+    "PropCost",
+    "MedCost",
+    "ILiCost"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.9
+    },
+    {
+      "before": "SocioEcon",
+      "after": "CarValue",
+      "confidence": 0.8
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivQuality",
+      "confidence": 0.8
+    },
+    {
+      "before": "MakeModel",
+      "after": "CarValue",
+      "confidence": 0.9
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "MedCost",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Order based on temporal and causal plausibility: demographics and background precede driving behavior and car characteristics, which precede accidents and costs. High confidence pairs reflect strong semantic dependencies.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Age\", \"SocioEcon\", \"HomeBase\", \"GoodStudent\", \"DrivingSkill\", \"SeniorTrain\", \"RiskAversion\", \"DrivHist\", \"DrivQuality\", \"VehicleYear\", \"MakeModel\", \"CarValue\", \"RuggedAuto\", \"Mileage\", \"Antilock\", \"Airbag\", \"Cushioning\", \"AntiTheft\", \"ThisCarDam\", \"Accident\", \"OtherCar\", \"Theft\", \"ThisCarCost\", \"OtherCarCost\", \"PropCost\", \"MedCost\", \"ILiCost\"],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.9},\n    {\"before\": \"SocioEcon\", \"after\": \"CarValue\", \"confidence\": 0.8},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivQuality\", \"confidence\": 0.8},\n    {\"before\": \"MakeModel\", \"after\": \"CarValue\", \"confidence\": 0.9},\n    {\"before\": \"CarValue\", \"after\": \"ThisCarCost\", \"confidence\": 0.8},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"MedCost\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Order based on temporal and causal plausibility: demographics and background precede driving behavior and car characteristics, which precede accidents and costs. High confidence pairs reflect strong semantic dependencies.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 3.6266,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\insurance_paper_repo\\deepseek-v4-flash__full__order.json"
+}

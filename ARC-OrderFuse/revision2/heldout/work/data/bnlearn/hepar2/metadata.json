@@ -1,0 +1,33 @@
+{
+  "name": "hepar2",
+  "collection": "bnlearn",
+  "title": "HEPAR II",
+  "source": "https://www.bnlearn.com/bnrepository/hepar2/",
+  "source_repository": "https://www.bnlearn.com/bnrepository/",
+  "license_note": "bnlearn repository pages are licensed CC BY-SA; check individual data references.",
+  "context": "Diagnosis of liver disorders.",
+  "reference": "A. Onisko, Probabilistic Causal Models in Medicine: Application to Diagnosis of Liver Disorders, PhD thesis, 2003.",
+  "node_count_repository": 0,
+  "arc_count_repository": 0,
+  "parameter_count_repository": 0,
+  "node_count_parsed": 70,
+  "edge_count_parsed": 123,
+  "sample_sizes": [
+    250,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "csv_generation": "Samples generated from the downloaded BIF CPTs with a fixed seed.",
+  "raw_checksums_sha256": {
+    "hepar2.bif": "d70ffdcc3b698235002898344c98d9645beb277969f29ba7af6f11d7db3f16cc",
+    "hepar2.bif.gz": "f98d4a65c496b79d76b15797e6a6cbeafaff32a17d66a844d8e5b9506d379fcd",
+    "hepar2.dsc": "33a7a6470498494d5c20a255b33d02ec2f3400a53a8560ec3f8b5d2117957966",
+    "hepar2.dsc.gz": "1d4f8634774c4a1a9c1e37c082d423c2cd746e649684ee43f932c563a97a6e5d",
+    "hepar2.net": "bb9daaeee8bb5867f088ae9b24b8907da5b7832ebf038f2a06a6106509d26ebd",
+    "hepar2.net.gz": "2344681cccaf6f0de2ee5ca6627c890c2012cf83f71dbe41d98acd262e339641",
+    "hepar2.rda": "ffb4d94d2e2285f9a07436be496be9199b9afb93181ebab91c1c1d5090006516",
+    "hepar2.rds": "78864980961408d73ebe43e83c6d18180de88b6af0c3c40306184ce4b6c4f668"
+  }
+}

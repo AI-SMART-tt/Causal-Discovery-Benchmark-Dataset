@@ -1,0 +1,52 @@
+{
+  "collection": "bnlearn",
+  "dataset": "cancer",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:18.821117+00:00",
+  "prompt_hash": "ed3cf60e8a07c4df",
+  "ordered_nodes": [
+    "Pollution",
+    "Smoker",
+    "Cancer",
+    "Xray",
+    "Dyspnoea"
+  ],
+  "confidence": 0.87,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Pollution",
+      "after": "Cancer",
+      "confidence": 0.84
+    },
+    {
+      "before": "Smoker",
+      "after": "Cancer",
+      "confidence": 0.92
+    },
+    {
+      "before": "Cancer",
+      "after": "Xray",
+      "confidence": 0.9
+    },
+    {
+      "before": "Cancer",
+      "after": "Dyspnoea",
+      "confidence": 0.88
+    }
+  ],
+  "rationale": "Pollution and smoking are upstream risk factors for cancer. Cancer is the central condition, while Xray and dyspnoea are downstream diagnostic and symptom variables. Pollution and smoking have no clear causal order from names alone, so they are placed early with moderate uncertainty.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Pollution\", \"Smoker\", \"Cancer\", \"Xray\", \"Dyspnoea\"],\n  \"confidence\": 0.87,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Pollution\",\n      \"after\": \"Cancer\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"Smoker\",\n      \"after\": \"Cancer\",\n      \"confidence\": 0.92\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Xray\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Cancer\",\n      \"after\": \"Dyspnoea\",\n      \"confidence\": 0.88\n    }\n  ],\n  \"rationale\": \"Pollution and smoking are upstream risk factors for cancer. Cancer is the central condition, while Xray and dyspnoea are downstream diagnostic and symptom variables. Pollution and smoking have no clear causal order from names alone, so they are placed early with moderate uncertainty.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.0097,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\cancer\\gpt-5.4-mini__names_only__order.json"
+}

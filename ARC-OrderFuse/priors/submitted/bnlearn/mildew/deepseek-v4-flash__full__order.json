@@ -1,0 +1,106 @@
+{
+  "collection": "bnlearn",
+  "dataset": "mildew",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:37.559425+00:00",
+  "prompt_hash": "94fccd5cf36577f3",
+  "ordered_nodes": [
+    "straaling_1",
+    "temp_1",
+    "nedboer_1",
+    "mikro_1",
+    "lai_0",
+    "dm_1",
+    "foto_1",
+    "meldug_1",
+    "middel_1",
+    "straaling_2",
+    "temp_2",
+    "nedboer_2",
+    "mikro_2",
+    "lai_1",
+    "dm_2",
+    "foto_2",
+    "meldug_2",
+    "middel_2",
+    "straaling_3",
+    "temp_3",
+    "nedboer_3",
+    "mikro_3",
+    "lai_2",
+    "dm_3",
+    "foto_3",
+    "meldug_3",
+    "middel_3",
+    "straaling_4",
+    "temp_4",
+    "lai_3",
+    "dm_4",
+    "foto_4",
+    "meldug_4",
+    "lai_4",
+    "udbytte"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "straaling_1",
+      "after": "temp_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "temp_1",
+      "after": "mikro_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "nedboer_1",
+      "after": "mikro_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "mikro_1",
+      "after": "meldug_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "lai_0",
+      "after": "dm_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "dm_1",
+      "after": "foto_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "meldug_1",
+      "after": "middel_1",
+      "confidence": 0.9
+    },
+    {
+      "before": "middel_1",
+      "after": "meldug_2",
+      "confidence": 0.7
+    },
+    {
+      "before": "meldug_4",
+      "after": "udbytte",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Temporal order: weather (straaling, temp, nedboer) affect microclimate (mikro) and crop growth (lai, dm, foto). Mildew (meldug) depends on microclimate and previous mildew; fungicide (middel) applied after observing mildew. Yield (udbytte) is final outcome.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"straaling_1\", \"temp_1\", \"nedboer_1\", \"mikro_1\", \"lai_0\", \"dm_1\", \"foto_1\", \"meldug_1\", \"middel_1\",\n    \"straaling_2\", \"temp_2\", \"nedboer_2\", \"mikro_2\", \"lai_1\", \"dm_2\", \"foto_2\", \"meldug_2\", \"middel_2\",\n    \"straaling_3\", \"temp_3\", \"nedboer_3\", \"mikro_3\", \"lai_2\", \"dm_3\", \"foto_3\", \"meldug_3\", \"middel_3\",\n    \"straaling_4\", \"temp_4\", \"lai_3\", \"dm_4\", \"foto_4\", \"meldug_4\",\n    \"lai_4\", \"udbytte\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"straaling_1\", \"after\": \"temp_1\", \"confidence\": 0.8},\n    {\"before\": \"temp_1\", \"after\": \"mikro_1\", \"confidence\": 0.7},\n    {\"before\": \"nedboer_1\", \"after\": \"mikro_1\", \"confidence\": 0.7},\n    {\"before\": \"mikro_1\", \"after\": \"meldug_1\", \"confidence\": 0.8},\n    {\"before\": \"lai_0\", \"after\": \"dm_1\", \"confidence\": 0.7},\n    {\"before\": \"dm_1\", \"after\": \"foto_1\", \"confidence\": 0.8},\n    {\"before\": \"meldug_1\", \"after\": \"middel_1\", \"confidence\": 0.9},\n    {\"before\": \"middel_1\", \"after\": \"meldug_2\", \"confidence\": 0.7},\n    {\"before\": \"meldug_4\", \"after\": \"udbytte\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Temporal order: weather (straaling, temp, nedboer) affect microclimate (mikro) and crop growth (lai, dm, foto). Mildew (meldug) depends on microclimate and previous mildew; fungicide (middel) applied after observing mildew. Yield (udbytte) is final outcome.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 5.1459,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\mildew\\deepseek-v4-flash__full__order.json"
+}

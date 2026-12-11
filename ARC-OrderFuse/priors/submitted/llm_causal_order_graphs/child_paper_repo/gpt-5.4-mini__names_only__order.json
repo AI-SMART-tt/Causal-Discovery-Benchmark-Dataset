@@ -1,0 +1,97 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "child_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:53.574539+00:00",
+  "prompt_hash": "3eee57f5f0fd092c",
+  "ordered_nodes": [
+    "Age",
+    "BirthAsphyxia",
+    "Disease",
+    "Sick",
+    "CardiacMixing",
+    "LungParench",
+    "DuctFlow",
+    "LungFlow",
+    "LVH",
+    "HypDistrib",
+    "HypoxiaInO2",
+    "LowerBodyO2",
+    "RUQO2",
+    "CO2",
+    "ChestXray",
+    "Grunting",
+    "LVHreport",
+    "CO2Report",
+    "XrayReport",
+    "GruntingReport"
+  ],
+  "confidence": 0.72,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Disease",
+      "confidence": 0.82
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Sick",
+      "confidence": 0.81
+    },
+    {
+      "before": "Disease",
+      "after": "CardiacMixing",
+      "confidence": 0.83
+    },
+    {
+      "before": "Disease",
+      "after": "LungParench",
+      "confidence": 0.83
+    },
+    {
+      "before": "Disease",
+      "after": "DuctFlow",
+      "confidence": 0.8
+    },
+    {
+      "before": "CardiacMixing",
+      "after": "HypoxiaInO2",
+      "confidence": 0.84
+    },
+    {
+      "before": "LungFlow",
+      "after": "LungParench",
+      "confidence": 0.78
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "LowerBodyO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "RUQO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "ChestXray",
+      "after": "XrayReport",
+      "confidence": 0.95
+    }
+  ],
+  "rationale": "Age and birth condition are upstream. Disease leads to physiologic abnormalities (mixing, flow, parenchymal changes, LVH, hypoxemia), which then manifest as oxygen measurements, CO2, grunting, and chest x-ray findings. Report variables are downstream of their corresponding measurements or signs.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"BirthAsphyxia\",\n    \"Disease\",\n    \"Sick\",\n    \"CardiacMixing\",\n    \"LungParench\",\n    \"DuctFlow\",\n    \"LungFlow\",\n    \"LVH\",\n    \"HypDistrib\",\n    \"HypoxiaInO2\",\n    \"LowerBodyO2\",\n    \"RUQO2\",\n    \"CO2\",\n    \"ChestXray\",\n    \"Grunting\",\n    \"LVHreport\",\n    \"CO2Report\",\n    \"XrayReport\",\n    \"GruntingReport\"\n  ],\n  \"confidence\": 0.72,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"Disease\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"BirthAsphyxia\",\n      \"after\": \"Sick\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"CardiacMixing\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"LungParench\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"DuctFlow\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"CardiacMixing\",\n      \"after\": \"HypoxiaInO2\",\n      \"confidence\": 0.84\n    },\n    {\n      \"before\": \"LungFlow\",\n      \"after\": \"LungParench\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"HypoxiaInO2\",\n      \"after\": \"LowerBodyO2\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"HypoxiaInO2\",\n      \"after\": \"RUQO2\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"ChestXray\",\n      \"after\": \"XrayReport\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"rationale\": \"Age and birth condition are upstream. Disease leads to physiologic abnormalities (mixing, flow, parenchymal changes, LVH, hypoxemia), which then manifest as oxygen measurements, CO2, grunting, and chest x-ray findings. Report variables are downstream of their corresponding measurements or signs.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.8033,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\child_paper_repo\\gpt-5.4-mini__names_only__order.json"
+}

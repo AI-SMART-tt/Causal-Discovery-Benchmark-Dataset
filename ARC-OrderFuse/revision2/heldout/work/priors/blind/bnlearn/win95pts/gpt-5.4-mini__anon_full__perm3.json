@@ -1,0 +1,340 @@
+{
+  "collection": "bnlearn",
+  "dataset": "win95pts",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "anon_full",
+  "listing_perm": 3,
+  "created_at": "2026-12-05T15:06:31.706525+00:00",
+  "prompt_hash": "58606d96f3aca9dd",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"V01\",\n    \"description\": \"GrbldOtpt\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V02\",\n    \"description\": \"EPSGrphc\",\n    \"states\": \"No____TIF___WMF___BMP_|Yes____EPS_\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V03\",\n    \"description\": \"DrvSet\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V04\",\n    \"description\": \"EMFOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V05\",\n    \"description\": \"DS_NTOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V06\",\n    \"description\": \"PrntPrcssTm\",\n    \"states\": \"Fast_Enough|Too_Long\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V07\",\n    \"description\": \"PrtStatToner\",\n    \"states\": \"No_Error|Low__None\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V08\",\n    \"description\": \"TrTypFnts\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V09\",\n    \"description\": \"PSGRAPHIC\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V10\",\n    \"description\": \"GrphcsRltdDrvrSttngs\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V11\",\n    \"description\": \"DrvOK\",\n    \"states\": \"Reinstalled|Corrupt\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V12\",\n    \"description\": \"DSApplctn\",\n    \"states\": \"DOS|Windows\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V13\",\n    \"description\": \"PrtStatMem\",\n    \"states\": \"No_Error|Out_of_Memory\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V14\",\n    \"description\": \"PrtData\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V15\",\n    \"description\": \"GrbldPS\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V16\",\n    \"description\": \"Problem4\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V17\",\n    \"description\": \"TnrSpply\",\n    \"states\": \"Adequate|Low\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V18\",\n    \"description\": \"REPEAT\",\n    \"states\": \"Yes__Always_the_Same_|No__Different_Each_Time_\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V19\",\n    \"description\": \"AppOK\",\n    \"states\": \"Correct|Incorrect_Corrupt\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V20\",\n    \"description\": \"DataFile\",\n    \"states\": \"Correct|Incorrect_Corrupt\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V21\",\n    \"description\": \"HrglssDrtnAftrPrnt\",\n    \"states\": \"Fast_Enough|Too_Long\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V22\",\n    \"description\": \"PrtTimeOut\",\n    \"states\": \"Long_Enough|Too_Short\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V23\",\n    \"description\": \"PSERRMEM\",\n    \"states\": \"No_Error|Low_Memory\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V24\",\n    \"description\": \"CblPrtHrdwrOK\",\n    \"states\": \"Operational|Not_Operational\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V25\",\n    \"description\": \"Problem5\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V26\",\n    \"description\": \"PgOrnttnOK\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V27\",\n    \"description\": \"CmpltPgPrntd\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V28\",\n    \"description\": \"PrntngArOK\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V29\",\n    \"description\": \"LclGrbld\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V30\",\n    \"description\": \"PrtPScript\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V31\",\n    \"description\": \"Problem2\",\n    \"states\": \"OK|Too_Long\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V32\",\n    \"description\": \"PrtMpTPth\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V33\",\n    \"description\": \"LclOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V34\",\n    \"description\": \"PrtStatOff\",\n    \"states\": \"No_Error|OFFLINE__OFF\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V35\",\n    \"description\": \"PrtDataOut\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V36\",\n    \"description\": \"AppDtGnTm\",\n    \"states\": \"Fast_Enough|Too_Long\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V37\",\n    \"description\": \"NtSpd\",\n    \"states\": \"OK|Slow\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V38\",\n    \"description\": \"Problem3\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V39\",\n    \"description\": \"NtwrkCnfg\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V40\",\n    \"description\": \"Problem6\",\n    \"states\": \"No|Yes\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V41\",\n    \"description\": \"PrtSpool\",\n    \"states\": \"Enabled|Disabled\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V42\",\n    \"description\": \"ScrnFntNtPrntrFnt\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V43\",\n    \"description\": \"PrtQueue\",\n    \"states\": \"Short|Long\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V44\",\n    \"description\": \"PrtDriver\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V45\",\n    \"description\": \"PTROFFLINE\",\n    \"states\": \"Online|Offline\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V46\",\n    \"description\": \"IncmpltPS\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V47\",\n    \"description\": \"NetOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V48\",\n    \"description\": \"PrtThread\",\n    \"states\": \"OK|Corrupt_Buggy\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V49\",\n    \"description\": \"AppData\",\n    \"states\": \"Correct|Incorrect_or_corrupt\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V50\",\n    \"description\": \"DskLocal\",\n    \"states\": \"Greater_than_2_Mb|Less_than_2_Mb\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V51\",\n    \"description\": \"PrtSel\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V52\",\n    \"description\": \"PrtOn\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V53\",\n    \"description\": \"PrtCbl\",\n    \"states\": \"Connected|Loose\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V54\",\n    \"description\": \"GDIOUT\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V55\",\n    \"description\": \"PrtMem\",\n    \"states\": \"Greater_than_2_Mb|Less_than_2Mb\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V56\",\n    \"description\": \"AvlblVrtlMmry\",\n    \"states\": \"Adequate____1Mb_|Inadequate____1_Mb_\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V57\",\n    \"description\": \"NnTTOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V58\",\n    \"description\": \"FntInstlltn\",\n    \"states\": \"Verified|Faulty\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V59\",\n    \"description\": \"DS_LCLOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V60\",\n    \"description\": \"PrtPath\",\n    \"states\": \"Correct|Incorrect\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V61\",\n    \"description\": \"PrtStatPaper\",\n    \"states\": \"No_Error|Jam__Out__Bin_Full\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V62\",\n    \"description\": \"DeskPrntSpd\",\n    \"states\": \"OK|Too_Slow\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V63\",\n    \"description\": \"TstpsTxt\",\n    \"states\": \"x_1_Mb_Available_VM|x_1_Mb_Available_VM2\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V64\",\n    \"description\": \"NnPSGrphc\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V65\",\n    \"description\": \"PrntrAccptsTrtyp\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V66\",\n    \"description\": \"PrtPaper\",\n    \"states\": \"Has_Paper|No_Paper\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V67\",\n    \"description\": \"PrtFile\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V68\",\n    \"description\": \"NetPrint\",\n    \"states\": \"No__Local_printer_|Yes__Network_printer_\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V69\",\n    \"description\": \"PrtIcon\",\n    \"states\": \"Normal|Grayed_Out\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V70\",\n    \"description\": \"Problem1\",\n    \"states\": \"Normal_Output|No_Output\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V71\",\n    \"description\": \"TTOK\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V72\",\n    \"description\": \"PC2PRT\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V73\",\n    \"description\": \"FllCrrptdBffr\",\n    \"states\": \"Intact__not_Corrupt_|Full_or_Corrupt\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V74\",\n    \"description\": \"NtGrbld\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V75\",\n    \"description\": \"PrtPort\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V76\",\n    \"description\": \"GDIIN\",\n    \"states\": \"Yes|No\",\n    \"state_count\": \"2\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"V12\", \"V68\", \"V47\", \"V39\", \"V37\", \"V50\", \"V56\", \"V63\", \"V55\", \"V17\", \"V66\", \"V53\", \"V24\", \"V75\", \"V52\", \"V45\", \"V51\", \"V41\", \"V43\", \"V22\", \"V60\", \"V26\", \"V28\", \"V32\", \"V34\", \"V61\", \"V07\", \"V13\", \"V23\", \"V48\", \"V73\", \"V11\", \"V44\", \"V03\", \"V10\", \"V58\", \"V08\", \"V65\", \"V42\", \"V71\", \"V64\", \"V76\", \"V54\", \"V09\", \"V02\", \"V15\", \"V30\", \"V57\", \"V05\", \"V04\", \"V06\", \"V21\", \"V31\", \"V36\", \"V62\", \"V01\", \"V14\", \"V20\", \"V19\", \"V49\", \"V35\", \"V67\", \"V27\", \"V46\", \"V33\", \"V29\", \"V59\", \"V74\", \"V40\", \"V38\", \"V25\", \"V16\", \"V70\", \"V18\", \"V72\", \"V44\"], \n  \"confidence\": 0.36,\n  \"high_confidence_pairs\": [\n    {\"before\": \"V12\", \"after\": \"V68\", \"confidence\": 0.86},\n    {\"before\": \"V68\", \"after\": \"V47\", \"confidence\": 0.8},\n    {\"before\": \"V39\", \"after\": \"V47\", \"confidence\": 0.84},\n    {\"before\": \"V37\", \"after\": \"V62\", \"confidence\": 0.82},\n    {\"before\": \"V50\", \"after\": \"V55\", \"confidence\": 0.88},\n    {\"before\": \"V56\", \"after\": \"V63\", \"confidence\": 0.83},\n    {\"before\": \"V17\", \"after\": \"V07\", \"confidence\": 0.8},\n    {\"before\": \"V53\", \"after\": \"V24\", \"confidence\": 0.78},\n    {\"before\": \"V75\", \"after\": \"V45\", \"confidence\": 0.84},\n    {\"before\": \"V52\", \"after\": \"V45\", \"confidence\": 0.9},\n    {\"before\": \"V41\", \"after\": \"V43\", \"confidence\": 0.81},\n    {\"before\": \"V60\", \"after\": \"V67\", \"confidence\": 0.76},\n    {\"before\": \"V26\", \"after\": \"V27\", \"confidence\": 0.83},\n    {\"before\": \"V28\", \"after\": \"V27\", \"confidence\": 0.83},\n    {\"before\": \"V61\", \"after\": \"V27\", \"confidence\": 0.79},\n    {\"before\": \"V07\", \"after\": \"V01\", \"confidence\": 0.74},\n    {\"before\": \"V23\", \"after\": \"V01\", \"confidence\": 0.72},\n    {\"before\": \"V11\", \"after\": \"V44\", \"confidence\": 0.78},\n    {\"before\": \"V44\", \"after\": \"V10\", \"confidence\": 0.78},\n    {\"before\": \"V08\", \"after\": \"V65\", \"confidence\": 0.79},\n    {\"before\": \"V09\", \"after\": \"V02\", \"confidence\": 0.8},\n    {\"before\": \"V02\", \"after\": \"V15\", \"confidence\": 0.78},\n    {\"before\": \"V04\", \"after\": \"V06\", \"confidence\": 0.79},\n    {\"before\": \"V05\", \"after\": \"V31\", \"confidence\": 0.77},\n    {\"before\": \"V49\", \"after\": \"V35\", \"confidence\": 0.8},\n    {\"before\": \"V14\", \"after\": \"V35\", \"confidence\": 0.83},\n    {\"before\": \"V20\", \"after\": \"V49\", \"confidence\": 0.8},\n    {\"before\": \"V19\", \"after\": \"V35\", \"confidence\": 0.78},\n    {\"before\": \"V24\", \"after\": \"V72\", \"confidence\": 0.74},\n    {\"before\": \"V66\", \"after\": \"V61\", \"confidence\": 0.8},\n    {\"before\": \"V29\", \"after\": \"V74\", \"confidence\": 0.82},\n    {\"before\": \"V33\", \"after\": \"V59\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Ordering follows printer-troubleshooting semantics: application/data/network/configuration and hardware status come first, then driver/font/PostScript settings, spool/queue/timeouts, and finally observable print failures and aggregate problem indicators. Some nodes are ambiguous or duplicate-style diagnostics, so the prior is only approximate rather than a ground-truth causal graph.\"\n}",
+  "id_map": {
+    "V01": "GrbldOtpt",
+    "V02": "EPSGrphc",
+    "V03": "DrvSet",
+    "V04": "EMFOK",
+    "V05": "DS_NTOK",
+    "V06": "PrntPrcssTm",
+    "V07": "PrtStatToner",
+    "V08": "TrTypFnts",
+    "V09": "PSGRAPHIC",
+    "V10": "GrphcsRltdDrvrSttngs",
+    "V11": "DrvOK",
+    "V12": "DSApplctn",
+    "V13": "PrtStatMem",
+    "V14": "PrtData",
+    "V15": "GrbldPS",
+    "V16": "Problem4",
+    "V17": "TnrSpply",
+    "V18": "REPEAT",
+    "V19": "AppOK",
+    "V20": "DataFile",
+    "V21": "HrglssDrtnAftrPrnt",
+    "V22": "PrtTimeOut",
+    "V23": "PSERRMEM",
+    "V24": "CblPrtHrdwrOK",
+    "V25": "Problem5",
+    "V26": "PgOrnttnOK",
+    "V27": "CmpltPgPrntd",
+    "V28": "PrntngArOK",
+    "V29": "LclGrbld",
+    "V30": "PrtPScript",
+    "V31": "Problem2",
+    "V32": "PrtMpTPth",
+    "V33": "LclOK",
+    "V34": "PrtStatOff",
+    "V35": "PrtDataOut",
+    "V36": "AppDtGnTm",
+    "V37": "NtSpd",
+    "V38": "Problem3",
+    "V39": "NtwrkCnfg",
+    "V40": "Problem6",
+    "V41": "PrtSpool",
+    "V42": "ScrnFntNtPrntrFnt",
+    "V43": "PrtQueue",
+    "V44": "PrtDriver",
+    "V45": "PTROFFLINE",
+    "V46": "IncmpltPS",
+    "V47": "NetOK",
+    "V48": "PrtThread",
+    "V49": "AppData",
+    "V50": "DskLocal",
+    "V51": "PrtSel",
+    "V52": "PrtOn",
+    "V53": "PrtCbl",
+    "V54": "GDIOUT",
+    "V55": "PrtMem",
+    "V56": "AvlblVrtlMmry",
+    "V57": "NnTTOK",
+    "V58": "FntInstlltn",
+    "V59": "DS_LCLOK",
+    "V60": "PrtPath",
+    "V61": "PrtStatPaper",
+    "V62": "DeskPrntSpd",
+    "V63": "TstpsTxt",
+    "V64": "NnPSGrphc",
+    "V65": "PrntrAccptsTrtyp",
+    "V66": "PrtPaper",
+    "V67": "PrtFile",
+    "V68": "NetPrint",
+    "V69": "PrtIcon",
+    "V70": "Problem1",
+    "V71": "TTOK",
+    "V72": "PC2PRT",
+    "V73": "FllCrrptdBffr",
+    "V74": "NtGrbld",
+    "V75": "PrtPort",
+    "V76": "GDIIN"
+  },
+  "ordered_nodes": [
+    "DSApplctn",
+    "NetPrint",
+    "NetOK",
+    "NtwrkCnfg",
+    "NtSpd",
+    "DskLocal",
+    "AvlblVrtlMmry",
+    "TstpsTxt",
+    "PrtMem",
+    "TnrSpply",
+    "PrtPaper",
+    "PrtCbl",
+    "CblPrtHrdwrOK",
+    "PrtPort",
+    "PrtOn",
+    "PTROFFLINE",
+    "PrtSel",
+    "PrtSpool",
+    "PrtQueue",
+    "PrtTimeOut",
+    "PrtPath",
+    "PgOrnttnOK",
+    "PrntngArOK",
+    "PrtMpTPth",
+    "PrtStatOff",
+    "PrtStatPaper",
+    "PrtStatToner",
+    "PrtStatMem",
+    "PSERRMEM",
+    "PrtThread",
+    "FllCrrptdBffr",
+    "DrvOK",
+    "PrtDriver",
+    "DrvSet",
+    "GrphcsRltdDrvrSttngs",
+    "FntInstlltn",
+    "TrTypFnts",
+    "PrntrAccptsTrtyp",
+    "ScrnFntNtPrntrFnt",
+    "TTOK",
+    "NnPSGrphc",
+    "GDIIN",
+    "GDIOUT",
+    "PSGRAPHIC",
+    "EPSGrphc",
+    "GrbldPS",
+    "PrtPScript",
+    "NnTTOK",
+    "DS_NTOK",
+    "EMFOK",
+    "PrntPrcssTm",
+    "HrglssDrtnAftrPrnt",
+    "Problem2",
+    "AppDtGnTm",
+    "DeskPrntSpd",
+    "GrbldOtpt",
+    "PrtData",
+    "DataFile",
+    "AppOK",
+    "AppData",
+    "PrtDataOut",
+    "PrtFile",
+    "CmpltPgPrntd",
+    "IncmpltPS",
+    "LclOK",
+    "LclGrbld",
+    "DS_LCLOK",
+    "NtGrbld",
+    "Problem6",
+    "Problem3",
+    "Problem5",
+    "Problem4",
+    "Problem1",
+    "REPEAT",
+    "PC2PRT",
+    "PrtIcon"
+  ],
+  "confidence": 0.36,
+  "missing_nodes_appended": [
+    "PrtIcon"
+  ],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "DSApplctn",
+      "after": "NetPrint",
+      "confidence": 0.86
+    },
+    {
+      "before": "NetPrint",
+      "after": "NetOK",
+      "confidence": 0.8
+    },
+    {
+      "before": "NtwrkCnfg",
+      "after": "NetOK",
+      "confidence": 0.84
+    },
+    {
+      "before": "NtSpd",
+      "after": "DeskPrntSpd",
+      "confidence": 0.82
+    },
+    {
+      "before": "DskLocal",
+      "after": "PrtMem",
+      "confidence": 0.88
+    },
+    {
+      "before": "AvlblVrtlMmry",
+      "after": "TstpsTxt",
+      "confidence": 0.83
+    },
+    {
+      "before": "TnrSpply",
+      "after": "PrtStatToner",
+      "confidence": 0.8
+    },
+    {
+      "before": "PrtCbl",
+      "after": "CblPrtHrdwrOK",
+      "confidence": 0.78
+    },
+    {
+      "before": "PrtPort",
+      "after": "PTROFFLINE",
+      "confidence": 0.84
+    },
+    {
+      "before": "PrtOn",
+      "after": "PTROFFLINE",
+      "confidence": 0.9
+    },
+    {
+      "before": "PrtSpool",
+      "after": "PrtQueue",
+      "confidence": 0.81
+    },
+    {
+      "before": "PrtPath",
+      "after": "PrtFile",
+      "confidence": 0.76
+    },
+    {
+      "before": "PgOrnttnOK",
+      "after": "CmpltPgPrntd",
+      "confidence": 0.83
+    },
+    {
+      "before": "PrntngArOK",
+      "after": "CmpltPgPrntd",
+      "confidence": 0.83
+    },
+    {
+      "before": "PrtStatPaper",
+      "after": "CmpltPgPrntd",
+      "confidence": 0.79
+    },
+    {
+      "before": "PrtStatToner",
+      "after": "GrbldOtpt",
+      "confidence": 0.74
+    },
+    {
+      "before": "PSERRMEM",
+      "after": "GrbldOtpt",
+      "confidence": 0.72
+    },
+    {
+      "before": "DrvOK",
+      "after": "PrtDriver",
+      "confidence": 0.78
+    },
+    {
+      "before": "PrtDriver",
+      "after": "GrphcsRltdDrvrSttngs",
+      "confidence": 0.78
+    },
+    {
+      "before": "TrTypFnts",
+      "after": "PrntrAccptsTrtyp",
+      "confidence": 0.79
+    },
+    {
+      "before": "PSGRAPHIC",
+      "after": "EPSGrphc",
+      "confidence": 0.8
+    },
+    {
+      "before": "EPSGrphc",
+      "after": "GrbldPS",
+      "confidence": 0.78
+    },
+    {
+      "before": "EMFOK",
+      "after": "PrntPrcssTm",
+      "confidence": 0.79
+    },
+    {
+      "before": "DS_NTOK",
+      "after": "Problem2",
+      "confidence": 0.77
+    },
+    {
+      "before": "AppData",
+      "after": "PrtDataOut",
+      "confidence": 0.8
+    },
+    {
+      "before": "PrtData",
+      "after": "PrtDataOut",
+      "confidence": 0.83
+    },
+    {
+      "before": "DataFile",
+      "after": "AppData",
+      "confidence": 0.8
+    },
+    {
+      "before": "AppOK",
+      "after": "PrtDataOut",
+      "confidence": 0.78
+    },
+    {
+      "before": "CblPrtHrdwrOK",
+      "after": "PC2PRT",
+      "confidence": 0.74
+    },
+    {
+      "before": "PrtPaper",
+      "after": "PrtStatPaper",
+      "confidence": 0.8
+    },
+    {
+      "before": "LclGrbld",
+      "after": "NtGrbld",
+      "confidence": 0.82
+    },
+    {
+      "before": "LclOK",
+      "after": "DS_LCLOK",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Ordering follows printer-troubleshooting semantics: application/data/network/configuration and hardware status come first, then driver/font/PostScript settings, spool/queue/timeouts, and finally observable print failures and aggregate problem indicators. Some nodes are ambiguous or duplicate-style diagnostics, so the prior is only approximate rather than a ground-truth causal graph.",
+  "direct_edge_accuracy": 0.821429,
+  "pair_accuracy": 0.826531
+}

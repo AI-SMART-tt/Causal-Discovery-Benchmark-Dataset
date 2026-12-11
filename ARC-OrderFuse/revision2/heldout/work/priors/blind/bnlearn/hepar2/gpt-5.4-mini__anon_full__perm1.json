@@ -1,0 +1,291 @@
+{
+  "collection": "bnlearn",
+  "dataset": "hepar2",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "anon_full",
+  "listing_perm": 1,
+  "created_at": "2026-12-05T15:04:25.462788+00:00",
+  "prompt_hash": "1b8b103202a82b91",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"V01\",\n    \"description\": \"gallstones\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V02\",\n    \"description\": \"triglycerides\",\n    \"states\": \"a17_4|a3_2|a1_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V03\",\n    \"description\": \"irregular_liver\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V04\",\n    \"description\": \"Steatosis\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V05\",\n    \"description\": \"hbc_anti\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V06\",\n    \"description\": \"density\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V07\",\n    \"description\": \"fibrosis\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V08\",\n    \"description\": \"hbsag_anti\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V09\",\n    \"description\": \"anorexia\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V10\",\n    \"description\": \"pain\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V11\",\n    \"description\": \"ast\",\n    \"states\": \"a700_400|a399_150|a149_40|a39_0\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V12\",\n    \"description\": \"ESR\",\n    \"states\": \"a200_50|a49_15|a14_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V13\",\n    \"description\": \"ChHepatitis\",\n    \"states\": \"active|persistent|absent\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V14\",\n    \"description\": \"hepatomegaly\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V15\",\n    \"description\": \"vh_amn\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V16\",\n    \"description\": \"hepatalgia\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V17\",\n    \"description\": \"le_cells\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V18\",\n    \"description\": \"nausea\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V19\",\n    \"description\": \"Hyperbilirubinemia\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V20\",\n    \"description\": \"flatulence\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V21\",\n    \"description\": \"hepatotoxic\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V22\",\n    \"description\": \"proteins\",\n    \"states\": \"a10_6|a5_2\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V23\",\n    \"description\": \"RHepatitis\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V24\",\n    \"description\": \"injections\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V25\",\n    \"description\": \"pressure_ruq\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V26\",\n    \"description\": \"sex\",\n    \"states\": \"female|male\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V27\",\n    \"description\": \"phosphatase\",\n    \"states\": \"a4000_700|a699_240|a239_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V28\",\n    \"description\": \"fat\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V29\",\n    \"description\": \"Cirrhosis\",\n    \"states\": \"decompensate|compensate|absent\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V30\",\n    \"description\": \"hcv_anti\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V31\",\n    \"description\": \"platelet\",\n    \"states\": \"a597_300|a299_150|a149_100|a99_0\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V32\",\n    \"description\": \"upper_pain\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V33\",\n    \"description\": \"spleen\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V34\",\n    \"description\": \"pain_ruq\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V35\",\n    \"description\": \"alcohol\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V36\",\n    \"description\": \"ama\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V37\",\n    \"description\": \"albumin\",\n    \"states\": \"a70_50|a49_30|a29_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V38\",\n    \"description\": \"THepatitis\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V39\",\n    \"description\": \"obesity\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V40\",\n    \"description\": \"encephalopathy\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V41\",\n    \"description\": \"edge\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V42\",\n    \"description\": \"skin\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V43\",\n    \"description\": \"amylase\",\n    \"states\": \"a1400_500|a499_300|a299_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V44\",\n    \"description\": \"ascites\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V45\",\n    \"description\": \"itching\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V46\",\n    \"description\": \"choledocholithotomy\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V47\",\n    \"description\": \"inr\",\n    \"states\": \"a200_110|a109_70|a69_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V48\",\n    \"description\": \"alt\",\n    \"states\": \"a850_200|a199_100|a99_35|a34_0\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V49\",\n    \"description\": \"ggtp\",\n    \"states\": \"a640_70|a69_30|a29_10|a9_0\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V50\",\n    \"description\": \"bleeding\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V51\",\n    \"description\": \"joints\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V52\",\n    \"description\": \"surgery\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V53\",\n    \"description\": \"urea\",\n    \"states\": \"a165_50|a49_40|a39_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V54\",\n    \"description\": \"age\",\n    \"states\": \"age65_100|age51_65|age31_50|age0_30\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V55\",\n    \"description\": \"carcinoma\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V56\",\n    \"description\": \"diabetes\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V57\",\n    \"description\": \"hbeag\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V58\",\n    \"description\": \"edema\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V59\",\n    \"description\": \"hospital\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V60\",\n    \"description\": \"transfusion\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V61\",\n    \"description\": \"bilirubin\",\n    \"states\": \"a88_20|a19_7|a6_2|a1_0\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V62\",\n    \"description\": \"palms\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V63\",\n    \"description\": \"hbsag\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V64\",\n    \"description\": \"fatigue\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V65\",\n    \"description\": \"spiders\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V66\",\n    \"description\": \"consciousness\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V67\",\n    \"description\": \"cholesterol\",\n    \"states\": \"a999_350|a349_240|a239_0\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V68\",\n    \"description\": \"jaundice\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V69\",\n    \"description\": \"PBC\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  },\n  {\n    \"id\": \"V70\",\n    \"description\": \"alcoholism\",\n    \"states\": \"present|absent\",\n    \"state_count\": \"2\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"V54\", \"V26\", \"V15\", \"V35\", \"V70\", \"V24\", \"V60\", \"V52\", \"V39\", \"V56\", \"V02\", \"V67\", \"V22\", \"V43\", \"V11\", \"V47\", \"V61\", \"V48\", \"V49\", \"V27\", \"V31\", \"V53\", \"V12\", \"V03\", \"V04\", \"V28\", \"V01\", \"V69\", \"V23\", \"V38\", \"V13\", \"V63\", \"V08\", \"V05\", \"V30\", \"V57\", \"V21\", \"V55\", \"V29\", \"V07\", \"V44\", \"V58\", \"V40\", \"V66\", \"V33\", \"V14\", \"V41\", \"V16\", \"V25\", \"V10\", \"V34\", \"V32\", \"V18\", \"V64\", \"V09\", \"V20\", \"V45\", \"V68\", \"V62\", \"V65\", \"V42\", \"V36\", \"V51\", \"V17\", \"V46\", \"V06\", \"V19\", \"V37\", \"V50\", \"V59\"]\n  ,\n  \"confidence\": 0.61,\n  \"high_confidence_pairs\": [\n    {\"before\": \"V54\", \"after\": \"V29\", \"confidence\": 0.95},\n    {\"before\": \"V54\", \"after\": \"V07\", \"confidence\": 0.92},\n    {\"before\": \"V35\", \"after\": \"V70\", \"confidence\": 0.93},\n    {\"before\": \"V60\", \"after\": \"V23\", \"confidence\": 0.9},\n    {\"before\": \"V24\", \"after\": \"V63\", \"confidence\": 0.9},\n    {\"before\": \"V24\", \"after\": \"V08\", \"confidence\": 0.9},\n    {\"before\": \"V23\", \"after\": \"V13\", \"confidence\": 0.9},\n    {\"before\": \"V13\", \"after\": \"V29\", \"confidence\": 0.88},\n    {\"before\": \"V29\", \"after\": \"V44\", \"confidence\": 0.92},\n    {\"before\": \"V29\", \"after\": \"V58\", \"confidence\": 0.9},\n    {\"before\": \"V29\", \"after\": \"V40\", \"confidence\": 0.9},\n    {\"before\": \"V29\", \"after\": \"V66\", \"confidence\": 0.88},\n    {\"before\": \"V29\", \"after\": \"V31\", \"confidence\": 0.86},\n    {\"before\": \"V29\", \"after\": \"V47\", \"confidence\": 0.86},\n    {\"before\": \"V29\", \"after\": \"V61\", \"confidence\": 0.86},\n    {\"before\": \"V29\", \"after\": \"V37\", \"confidence\": 0.84},\n    {\"before\": \"V29\", \"after\": \"V50\", \"confidence\": 0.82},\n    {\"before\": \"V03\", \"after\": \"V41\", \"confidence\": 0.8},\n    {\"before\": \"V14\", \"after\": \"V33\", \"confidence\": 0.86},\n    {\"before\": \"V07\", \"after\": \"V29\", \"confidence\": 0.95},\n    {\"before\": \"V69\", \"after\": \"V07\", \"confidence\": 0.9},\n    {\"before\": \"V63\", \"after\": \"V57\", \"confidence\": 0.9},\n    {\"before\": \"V08\", \"after\": \"V57\", \"confidence\": 0.9},\n    {\"before\": \"V21\", \"after\": \"V55\", \"confidence\": 0.86},\n    {\"before\": \"V21\", \"after\": \"V29\", \"confidence\": 0.86}\n  ],\n  \"rationale\": \"Upstream demographic and exposure variables are placed first, followed by infections/hepatitis serologies, then liver disease etiologies and metabolic risk factors. Structural liver injury, lab abnormalities, and synthetic dysfunction come next, then signs/symptoms, complications, and final outcomes/procedures. This is a semantic causal prior, not ground truth.\"\n}",
+  "id_map": {
+    "V01": "gallstones",
+    "V02": "triglycerides",
+    "V03": "irregular_liver",
+    "V04": "Steatosis",
+    "V05": "hbc_anti",
+    "V06": "density",
+    "V07": "fibrosis",
+    "V08": "hbsag_anti",
+    "V09": "anorexia",
+    "V10": "pain",
+    "V11": "ast",
+    "V12": "ESR",
+    "V13": "ChHepatitis",
+    "V14": "hepatomegaly",
+    "V15": "vh_amn",
+    "V16": "hepatalgia",
+    "V17": "le_cells",
+    "V18": "nausea",
+    "V19": "Hyperbilirubinemia",
+    "V20": "flatulence",
+    "V21": "hepatotoxic",
+    "V22": "proteins",
+    "V23": "RHepatitis",
+    "V24": "injections",
+    "V25": "pressure_ruq",
+    "V26": "sex",
+    "V27": "phosphatase",
+    "V28": "fat",
+    "V29": "Cirrhosis",
+    "V30": "hcv_anti",
+    "V31": "platelet",
+    "V32": "upper_pain",
+    "V33": "spleen",
+    "V34": "pain_ruq",
+    "V35": "alcohol",
+    "V36": "ama",
+    "V37": "albumin",
+    "V38": "THepatitis",
+    "V39": "obesity",
+    "V40": "encephalopathy",
+    "V41": "edge",
+    "V42": "skin",
+    "V43": "amylase",
+    "V44": "ascites",
+    "V45": "itching",
+    "V46": "choledocholithotomy",
+    "V47": "inr",
+    "V48": "alt",
+    "V49": "ggtp",
+    "V50": "bleeding",
+    "V51": "joints",
+    "V52": "surgery",
+    "V53": "urea",
+    "V54": "age",
+    "V55": "carcinoma",
+    "V56": "diabetes",
+    "V57": "hbeag",
+    "V58": "edema",
+    "V59": "hospital",
+    "V60": "transfusion",
+    "V61": "bilirubin",
+    "V62": "palms",
+    "V63": "hbsag",
+    "V64": "fatigue",
+    "V65": "spiders",
+    "V66": "consciousness",
+    "V67": "cholesterol",
+    "V68": "jaundice",
+    "V69": "PBC",
+    "V70": "alcoholism"
+  },
+  "ordered_nodes": [
+    "age",
+    "sex",
+    "vh_amn",
+    "alcohol",
+    "alcoholism",
+    "injections",
+    "transfusion",
+    "surgery",
+    "obesity",
+    "diabetes",
+    "triglycerides",
+    "cholesterol",
+    "proteins",
+    "amylase",
+    "ast",
+    "inr",
+    "bilirubin",
+    "alt",
+    "ggtp",
+    "phosphatase",
+    "platelet",
+    "urea",
+    "ESR",
+    "irregular_liver",
+    "Steatosis",
+    "fat",
+    "gallstones",
+    "PBC",
+    "RHepatitis",
+    "THepatitis",
+    "ChHepatitis",
+    "hbsag",
+    "hbsag_anti",
+    "hbc_anti",
+    "hcv_anti",
+    "hbeag",
+    "hepatotoxic",
+    "carcinoma",
+    "Cirrhosis",
+    "fibrosis",
+    "ascites",
+    "edema",
+    "encephalopathy",
+    "consciousness",
+    "spleen",
+    "hepatomegaly",
+    "edge",
+    "hepatalgia",
+    "pressure_ruq",
+    "pain",
+    "pain_ruq",
+    "upper_pain",
+    "nausea",
+    "fatigue",
+    "anorexia",
+    "flatulence",
+    "itching",
+    "jaundice",
+    "palms",
+    "spiders",
+    "skin",
+    "ama",
+    "joints",
+    "le_cells",
+    "choledocholithotomy",
+    "density",
+    "Hyperbilirubinemia",
+    "albumin",
+    "bleeding",
+    "hospital"
+  ],
+  "confidence": 0.61,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "age",
+      "after": "Cirrhosis",
+      "confidence": 0.95
+    },
+    {
+      "before": "age",
+      "after": "fibrosis",
+      "confidence": 0.92
+    },
+    {
+      "before": "alcohol",
+      "after": "alcoholism",
+      "confidence": 0.93
+    },
+    {
+      "before": "transfusion",
+      "after": "RHepatitis",
+      "confidence": 0.9
+    },
+    {
+      "before": "injections",
+      "after": "hbsag",
+      "confidence": 0.9
+    },
+    {
+      "before": "injections",
+      "after": "hbsag_anti",
+      "confidence": 0.9
+    },
+    {
+      "before": "RHepatitis",
+      "after": "ChHepatitis",
+      "confidence": 0.9
+    },
+    {
+      "before": "ChHepatitis",
+      "after": "Cirrhosis",
+      "confidence": 0.88
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "ascites",
+      "confidence": 0.92
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "edema",
+      "confidence": 0.9
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "encephalopathy",
+      "confidence": 0.9
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "consciousness",
+      "confidence": 0.88
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "platelet",
+      "confidence": 0.86
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "inr",
+      "confidence": 0.86
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "bilirubin",
+      "confidence": 0.86
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "albumin",
+      "confidence": 0.84
+    },
+    {
+      "before": "Cirrhosis",
+      "after": "bleeding",
+      "confidence": 0.82
+    },
+    {
+      "before": "irregular_liver",
+      "after": "edge",
+      "confidence": 0.8
+    },
+    {
+      "before": "hepatomegaly",
+      "after": "spleen",
+      "confidence": 0.86
+    },
+    {
+      "before": "fibrosis",
+      "after": "Cirrhosis",
+      "confidence": 0.95
+    },
+    {
+      "before": "PBC",
+      "after": "fibrosis",
+      "confidence": 0.9
+    },
+    {
+      "before": "hbsag",
+      "after": "hbeag",
+      "confidence": 0.9
+    },
+    {
+      "before": "hbsag_anti",
+      "after": "hbeag",
+      "confidence": 0.9
+    },
+    {
+      "before": "hepatotoxic",
+      "after": "carcinoma",
+      "confidence": 0.86
+    },
+    {
+      "before": "hepatotoxic",
+      "after": "Cirrhosis",
+      "confidence": 0.86
+    }
+  ],
+  "rationale": "Upstream demographic and exposure variables are placed first, followed by infections/hepatitis serologies, then liver disease etiologies and metabolic risk factors. Structural liver injury, lab abnormalities, and synthetic dysfunction come next, then signs/symptoms, complications, and final outcomes/procedures. This is a semantic causal prior, not ground truth.",
+  "direct_edge_accuracy": 0.520325,
+  "pair_accuracy": 0.705512
+}

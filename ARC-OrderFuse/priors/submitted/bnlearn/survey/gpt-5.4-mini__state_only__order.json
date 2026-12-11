@@ -1,0 +1,63 @@
+{
+  "collection": "bnlearn",
+  "dataset": "survey",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:29.140949+00:00",
+  "prompt_hash": "725cc06c59172965",
+  "ordered_nodes": [
+    "A",
+    "S",
+    "E",
+    "O",
+    "R",
+    "T"
+  ],
+  "confidence": 0.74,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "A",
+      "after": "E",
+      "confidence": 0.92
+    },
+    {
+      "before": "A",
+      "after": "O",
+      "confidence": 0.88
+    },
+    {
+      "before": "E",
+      "after": "O",
+      "confidence": 0.8
+    },
+    {
+      "before": "S",
+      "after": "E",
+      "confidence": 0.72
+    },
+    {
+      "before": "R",
+      "after": "T",
+      "confidence": 0.9
+    },
+    {
+      "before": "E",
+      "after": "T",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Age and sex are upstream demographics; education plausibly precedes occupation; occupation and education affect residential size and travel mode. Residence may influence commuting/transport choice. This is a semantic prior, not ground truth, and some variables could be jointly determined in practice.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"A\", \"S\", \"E\", \"O\", \"R\", \"T\"],\n  \"confidence\": 0.74,\n  \"high_confidence_pairs\": [\n    {\"before\": \"A\", \"after\": \"E\", \"confidence\": 0.92},\n    {\"before\": \"A\", \"after\": \"O\", \"confidence\": 0.88},\n    {\"before\": \"E\", \"after\": \"O\", \"confidence\": 0.8},\n    {\"before\": \"S\", \"after\": \"E\", \"confidence\": 0.72},\n    {\"before\": \"R\", \"after\": \"T\", \"confidence\": 0.9},\n    {\"before\": \"E\", \"after\": \"T\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Age and sex are upstream demographics; education plausibly precedes occupation; occupation and education affect residential size and travel mode. Residence may influence commuting/transport choice. This is a semantic prior, not ground truth, and some variables could be jointly determined in practice.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.7324,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\survey\\gpt-5.4-mini__state_only__order.json"
+}

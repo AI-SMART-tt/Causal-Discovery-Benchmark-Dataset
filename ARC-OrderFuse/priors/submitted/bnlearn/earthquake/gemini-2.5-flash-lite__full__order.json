@@ -1,0 +1,52 @@
+{
+  "collection": "bnlearn",
+  "dataset": "earthquake",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:54:20.561741+00:00",
+  "prompt_hash": "f5414098eb37b60a",
+  "ordered_nodes": [
+    "Earthquake",
+    "Burglary",
+    "Alarm",
+    "JohnCalls",
+    "MaryCalls"
+  ],
+  "confidence": 0.8,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Earthquake",
+      "after": "Alarm",
+      "confidence": 0.9
+    },
+    {
+      "before": "Burglary",
+      "after": "Alarm",
+      "confidence": 0.9
+    },
+    {
+      "before": "Alarm",
+      "after": "JohnCalls",
+      "confidence": 0.8
+    },
+    {
+      "before": "Alarm",
+      "after": "MaryCalls",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Earthquakes and burglaries can independently trigger alarms. Alarms, if triggered, can cause both John and Mary to call. The order of Earthquake and Burglary is interchangeable as independent causes. JohnCalls and MaryCalls are effects of the Alarm.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Earthquake\",\n    \"Burglary\",\n    \"Alarm\",\n    \"JohnCalls\",\n    \"MaryCalls\"\n  ],\n  \"confidence\": 0.8,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Earthquake\",\n      \"after\": \"Alarm\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Burglary\",\n      \"after\": \"Alarm\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Alarm\",\n      \"after\": \"JohnCalls\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Alarm\",\n      \"after\": \"MaryCalls\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"rationale\": \"Earthquakes and burglaries can independently trigger alarms. Alarms, if triggered, can cause both John and Mary to call. The order of Earthquake and Burglary is interchangeable as independent causes. JohnCalls and MaryCalls are effects of the Alarm.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.21,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\earthquake\\gemini-2.5-flash-lite__full__order.json"
+}

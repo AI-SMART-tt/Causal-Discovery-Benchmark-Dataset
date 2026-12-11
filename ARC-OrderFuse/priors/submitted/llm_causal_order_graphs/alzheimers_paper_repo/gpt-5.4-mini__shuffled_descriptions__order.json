@@ -1,0 +1,78 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "alzheimers_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "shuffled_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:28.478109+00:00",
+  "prompt_hash": "da477a4b09fb1903",
+  "ordered_nodes": [
+    "sex",
+    "age",
+    "education",
+    "APOE4",
+    "av45",
+    "tau",
+    "brain volume",
+    "ventricular volume",
+    "brain MRI",
+    "moca",
+    "slice number"
+  ],
+  "confidence": 0.42,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "sex",
+      "after": "brain volume",
+      "confidence": 0.64
+    },
+    {
+      "before": "age",
+      "after": "av45",
+      "confidence": 0.68
+    },
+    {
+      "before": "education",
+      "after": "moca",
+      "confidence": 0.7
+    },
+    {
+      "before": "APOE4",
+      "after": "av45",
+      "confidence": 0.66
+    },
+    {
+      "before": "av45",
+      "after": "tau",
+      "confidence": 0.62
+    },
+    {
+      "before": "tau",
+      "after": "brain volume",
+      "confidence": 0.6
+    },
+    {
+      "before": "brain volume",
+      "after": "ventricular volume",
+      "confidence": 0.67
+    },
+    {
+      "before": "brain MRI",
+      "after": "slice number",
+      "confidence": 0.93
+    }
+  ],
+  "rationale": "I ordered demographic and genetic risk factors first, then AD biomarkers, then structural MRI outcomes, then cognition/measurement variables. Because descriptions are shuffled and some labels are ambiguous, this is only a plausible semantic prior rather than ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"sex\",\n    \"age\",\n    \"education\",\n    \"APOE4\",\n    \"av45\",\n    \"tau\",\n    \"brain volume\",\n    \"ventricular volume\",\n    \"brain MRI\",\n    \"moca\",\n    \"slice number\"\n  ],\n  \"confidence\": 0.42,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"sex\",\n      \"after\": \"brain volume\",\n      \"confidence\": 0.64\n    },\n    {\n      \"before\": \"age\",\n      \"after\": \"av45\",\n      \"confidence\": 0.68\n    },\n    {\n      \"before\": \"education\",\n      \"after\": \"moca\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"APOE4\",\n      \"after\": \"av45\",\n      \"confidence\": 0.66\n    },\n    {\n      \"before\": \"av45\",\n      \"after\": \"tau\",\n      \"confidence\": 0.62\n    },\n    {\n      \"before\": \"tau\",\n      \"after\": \"brain volume\",\n      \"confidence\": 0.6\n    },\n    {\n      \"before\": \"brain volume\",\n      \"after\": \"ventricular volume\",\n      \"confidence\": 0.67\n    },\n    {\n      \"before\": \"brain MRI\",\n      \"after\": \"slice number\",\n      \"confidence\": 0.93\n    }\n  ],\n  \"rationale\": \"I ordered demographic and genetic risk factors first, then AD biomarkers, then structural MRI outcomes, then cognition/measurement variables. Because descriptions are shuffled and some labels are ambiguous, this is only a plausible semantic prior rather than ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.8977,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\alzheimers_paper_repo\\gpt-5.4-mini__shuffled_descriptions__order.json"
+}

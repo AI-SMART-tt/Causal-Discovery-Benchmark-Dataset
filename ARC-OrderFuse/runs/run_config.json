@@ -1,0 +1,14 @@
+{
+ "versions": {
+  "python": "3.12.7",
+  "PYTHONHASHSEED": "0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "causallearn": "unknown",
+  "causal-learn": "0.1.4.8"
+ },
+ "reps": 20,
+ "llm_model": "gpt-5.4-mini",
+ "llm_mode": "blind_full",
+ "started": "2026-11-15 13:40:36"
+}

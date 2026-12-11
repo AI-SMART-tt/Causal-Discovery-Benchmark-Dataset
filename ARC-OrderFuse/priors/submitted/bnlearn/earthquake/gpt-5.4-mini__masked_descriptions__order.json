@@ -1,0 +1,52 @@
+{
+  "collection": "bnlearn",
+  "dataset": "earthquake",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:51.697697+00:00",
+  "prompt_hash": "558447ca96a6746c",
+  "ordered_nodes": [
+    "Burglary",
+    "Earthquake",
+    "Alarm",
+    "JohnCalls",
+    "MaryCalls"
+  ],
+  "confidence": 0.92,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Burglary",
+      "after": "Alarm",
+      "confidence": 0.98
+    },
+    {
+      "before": "Earthquake",
+      "after": "Alarm",
+      "confidence": 0.98
+    },
+    {
+      "before": "Alarm",
+      "after": "JohnCalls",
+      "confidence": 0.97
+    },
+    {
+      "before": "Alarm",
+      "after": "MaryCalls",
+      "confidence": 0.97
+    }
+  ],
+  "rationale": "Burglary and Earthquake are upstream events that can trigger the Alarm. JohnCalls and MaryCalls are downstream reactions to the Alarm. The relative order between Burglary and Earthquake is not strongly identifiable from semantics alone, so they are placed first as parallel causes.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Burglary\", \"Earthquake\", \"Alarm\", \"JohnCalls\", \"MaryCalls\"],\n  \"confidence\": 0.92,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Burglary\", \"after\": \"Alarm\", \"confidence\": 0.98},\n    {\"before\": \"Earthquake\", \"after\": \"Alarm\", \"confidence\": 0.98},\n    {\"before\": \"Alarm\", \"after\": \"JohnCalls\", \"confidence\": 0.97},\n    {\"before\": \"Alarm\", \"after\": \"MaryCalls\", \"confidence\": 0.97}\n  ],\n  \"rationale\": \"Burglary and Earthquake are upstream events that can trigger the Alarm. JohnCalls and MaryCalls are downstream reactions to the Alarm. The relative order between Burglary and Earthquake is not strongly identifiable from semantics alone, so they are placed first as parallel causes.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.9217,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\earthquake\\gpt-5.4-mini__masked_descriptions__order.json"
+}

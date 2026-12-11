@@ -1,0 +1,137 @@
+{
+  "collection": "bnlearn",
+  "dataset": "child",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:59.738221+00:00",
+  "prompt_hash": "40df6837330334df",
+  "ordered_nodes": [
+    "Age",
+    "BirthAsphyxia",
+    "Disease",
+    "Sick",
+    "DuctFlow",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "LVH",
+    "HypDistrib",
+    "HypoxiaInO2",
+    "CO2",
+    "ChestXray",
+    "Grunting",
+    "LowerBodyO2",
+    "RUQO2",
+    "CO2Report",
+    "XrayReport",
+    "LVHreport",
+    "GruntingReport"
+  ],
+  "confidence": 0.68,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Disease",
+      "confidence": 0.75
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Sick",
+      "confidence": 0.72
+    },
+    {
+      "before": "Disease",
+      "after": "DuctFlow",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "CardiacMixing",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "LungParench",
+      "confidence": 0.88
+    },
+    {
+      "before": "Disease",
+      "after": "LungFlow",
+      "confidence": 0.88
+    },
+    {
+      "before": "Disease",
+      "after": "LVH",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "HypDistrib",
+      "confidence": 0.82
+    },
+    {
+      "before": "Disease",
+      "after": "HypoxiaInO2",
+      "confidence": 0.84
+    },
+    {
+      "before": "Disease",
+      "after": "CO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "ChestXray",
+      "confidence": 0.86
+    },
+    {
+      "before": "Disease",
+      "after": "Grunting",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LowerBodyO2",
+      "confidence": 0.82
+    },
+    {
+      "before": "Disease",
+      "after": "RUQO2",
+      "confidence": 0.82
+    },
+    {
+      "before": "Disease",
+      "after": "CO2Report",
+      "confidence": 0.78
+    },
+    {
+      "before": "Disease",
+      "after": "XrayReport",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LVHreport",
+      "confidence": 0.78
+    },
+    {
+      "before": "Disease",
+      "after": "GruntingReport",
+      "confidence": 0.78
+    }
+  ],
+  "rationale": "Age and birth complications are upstream risk factors. Disease is the main latent cause of cardiopulmonary physiology, which then determines duct flow, mixing, lung status, oxygenation, CO2, symptoms, and imaging/ECG reports. Reports are downstream measurements of the corresponding clinical variables. Sick is a coarse outcome reflecting underlying disease and abnormal physiology.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"BirthAsphyxia\",\n    \"Disease\",\n    \"Sick\",\n    \"DuctFlow\",\n    \"CardiacMixing\",\n    \"LungParench\",\n    \"LungFlow\",\n    \"LVH\",\n    \"HypDistrib\",\n    \"HypoxiaInO2\",\n    \"CO2\",\n    \"ChestXray\",\n    \"Grunting\",\n    \"LowerBodyO2\",\n    \"RUQO2\",\n    \"CO2Report\",\n    \"XrayReport\",\n    \"LVHreport\",\n    \"GruntingReport\"\n  ],\n  \"confidence\": 0.68,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"Disease\", \"confidence\": 0.75},\n    {\"before\": \"BirthAsphyxia\", \"after\": \"Sick\", \"confidence\": 0.72},\n    {\"before\": \"Disease\", \"after\": \"DuctFlow\", \"confidence\": 0.9},\n    {\"before\": \"Disease\", \"after\": \"CardiacMixing\", \"confidence\": 0.9},\n    {\"before\": \"Disease\", \"after\": \"LungParench\", \"confidence\": 0.88},\n    {\"before\": \"Disease\", \"after\": \"LungFlow\", \"confidence\": 0.88},\n    {\"before\": \"Disease\", \"after\": \"LVH\", \"confidence\": 0.8},\n    {\"before\": \"Disease\", \"after\": \"HypDistrib\", \"confidence\": 0.82},\n    {\"before\": \"Disease\", \"after\": \"HypoxiaInO2\", \"confidence\": 0.84},\n    {\"before\": \"Disease\", \"after\": \"CO2\", \"confidence\": 0.8},\n    {\"before\": \"Disease\", \"after\": \"ChestXray\", \"confidence\": 0.86},\n    {\"before\": \"Disease\", \"after\": \"Grunting\", \"confidence\": 0.8},\n    {\"before\": \"Disease\", \"after\": \"LowerBodyO2\", \"confidence\": 0.82},\n    {\"before\": \"Disease\", \"after\": \"RUQO2\", \"confidence\": 0.82},\n    {\"before\": \"Disease\", \"after\": \"CO2Report\", \"confidence\": 0.78},\n    {\"before\": \"Disease\", \"after\": \"XrayReport\", \"confidence\": 0.8},\n    {\"before\": \"Disease\", \"after\": \"LVHreport\", \"confidence\": 0.78},\n    {\"before\": \"Disease\", \"after\": \"GruntingReport\", \"confidence\": 0.78}\n  ],\n  \"rationale\": \"Age and birth complications are upstream risk factors. Disease is the main latent cause of cardiopulmonary physiology, which then determines duct flow, mixing, lung status, oxygenation, CO2, symptoms, and imaging/ECG reports. Reports are downstream measurements of the corresponding clinical variables. Sick is a coarse outcome reflecting underlying disease and abnormal physiology.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.1791,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\child\\gpt-5.4-mini__masked_descriptions__order.json"
+}

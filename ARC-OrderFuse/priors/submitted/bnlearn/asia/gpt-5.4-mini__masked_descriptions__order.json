@@ -1,0 +1,75 @@
+{
+  "collection": "bnlearn",
+  "dataset": "asia",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:01:47.114874+00:00",
+  "prompt_hash": "653da01e111ef7fc",
+  "ordered_nodes": [
+    "asia",
+    "smoke",
+    "tub",
+    "lung",
+    "bronc",
+    "either",
+    "xray",
+    "dysp"
+  ],
+  "confidence": 0.82,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "asia",
+      "after": "tub",
+      "confidence": 0.93
+    },
+    {
+      "before": "smoke",
+      "after": "lung",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoke",
+      "after": "bronc",
+      "confidence": 0.9
+    },
+    {
+      "before": "tub",
+      "after": "either",
+      "confidence": 0.95
+    },
+    {
+      "before": "lung",
+      "after": "either",
+      "confidence": 0.95
+    },
+    {
+      "before": "either",
+      "after": "xray",
+      "confidence": 0.9
+    },
+    {
+      "before": "either",
+      "after": "dysp",
+      "confidence": 0.88
+    },
+    {
+      "before": "bronc",
+      "after": "dysp",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Asia exposure can increase tuberculosis risk; smoking is an upstream risk factor for lung disease and bronchitis. Tuberculosis and lung cancer/lung pathology can cause the latent either node. Xray and dyspnea are downstream diagnostic/symptom outcomes, with dyspnea also influenced by bronchitis and lung disease. Order reflects likely causal direction, not certainty.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"asia\", \"smoke\", \"tub\", \"lung\", \"bronc\", \"either\", \"xray\", \"dysp\"],\n  \"confidence\": 0.82,\n  \"high_confidence_pairs\": [\n    {\"before\": \"asia\", \"after\": \"tub\", \"confidence\": 0.93},\n    {\"before\": \"smoke\", \"after\": \"lung\", \"confidence\": 0.9},\n    {\"before\": \"smoke\", \"after\": \"bronc\", \"confidence\": 0.9},\n    {\"before\": \"tub\", \"after\": \"either\", \"confidence\": 0.95},\n    {\"before\": \"lung\", \"after\": \"either\", \"confidence\": 0.95},\n    {\"before\": \"either\", \"after\": \"xray\", \"confidence\": 0.9},\n    {\"before\": \"either\", \"after\": \"dysp\", \"confidence\": 0.88},\n    {\"before\": \"bronc\", \"after\": \"dysp\", \"confidence\": 0.8}\n  ],\n  \"rationale\": \"Asia exposure can increase tuberculosis risk; smoking is an upstream risk factor for lung disease and bronchitis. Tuberculosis and lung cancer/lung pathology can cause the latent either node. Xray and dyspnea are downstream diagnostic/symptom outcomes, with dyspnea also influenced by bronchitis and lung disease. Order reflects likely causal direction, not certainty.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 7.9281,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\asia\\gpt-5.4-mini__masked_descriptions__order.json"
+}

@@ -1,0 +1,2832 @@
+{
+  "AppOK": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.995,
+        0.005
+      ]
+    }
+  },
+  "DataFile": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.995,
+        0.005
+      ]
+    }
+  },
+  "AppData": {
+    "parents": [
+      "AppOK",
+      "DataFile"
+    ],
+    "rows": {
+      "Correct|Correct": [
+        0.9999,
+        0.0001
+      ],
+      "Incorrect_Corrupt|Correct": [
+        0.0,
+        1.0
+      ],
+      "Correct|Incorrect_Corrupt": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_Corrupt|Incorrect_Corrupt": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "DskLocal": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.97,
+        0.03
+      ]
+    }
+  },
+  "PrtSpool": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  "PrtOn": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.9,
+        0.1
+      ]
+    }
+  },
+  "PrtPaper": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.98,
+        0.02
+      ]
+    }
+  },
+  "NetPrint": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.8,
+        0.2
+      ]
+    }
+  },
+  "PrtDriver": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.9,
+        0.1
+      ]
+    }
+  },
+  "PrtThread": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.9999,
+        0.0001
+      ]
+    }
+  },
+  "EMFOK": {
+    "parents": [
+      "AppData",
+      "DskLocal",
+      "PrtThread"
+    ],
+    "rows": {
+      "Correct|Greater_than_2_Mb|OK": [
+        0.99,
+        0.01
+      ],
+      "Incorrect_or_corrupt|Greater_than_2_Mb|OK": [
+        0.1,
+        0.9
+      ],
+      "Correct|Less_than_2_Mb|OK": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Less_than_2_Mb|OK": [
+        0.5,
+        0.5
+      ],
+      "Correct|Greater_than_2_Mb|Corrupt_Buggy": [
+        0.05,
+        0.95
+      ],
+      "Incorrect_or_corrupt|Greater_than_2_Mb|Corrupt_Buggy": [
+        0.5,
+        0.5
+      ],
+      "Correct|Less_than_2_Mb|Corrupt_Buggy": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Less_than_2_Mb|Corrupt_Buggy": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "GDIIN": {
+    "parents": [
+      "AppData",
+      "PrtSpool",
+      "EMFOK"
+    ],
+    "rows": {
+      "Correct|Enabled|Yes": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Enabled|Yes": [
+        0.0,
+        1.0
+      ],
+      "Correct|Disabled|Yes": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Disabled|Yes": [
+        0.0,
+        1.0
+      ],
+      "Correct|Enabled|No": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Enabled|No": [
+        0.0,
+        1.0
+      ],
+      "Correct|Disabled|No": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Disabled|No": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "DrvSet": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "DrvOK": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "GDIOUT": {
+    "parents": [
+      "PrtDriver",
+      "GDIIN",
+      "DrvSet",
+      "DrvOK"
+    ],
+    "rows": {
+      "Yes|Yes|Correct|Reinstalled": [
+        0.99,
+        0.01
+      ],
+      "No|Yes|Correct|Reinstalled": [
+        0.1,
+        0.9
+      ],
+      "Yes|No|Correct|Reinstalled": [
+        0.1,
+        0.9
+      ],
+      "No|No|Correct|Reinstalled": [
+        0.5,
+        0.5
+      ],
+      "Yes|Yes|Incorrect|Reinstalled": [
+        0.9,
+        0.1
+      ],
+      "No|Yes|Incorrect|Reinstalled": [
+        0.5,
+        0.5
+      ],
+      "Yes|No|Incorrect|Reinstalled": [
+        0.5,
+        0.5
+      ],
+      "No|No|Incorrect|Reinstalled": [
+        0.5,
+        0.5
+      ],
+      "Yes|Yes|Correct|Corrupt": [
+        0.2,
+        0.8
+      ],
+      "No|Yes|Correct|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "Yes|No|Correct|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "No|No|Correct|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "Yes|Yes|Incorrect|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "No|Yes|Incorrect|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "Yes|No|Incorrect|Corrupt": [
+        0.5,
+        0.5
+      ],
+      "No|No|Incorrect|Corrupt": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PrtSel": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "PrtDataOut": {
+    "parents": [
+      "GDIOUT",
+      "PrtSel"
+    ],
+    "rows": {
+      "Yes|Yes": [
+        0.99,
+        0.01
+      ],
+      "No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No|No": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PrtPath": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.97,
+        0.03
+      ]
+    }
+  },
+  "NtwrkCnfg": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.98,
+        0.02
+      ]
+    }
+  },
+  "PTROFFLINE": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.7,
+        0.3
+      ]
+    }
+  },
+  "NetOK": {
+    "parents": [
+      "PrtPath",
+      "NtwrkCnfg",
+      "PTROFFLINE"
+    ],
+    "rows": {
+      "Correct|Correct|Online": [
+        0.99,
+        0.01
+      ],
+      "Incorrect|Correct|Online": [
+        0.0,
+        1.0
+      ],
+      "Correct|Incorrect|Online": [
+        0.1,
+        0.9
+      ],
+      "Incorrect|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Offline": [
+        0.0,
+        1.0
+      ],
+      "Incorrect|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect|Incorrect|Offline": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PrtCbl": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.98,
+        0.02
+      ]
+    }
+  },
+  "PrtPort": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "CblPrtHrdwrOK": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "LclOK": {
+    "parents": [
+      "PrtCbl",
+      "PrtPort",
+      "CblPrtHrdwrOK"
+    ],
+    "rows": {
+      "Connected|Yes|Operational": [
+        0.999,
+        0.001
+      ],
+      "Loose|Yes|Operational": [
+        0.0,
+        1.0
+      ],
+      "Connected|No|Operational": [
+        0.0,
+        1.0
+      ],
+      "Loose|No|Operational": [
+        0.5,
+        0.5
+      ],
+      "Connected|Yes|Not_Operational": [
+        0.01,
+        0.99
+      ],
+      "Loose|Yes|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Connected|No|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Loose|No|Not_Operational": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "DSApplctn": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.15,
+        0.85
+      ]
+    }
+  },
+  "PrtMpTPth": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.8,
+        0.2
+      ]
+    }
+  },
+  "DS_NTOK": {
+    "parents": [
+      "AppData",
+      "PrtPath",
+      "PrtMpTPth",
+      "NtwrkCnfg",
+      "PTROFFLINE"
+    ],
+    "rows": {
+      "Correct|Correct|Correct|Correct|Online": [
+        0.99,
+        0.01
+      ],
+      "Incorrect_or_corrupt|Correct|Correct|Correct|Online": [
+        0.2,
+        0.8
+      ],
+      "Correct|Incorrect|Correct|Correct|Online": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Incorrect|Correct|Correct|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Incorrect|Correct|Online": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Correct|Incorrect|Correct|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Incorrect|Correct|Online": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Incorrect|Correct|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Correct|Incorrect|Online": [
+        0.1,
+        0.9
+      ],
+      "Incorrect_or_corrupt|Correct|Correct|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Correct|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Correct|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Incorrect|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Correct|Incorrect|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Incorrect|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Incorrect|Incorrect|Online": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Correct|Correct|Offline": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Correct|Correct|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Correct|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Correct|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Incorrect|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Correct|Incorrect|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Incorrect|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Incorrect|Correct|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Correct|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Correct|Correct|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Correct|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Correct|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Correct|Incorrect|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Correct|Incorrect|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Correct|Incorrect|Incorrect|Incorrect|Offline": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Incorrect|Incorrect|Incorrect|Offline": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "DS_LCLOK": {
+    "parents": [
+      "AppData",
+      "PrtCbl",
+      "PrtPort",
+      "CblPrtHrdwrOK"
+    ],
+    "rows": {
+      "Correct|Connected|Yes|Operational": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Connected|Yes|Operational": [
+        0.1,
+        0.9
+      ],
+      "Correct|Loose|Yes|Operational": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Loose|Yes|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Connected|No|Operational": [
+        0.0,
+        1.0
+      ],
+      "Incorrect_or_corrupt|Connected|No|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Loose|No|Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Loose|No|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Connected|Yes|Not_Operational": [
+        0.1,
+        0.9
+      ],
+      "Incorrect_or_corrupt|Connected|Yes|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Loose|Yes|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Loose|Yes|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Connected|No|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Connected|No|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Loose|No|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Loose|No|Not_Operational": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PC2PRT": {
+    "parents": [
+      "NetPrint",
+      "PrtDataOut",
+      "NetOK",
+      "LclOK",
+      "DSApplctn",
+      "DS_NTOK",
+      "DS_LCLOK"
+    ],
+    "rows": {
+      "No__Local_printer_|Yes|Yes|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|No|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|No|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|No|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|No|No|DOS|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|Windows|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|Windows|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|Windows|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|Windows|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|Windows|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|Yes|No|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|DOS|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|No|No|No|DOS|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|Windows|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|Windows|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|Windows|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|Windows|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|Windows|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|No|Yes|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|No|No|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|No|No|DOS|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|DOS|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|Windows|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|Windows|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|Windows|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|Windows|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|Windows|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|Yes|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|DOS|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|Yes|Windows|No|No": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|Yes|Windows|No|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|Yes|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|Yes|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|Yes|Windows|No|No": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No|Yes|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|Yes|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|Yes|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|Yes|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|Yes|No|Windows|No|No": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Yes|No|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Yes|No|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No|No|Windows|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No|No|Windows|No|No": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "PrtMem": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  "PrtTimeOut": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.94,
+        0.06
+      ]
+    }
+  },
+  "FllCrrptdBffr": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.85,
+        0.15
+      ]
+    }
+  },
+  "TnrSpply": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.995,
+        0.005
+      ]
+    }
+  },
+  "PrtData": {
+    "parents": [
+      "PrtOn",
+      "PrtPaper",
+      "PC2PRT",
+      "PrtMem",
+      "PrtTimeOut",
+      "FllCrrptdBffr",
+      "TnrSpply"
+    ],
+    "rows": {
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.99,
+        0.01
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.0,
+        1.0
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.0,
+        1.0
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.0,
+        1.0
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.1,
+        0.9
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.0,
+        1.0
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.02,
+        0.98
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Adequate": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.01,
+        0.99
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Long_Enough|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Too_Short|Intact__not_Corrupt_|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Long_Enough|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Greater_than_2_Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|Yes|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|Has_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|Has_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "Yes|No_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ],
+      "No|No_Paper|No|Less_than_2Mb|Too_Short|Full_or_Corrupt|Low": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "Problem1": {
+    "parents": [
+      "PrtData"
+    ],
+    "rows": {
+      "Yes": [
+        1.0,
+        0.0
+      ],
+      "No": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "AppDtGnTm": {
+    "parents": [
+      "PrtSpool"
+    ],
+    "rows": {
+      "Enabled": [
+        1.0,
+        0.0
+      ],
+      "Disabled": [
+        0.99000001,
+        0.00999999
+      ]
+    }
+  },
+  "PrntPrcssTm": {
+    "parents": [
+      "PrtSpool"
+    ],
+    "rows": {
+      "Enabled": [
+        0.99000001,
+        0.00999999
+      ],
+      "Disabled": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "DeskPrntSpd": {
+    "parents": [
+      "PrtMem",
+      "AppDtGnTm",
+      "PrntPrcssTm"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Fast_Enough|Fast_Enough": [
+        0.99900001,
+        0.00099999
+      ],
+      "Less_than_2Mb|Fast_Enough|Fast_Enough": [
+        0.25,
+        0.75
+      ],
+      "Greater_than_2_Mb|Too_Long|Fast_Enough": [
+        0.00099999,
+        0.99900001
+      ],
+      "Less_than_2Mb|Too_Long|Fast_Enough": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Fast_Enough|Too_Long": [
+        0.00099999,
+        0.99900001
+      ],
+      "Less_than_2Mb|Fast_Enough|Too_Long": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Too_Long|Too_Long": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|Too_Long|Too_Long": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PgOrnttnOK": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  "PrntngArOK": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.98,
+        0.02
+      ]
+    }
+  },
+  "ScrnFntNtPrntrFnt": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  "CmpltPgPrntd": {
+    "parents": [
+      "PrtMem",
+      "PgOrnttnOK",
+      "PrntngArOK"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Correct|Correct": [
+        0.99,
+        0.01
+      ],
+      "Less_than_2Mb|Correct|Correct": [
+        0.3,
+        0.7
+      ],
+      "Greater_than_2_Mb|Incorrect|Correct": [
+        0.00999999,
+        0.99000001
+      ],
+      "Less_than_2Mb|Incorrect|Correct": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Correct|Incorrect": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|Correct|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Incorrect|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|Incorrect|Incorrect": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "GrphcsRltdDrvrSttngs": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  "EPSGrphc": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "NnPSGrphc": {
+    "parents": [
+      "PrtMem",
+      "GrphcsRltdDrvrSttngs",
+      "EPSGrphc"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Correct|No____TIF___WMF___BMP_": [
+        0.999,
+        0.001
+      ],
+      "Less_than_2Mb|Correct|No____TIF___WMF___BMP_": [
+        0.25,
+        0.75
+      ],
+      "Greater_than_2_Mb|Incorrect|No____TIF___WMF___BMP_": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|Incorrect|No____TIF___WMF___BMP_": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Correct|Yes____EPS_": [
+        0.0,
+        1.0
+      ],
+      "Less_than_2Mb|Correct|Yes____EPS_": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Incorrect|Yes____EPS_": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|Incorrect|Yes____EPS_": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PrtPScript": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.4,
+        0.6
+      ]
+    }
+  },
+  "PSGRAPHIC": {
+    "parents": [
+      "PrtMem",
+      "GrphcsRltdDrvrSttngs",
+      "EPSGrphc"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Correct|No____TIF___WMF___BMP_": [
+        0.999,
+        0.001
+      ],
+      "Less_than_2Mb|Correct|No____TIF___WMF___BMP_": [
+        0.25,
+        0.75
+      ],
+      "Greater_than_2_Mb|Incorrect|No____TIF___WMF___BMP_": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|Incorrect|No____TIF___WMF___BMP_": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Correct|Yes____EPS_": [
+        1.0,
+        0.0
+      ],
+      "Less_than_2Mb|Correct|Yes____EPS_": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Incorrect|Yes____EPS_": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|Incorrect|Yes____EPS_": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "Problem4": {
+    "parents": [
+      "NnPSGrphc",
+      "PrtPScript",
+      "PSGRAPHIC"
+    ],
+    "rows": {
+      "Yes|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes|No|No": [
+        0.0,
+        1.0
+      ],
+      "No|No|No": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "TrTypFnts": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.9,
+        0.1
+      ]
+    }
+  },
+  "FntInstlltn": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.98,
+        0.02
+      ]
+    }
+  },
+  "PrntrAccptsTrtyp": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.9,
+        0.1
+      ]
+    }
+  },
+  "TTOK": {
+    "parents": [
+      "PrtMem",
+      "FntInstlltn",
+      "PrntrAccptsTrtyp"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Verified|Yes": [
+        0.99000001,
+        0.00999999
+      ],
+      "Less_than_2Mb|Verified|Yes": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Faulty|Yes": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|Faulty|Yes": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Verified|No": [
+        0.0,
+        1.0
+      ],
+      "Less_than_2Mb|Verified|No": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Faulty|No": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|Faulty|No": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "NnTTOK": {
+    "parents": [
+      "PrtMem",
+      "ScrnFntNtPrntrFnt",
+      "FntInstlltn"
+    ],
+    "rows": {
+      "Greater_than_2_Mb|Yes|Verified": [
+        0.99000001,
+        0.00999999
+      ],
+      "Less_than_2Mb|Yes|Verified": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|No|Verified": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|No|Verified": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|Yes|Faulty": [
+        0.1,
+        0.9
+      ],
+      "Less_than_2Mb|Yes|Faulty": [
+        0.5,
+        0.5
+      ],
+      "Greater_than_2_Mb|No|Faulty": [
+        0.5,
+        0.5
+      ],
+      "Less_than_2Mb|No|Faulty": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "Problem5": {
+    "parents": [
+      "TrTypFnts",
+      "TTOK",
+      "NnTTOK"
+    ],
+    "rows": {
+      "Yes|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "No|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes|No|No": [
+        1.0,
+        0.0
+      ],
+      "No|No|No": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "LclGrbld": {
+    "parents": [
+      "AppData",
+      "PrtDriver",
+      "PrtMem",
+      "CblPrtHrdwrOK"
+    ],
+    "rows": {
+      "Correct|Yes|Greater_than_2_Mb|Operational": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Yes|Greater_than_2_Mb|Operational": [
+        0.2,
+        0.8
+      ],
+      "Correct|No|Greater_than_2_Mb|Operational": [
+        0.4,
+        0.6
+      ],
+      "Incorrect_or_corrupt|No|Greater_than_2_Mb|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Less_than_2Mb|Operational": [
+        0.2,
+        0.8
+      ],
+      "Incorrect_or_corrupt|Yes|Less_than_2Mb|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Less_than_2Mb|Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Less_than_2Mb|Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Greater_than_2_Mb|Not_Operational": [
+        0.1,
+        0.9
+      ],
+      "Incorrect_or_corrupt|Yes|Greater_than_2_Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Greater_than_2_Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Greater_than_2_Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Less_than_2Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Yes|Less_than_2Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Less_than_2Mb|Not_Operational": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Less_than_2Mb|Not_Operational": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "NtGrbld": {
+    "parents": [
+      "AppData",
+      "PrtDriver",
+      "PrtMem",
+      "NtwrkCnfg"
+    ],
+    "rows": {
+      "Correct|Yes|Greater_than_2_Mb|Correct": [
+        1.0,
+        0.0
+      ],
+      "Incorrect_or_corrupt|Yes|Greater_than_2_Mb|Correct": [
+        0.3,
+        0.7
+      ],
+      "Correct|No|Greater_than_2_Mb|Correct": [
+        0.4,
+        0.6
+      ],
+      "Incorrect_or_corrupt|No|Greater_than_2_Mb|Correct": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Less_than_2Mb|Correct": [
+        0.2,
+        0.8
+      ],
+      "Incorrect_or_corrupt|Yes|Less_than_2Mb|Correct": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Less_than_2Mb|Correct": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Less_than_2Mb|Correct": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Greater_than_2_Mb|Incorrect": [
+        0.4,
+        0.6
+      ],
+      "Incorrect_or_corrupt|Yes|Greater_than_2_Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Greater_than_2_Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Greater_than_2_Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Correct|Yes|Less_than_2Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|Yes|Less_than_2Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Correct|No|Less_than_2Mb|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Incorrect_or_corrupt|No|Less_than_2Mb|Incorrect": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "GrbldOtpt": {
+    "parents": [
+      "NetPrint",
+      "LclGrbld",
+      "NtGrbld"
+    ],
+    "rows": {
+      "No__Local_printer_|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|Yes|No": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|No|No": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|No|No": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "HrglssDrtnAftrPrnt": {
+    "parents": [
+      "AppDtGnTm"
+    ],
+    "rows": {
+      "Fast_Enough": [
+        0.99,
+        0.01
+      ],
+      "Too_Long": [
+        0.1,
+        0.9
+      ]
+    }
+  },
+  "REPEAT": {
+    "parents": [
+      "CblPrtHrdwrOK",
+      "NtwrkCnfg"
+    ],
+    "rows": {
+      "Operational|Correct": [
+        1.0,
+        0.0
+      ],
+      "Not_Operational|Correct": [
+        0.5,
+        0.5
+      ],
+      "Operational|Incorrect": [
+        0.5,
+        0.5
+      ],
+      "Not_Operational|Incorrect": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "AvlblVrtlMmry": {
+    "parents": [
+      "PrtPScript"
+    ],
+    "rows": {
+      "Yes": [
+        0.98,
+        0.02
+      ],
+      "No": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "PSERRMEM": {
+    "parents": [
+      "PrtPScript",
+      "AvlblVrtlMmry"
+    ],
+    "rows": {
+      "Yes|Adequate____1Mb_": [
+        1.0,
+        0.0
+      ],
+      "No|Adequate____1Mb_": [
+        1.0,
+        0.0
+      ],
+      "Yes|Inadequate____1_Mb_": [
+        0.05,
+        0.95
+      ],
+      "No|Inadequate____1_Mb_": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "TstpsTxt": {
+    "parents": [
+      "PrtPScript",
+      "AvlblVrtlMmry"
+    ],
+    "rows": {
+      "Yes|Adequate____1Mb_": [
+        0.99900001,
+        0.00099999
+      ],
+      "No|Adequate____1Mb_": [
+        1.0,
+        0.0
+      ],
+      "Yes|Inadequate____1_Mb_": [
+        0.00099999,
+        0.99900001
+      ],
+      "No|Inadequate____1_Mb_": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "GrbldPS": {
+    "parents": [
+      "GrbldOtpt",
+      "AvlblVrtlMmry"
+    ],
+    "rows": {
+      "No|Adequate____1Mb_": [
+        1.0,
+        0.0
+      ],
+      "Yes|Adequate____1Mb_": [
+        0.0,
+        1.0
+      ],
+      "No|Inadequate____1_Mb_": [
+        0.1,
+        0.9
+      ],
+      "Yes|Inadequate____1_Mb_": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "IncmpltPS": {
+    "parents": [
+      "CmpltPgPrntd",
+      "AvlblVrtlMmry"
+    ],
+    "rows": {
+      "Yes|Adequate____1Mb_": [
+        1.0,
+        0.0
+      ],
+      "No|Adequate____1Mb_": [
+        0.0,
+        1.0
+      ],
+      "Yes|Inadequate____1_Mb_": [
+        0.3,
+        0.7
+      ],
+      "No|Inadequate____1_Mb_": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "PrtFile": {
+    "parents": [
+      "PrtDataOut"
+    ],
+    "rows": {
+      "Yes": [
+        0.8,
+        0.2
+      ],
+      "No": [
+        0.2,
+        0.8
+      ]
+    }
+  },
+  "PrtIcon": {
+    "parents": [
+      "NtwrkCnfg",
+      "PTROFFLINE"
+    ],
+    "rows": {
+      "Correct|Online": [
+        0.9999,
+        0.0001
+      ],
+      "Incorrect|Online": [
+        0.25,
+        0.75
+      ],
+      "Correct|Offline": [
+        0.7,
+        0.3
+      ],
+      "Incorrect|Offline": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "Problem6": {
+    "parents": [
+      "GrbldOtpt",
+      "PrtPScript",
+      "GrbldPS"
+    ],
+    "rows": {
+      "No|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No|No|No": [
+        1.0,
+        0.0
+      ],
+      "Yes|No|No": [
+        0.0,
+        1.0
+      ],
+      "No|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes|No|Yes": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "Problem3": {
+    "parents": [
+      "CmpltPgPrntd",
+      "PrtPScript",
+      "IncmpltPS"
+    ],
+    "rows": {
+      "Yes|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|Yes|Yes": [
+        0.0,
+        1.0
+      ],
+      "Yes|No|Yes": [
+        0.0,
+        1.0
+      ],
+      "No|No|Yes": [
+        1.0,
+        0.0
+      ],
+      "Yes|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "No|Yes|No": [
+        1.0,
+        0.0
+      ],
+      "Yes|No|No": [
+        0.0,
+        1.0
+      ],
+      "No|No|No": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "PrtQueue": {
+    "parents": [],
+    "rows": {
+      "": [
+        0.99,
+        0.01
+      ]
+    }
+  },
+  "NtSpd": {
+    "parents": [
+      "DeskPrntSpd",
+      "NtwrkCnfg",
+      "PrtQueue"
+    ],
+    "rows": {
+      "OK|Correct|Short": [
+        0.99900001,
+        0.00099999
+      ],
+      "Too_Slow|Correct|Short": [
+        0.0,
+        1.0
+      ],
+      "OK|Incorrect|Short": [
+        0.25,
+        0.75
+      ],
+      "Too_Slow|Incorrect|Short": [
+        0.5,
+        0.5
+      ],
+      "OK|Correct|Long": [
+        0.25,
+        0.75
+      ],
+      "Too_Slow|Correct|Long": [
+        0.5,
+        0.5
+      ],
+      "OK|Incorrect|Long": [
+        0.5,
+        0.5
+      ],
+      "Too_Slow|Incorrect|Long": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "Problem2": {
+    "parents": [
+      "NetPrint",
+      "DeskPrntSpd",
+      "NtSpd"
+    ],
+    "rows": {
+      "No__Local_printer_|OK|OK": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|OK|OK": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|Too_Slow|OK": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Too_Slow|OK": [
+        1.0,
+        0.0
+      ],
+      "No__Local_printer_|OK|Slow": [
+        1.0,
+        0.0
+      ],
+      "Yes__Network_printer_|OK|Slow": [
+        0.0,
+        1.0
+      ],
+      "No__Local_printer_|Too_Slow|Slow": [
+        0.0,
+        1.0
+      ],
+      "Yes__Network_printer_|Too_Slow|Slow": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "PrtStatPaper": {
+    "parents": [
+      "PrtPaper"
+    ],
+    "rows": {
+      "Has_Paper": [
+        0.99900001,
+        0.00099999
+      ],
+      "No_Paper": [
+        0.00099999,
+        0.99900001
+      ]
+    }
+  },
+  "PrtStatToner": {
+    "parents": [
+      "TnrSpply"
+    ],
+    "rows": {
+      "Adequate": [
+        0.99900001,
+        0.00099999
+      ],
+      "Low": [
+        0.00099999,
+        0.99900001
+      ]
+    }
+  },
+  "PrtStatMem": {
+    "parents": [
+      "PrtMem"
+    ],
+    "rows": {
+      "Greater_than_2_Mb": [
+        0.99900001,
+        0.00099999
+      ],
+      "Less_than_2Mb": [
+        0.2,
+        0.8
+      ]
+    }
+  },
+  "PrtStatOff": {
+    "parents": [
+      "PrtOn"
+    ],
+    "rows": {
+      "Yes": [
+        0.99000001,
+        0.00999999
+      ],
+      "No": [
+        0.00999999,
+        0.99000001
+      ]
+    }
+  }
+}

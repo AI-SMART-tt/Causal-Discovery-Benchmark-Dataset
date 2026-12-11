@@ -1,0 +1,52 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "cancer_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:15.507454+00:00",
+  "prompt_hash": "4b26cddf161d951f",
+  "ordered_nodes": [
+    "smoker",
+    "pollution",
+    "cancer",
+    "xray",
+    "dyspnoea"
+  ],
+  "confidence": 0.78,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "smoker",
+      "after": "cancer",
+      "confidence": 0.93
+    },
+    {
+      "before": "pollution",
+      "after": "cancer",
+      "confidence": 0.92
+    },
+    {
+      "before": "cancer",
+      "after": "xray",
+      "confidence": 0.9
+    },
+    {
+      "before": "cancer",
+      "after": "dyspnoea",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Smoking and pollution are upstream risk factors. Cancer is a downstream disease outcome caused by these exposures. A positive x-ray result is a diagnostic measurement after disease onset. Dyspnoea is a symptom that typically arises downstream of cancer or related disease progression.",
+  "raw_response": "{\"ordered_nodes\":[\"smoker\",\"pollution\",\"cancer\",\"xray\",\"dyspnoea\"],\"confidence\":0.78,\"high_confidence_pairs\":[{\"before\":\"smoker\",\"after\":\"cancer\",\"confidence\":0.93},{\"before\":\"pollution\",\"after\":\"cancer\",\"confidence\":0.92},{\"before\":\"cancer\",\"after\":\"xray\",\"confidence\":0.9},{\"before\":\"cancer\",\"after\":\"dyspnoea\",\"confidence\":0.9}],\"rationale\":\"Smoking and pollution are upstream risk factors. Cancer is a downstream disease outcome caused by these exposures. A positive x-ray result is a diagnostic measurement after disease onset. Dyspnoea is a symptom that typically arises downstream of cancer or related disease progression.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.9321,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\cancer_paper_repo\\gpt-5.4-mini__masked_descriptions__order.json"
+}

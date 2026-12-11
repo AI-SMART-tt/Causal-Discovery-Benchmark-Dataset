@@ -1,0 +1,80 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "neuropathic_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:39:05.820206+00:00",
+  "prompt_hash": "2f949a135ae22cdf",
+  "ordered_nodes": [
+    "discoligment injury C6-C7",
+    "right C7",
+    "left C7",
+    "neck pain",
+    "right neck",
+    "left neck problems",
+    "right shoulder trouble",
+    "right shoulder problem",
+    "left shoulder trouble",
+    "left shoulder problem",
+    "right elbow trouble",
+    "left elbow problem",
+    "left medival elbow problems",
+    "right lower arm disorders",
+    "left lower arm disorders",
+    "right wrist problem",
+    "left wrist problems",
+    "right hand problem",
+    "left hand problem",
+    "right finger trouble",
+    "left finger trouble",
+    "right arm band",
+    "left arm",
+    "left bend of arm problem"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "right C7",
+      "confidence": 0.9
+    },
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "left C7",
+      "confidence": 0.9
+    },
+    {
+      "before": "right C7",
+      "after": "right neck",
+      "confidence": 0.8
+    },
+    {
+      "before": "left C7",
+      "after": "left neck problems",
+      "confidence": 0.8
+    },
+    {
+      "before": "neck pain",
+      "after": "right neck",
+      "confidence": 0.7
+    },
+    {
+      "before": "neck pain",
+      "after": "left neck problems",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Injury at C6-C7 is the root cause, affecting C7 nerve roots bilaterally. Neck pain and radiculopathy then cause shoulder, arm, and hand symptoms distally. Later variables are more specific or downstream manifestations.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"discoligment injury C6-C7\",\n    \"right C7\",\n    \"left C7\",\n    \"neck pain\",\n    \"right neck\",\n    \"left neck problems\",\n    \"right shoulder trouble\",\n    \"right shoulder problem\",\n    \"left shoulder trouble\",\n    \"left shoulder problem\",\n    \"right elbow trouble\",\n    \"left elbow problem\",\n    \"left medival elbow problems\",\n    \"right lower arm disorders\",\n    \"left lower arm disorders\",\n    \"right wrist problem\",\n    \"left wrist problems\",\n    \"right hand problem\",\n    \"left hand problem\",\n    \"right finger trouble\",\n    \"left finger trouble\",\n    \"right arm band\",\n    \"left arm\",\n    \"left bend of arm problem\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"discoligment injury C6-C7\", \"after\": \"right C7\", \"confidence\": 0.9},\n    {\"before\": \"discoligment injury C6-C7\", \"after\": \"left C7\", \"confidence\": 0.9},\n    {\"before\": \"right C7\", \"after\": \"right neck\", \"confidence\": 0.8},\n    {\"before\": \"left C7\", \"after\": \"left neck problems\", \"confidence\": 0.8},\n    {\"before\": \"neck pain\", \"after\": \"right neck\", \"confidence\": 0.7},\n    {\"before\": \"neck pain\", \"after\": \"left neck problems\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Injury at C6-C7 is the root cause, affecting C7 nerve roots bilaterally. Neck pain and radiculopathy then cause shoulder, arm, and hand symptoms distally. Later variables are more specific or downstream manifestations.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 3.8626,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\neuropathic_paper_repo\\deepseek-v4-flash__full__order.json"
+}

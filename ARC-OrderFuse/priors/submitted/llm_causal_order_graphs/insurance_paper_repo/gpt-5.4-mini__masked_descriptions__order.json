@@ -1,0 +1,146 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "insurance_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "masked_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:32.732347+00:00",
+  "prompt_hash": "9ce8cbbf34310b85",
+  "ordered_nodes": [
+    "Age",
+    "SocioEcon",
+    "HomeBase",
+    "GoodStudent",
+    "RiskAversion",
+    "SeniorTrain",
+    "DrivingSkill",
+    "DrivQuality",
+    "DrivHist",
+    "Mileage",
+    "VehicleYear",
+    "MakeModel",
+    "CarValue",
+    "RuggedAuto",
+    "Antilock",
+    "AntiTheft",
+    "Cushioning",
+    "Airbag",
+    "Theft",
+    "ThisCarCost",
+    "ThisCarDam",
+    "Accident",
+    "OtherCar",
+    "OtherCarCost",
+    "PropCost",
+    "MedCost",
+    "ILiCost"
+  ],
+  "confidence": 0.61,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [
+    "InsuranceCosts"
+  ],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.82
+    },
+    {
+      "before": "Age",
+      "after": "DrivHist",
+      "confidence": 0.8
+    },
+    {
+      "before": "SocioEcon",
+      "after": "HomeBase",
+      "confidence": 0.78
+    },
+    {
+      "before": "SocioEcon",
+      "after": "CarValue",
+      "confidence": 0.74
+    },
+    {
+      "before": "RiskAversion",
+      "after": "Accident",
+      "confidence": 0.77
+    },
+    {
+      "before": "SeniorTrain",
+      "after": "DrivingSkill",
+      "confidence": 0.84
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivQuality",
+      "confidence": 0.86
+    },
+    {
+      "before": "VehicleYear",
+      "after": "CarValue",
+      "confidence": 0.81
+    },
+    {
+      "before": "MakeModel",
+      "after": "CarValue",
+      "confidence": 0.85
+    },
+    {
+      "before": "RuggedAuto",
+      "after": "ThisCarDam",
+      "confidence": 0.83
+    },
+    {
+      "before": "Antilock",
+      "after": "Accident",
+      "confidence": 0.79
+    },
+    {
+      "before": "Airbag",
+      "after": "MedCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "AntiTheft",
+      "after": "Theft",
+      "confidence": 0.86
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.88
+    },
+    {
+      "before": "Accident",
+      "after": "OtherCar",
+      "confidence": 0.75
+    },
+    {
+      "before": "OtherCar",
+      "after": "OtherCarCost",
+      "confidence": 0.84
+    },
+    {
+      "before": "Accident",
+      "after": "MedCost",
+      "confidence": 0.85
+    },
+    {
+      "before": "Accident",
+      "after": "ILiCost",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Order starts with relatively stable demographics and background, then traits and training, then driving performance and vehicle choice, followed by safety features and theft protection, then accident/theft outcomes and resulting costs. Some nodes are likely proxies or downstream measures, so the order is only a semantic prior rather than ground truth.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"Age\", \"SocioEcon\", \"HomeBase\", \"GoodStudent\", \"RiskAversion\", \"SeniorTrain\", \"DrivingSkill\", \"DrivQuality\", \"DrivHist\", \"Mileage\", \"VehicleYear\", \"MakeModel\", \"CarValue\", \"RuggedAuto\", \"Antilock\", \"AntiTheft\", \"Cushioning\", \"Airbag\", \"Theft\", \"ThisCarCost\", \"ThisCarDam\", \"Accident\", \"OtherCar\", \"OtherCarCost\", \"PropCost\", \"MedCost\", \"ILiCost\", \"InsuranceCosts\"],\n  \"confidence\": 0.61,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.82},\n    {\"before\": \"Age\", \"after\": \"DrivHist\", \"confidence\": 0.8},\n    {\"before\": \"SocioEcon\", \"after\": \"HomeBase\", \"confidence\": 0.78},\n    {\"before\": \"SocioEcon\", \"after\": \"CarValue\", \"confidence\": 0.74},\n    {\"before\": \"RiskAversion\", \"after\": \"Accident\", \"confidence\": 0.77},\n    {\"before\": \"SeniorTrain\", \"after\": \"DrivingSkill\", \"confidence\": 0.84},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivQuality\", \"confidence\": 0.86},\n    {\"before\": \"VehicleYear\", \"after\": \"CarValue\", \"confidence\": 0.81},\n    {\"before\": \"MakeModel\", \"after\": \"CarValue\", \"confidence\": 0.85},\n    {\"before\": \"RuggedAuto\", \"after\": \"ThisCarDam\", \"confidence\": 0.83},\n    {\"before\": \"Antilock\", \"after\": \"Accident\", \"confidence\": 0.79},\n    {\"before\": \"Airbag\", \"after\": \"MedCost\", \"confidence\": 0.8},\n    {\"before\": \"AntiTheft\", \"after\": \"Theft\", \"confidence\": 0.86},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.88},\n    {\"before\": \"Accident\", \"after\": \"OtherCar\", \"confidence\": 0.75},\n    {\"before\": \"OtherCar\", \"after\": \"OtherCarCost\", \"confidence\": 0.84},\n    {\"before\": \"Accident\", \"after\": \"MedCost\", \"confidence\": 0.85},\n    {\"before\": \"Accident\", \"after\": \"ILiCost\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Order starts with relatively stable demographics and background, then traits and training, then driving performance and vehicle choice, followed by safety features and theft protection, then accident/theft outcomes and resulting costs. Some nodes are likely proxies or downstream measures, so the order is only a semantic prior rather than ground truth.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 4.6271,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\insurance_paper_repo\\gpt-5.4-mini__masked_descriptions__order.json"
+}

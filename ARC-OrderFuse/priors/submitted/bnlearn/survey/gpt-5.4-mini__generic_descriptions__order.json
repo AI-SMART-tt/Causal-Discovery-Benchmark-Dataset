@@ -1,0 +1,48 @@
+{
+  "collection": "bnlearn",
+  "dataset": "survey",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:02:59.882427+00:00",
+  "prompt_hash": "84462a67864e1c4a",
+  "ordered_nodes": [
+    "A",
+    "S",
+    "E",
+    "O",
+    "R",
+    "T"
+  ],
+  "confidence": 0.22,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "A",
+      "after": "S",
+      "confidence": 0.3
+    },
+    {
+      "before": "E",
+      "after": "O",
+      "confidence": 0.28
+    },
+    {
+      "before": "R",
+      "after": "T",
+      "confidence": 0.26
+    }
+  ],
+  "rationale": "The variable names are anonymized, so semantics are weak. I use a mild prior that earlier nodes may represent more upstream/background conditions and later nodes more downstream responses or outcomes. The ordering is therefore tentative and mainly serves as a weak causal direction prior rather than a substantive claim.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"A\", \"S\", \"E\", \"O\", \"R\", \"T\"],\n  \"confidence\": 0.22,\n  \"high_confidence_pairs\": [\n    {\"before\": \"A\", \"after\": \"S\", \"confidence\": 0.3},\n    {\"before\": \"E\", \"after\": \"O\", \"confidence\": 0.28},\n    {\"before\": \"R\", \"after\": \"T\", \"confidence\": 0.26}\n  ],\n  \"rationale\": \"The variable names are anonymized, so semantics are weak. I use a mild prior that earlier nodes may represent more upstream/background conditions and later nodes more downstream responses or outcomes. The ordering is therefore tentative and mainly serves as a weak causal direction prior rather than a substantive claim.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 1.7956,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\survey\\gpt-5.4-mini__generic_descriptions__order.json"
+}

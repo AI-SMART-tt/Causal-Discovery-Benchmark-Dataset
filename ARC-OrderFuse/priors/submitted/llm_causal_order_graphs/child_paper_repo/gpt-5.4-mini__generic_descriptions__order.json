@@ -1,0 +1,107 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "child_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "generic_descriptions",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:03:29.513897+00:00",
+  "prompt_hash": "ec3fd78b0da05584",
+  "ordered_nodes": [
+    "Age",
+    "BirthAsphyxia",
+    "Disease",
+    "Sick",
+    "DuctFlow",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "LVH",
+    "HypDistrib",
+    "HypoxiaInO2",
+    "LowerBodyO2",
+    "RUQO2",
+    "CO2",
+    "Grunting",
+    "ChestXray",
+    "LVHreport",
+    "CO2Report",
+    "XrayReport",
+    "GruntingReport"
+  ],
+  "confidence": 0.61,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Disease",
+      "confidence": 0.84
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Sick",
+      "confidence": 0.86
+    },
+    {
+      "before": "Disease",
+      "after": "DuctFlow",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "CardiacMixing",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LungParench",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LungFlow",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LVH",
+      "confidence": 0.76
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "LowerBodyO2",
+      "confidence": 0.75
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "RUQO2",
+      "confidence": 0.75
+    },
+    {
+      "before": "ChestXray",
+      "after": "XrayReport",
+      "confidence": 0.9
+    },
+    {
+      "before": "CO2",
+      "after": "CO2Report",
+      "confidence": 0.9
+    },
+    {
+      "before": "Grunting",
+      "after": "GruntingReport",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Order starts with background/risk factors, then disease and physiological abnormalities, then oxygenation/lab findings and symptoms, followed by imaging and report variables as downstream measurements. Exact biology is uncertain, so this is only a semantic causal prior, not ground truth.",
+  "raw_response": "{\"ordered_nodes\":[\"Age\",\"BirthAsphyxia\",\"Disease\",\"Sick\",\"DuctFlow\",\"CardiacMixing\",\"LungParench\",\"LungFlow\",\"LVH\",\"HypDistrib\",\"HypoxiaInO2\",\"LowerBodyO2\",\"RUQO2\",\"CO2\",\"Grunting\",\"ChestXray\",\"LVHreport\",\"CO2Report\",\"XrayReport\",\"GruntingReport\"],\"confidence\":0.61,\"high_confidence_pairs\":[{\"before\":\"Age\",\"after\":\"Disease\",\"confidence\":0.84},{\"before\":\"BirthAsphyxia\",\"after\":\"Sick\",\"confidence\":0.86},{\"before\":\"Disease\",\"after\":\"DuctFlow\",\"confidence\":0.8},{\"before\":\"Disease\",\"after\":\"CardiacMixing\",\"confidence\":0.8},{\"before\":\"Disease\",\"after\":\"LungParench\",\"confidence\":0.8},{\"before\":\"Disease\",\"after\":\"LungFlow\",\"confidence\":0.8},{\"before\":\"Disease\",\"after\":\"LVH\",\"confidence\":0.76},{\"before\":\"HypoxiaInO2\",\"after\":\"LowerBodyO2\",\"confidence\":0.75},{\"before\":\"HypoxiaInO2\",\"after\":\"RUQO2\",\"confidence\":0.75},{\"before\":\"ChestXray\",\"after\":\"XrayReport\",\"confidence\":0.9},{\"before\":\"CO2\",\"after\":\"CO2Report\",\"confidence\":0.9},{\"before\":\"Grunting\",\"after\":\"GruntingReport\",\"confidence\":0.9}],\"rationale\":\"Order starts with background/risk factors, then disease and physiological abnormalities, then oxygenation/lab findings and symptoms, followed by imaging and report variables as downstream measurements. Exact biology is uncertain, so this is only a semantic causal prior, not ground truth.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.4581,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\child_paper_repo\\gpt-5.4-mini__generic_descriptions__order.json"
+}

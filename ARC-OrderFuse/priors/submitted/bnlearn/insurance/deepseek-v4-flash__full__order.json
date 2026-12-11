@@ -1,0 +1,138 @@
+{
+  "collection": "bnlearn",
+  "dataset": "insurance",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:24.902907+00:00",
+  "prompt_hash": "92d3fac034187077",
+  "ordered_nodes": [
+    "SocioEcon",
+    "Age",
+    "GoodStudent",
+    "RiskAversion",
+    "HomeBase",
+    "VehicleYear",
+    "MakeModel",
+    "RuggedAuto",
+    "CarValue",
+    "Antilock",
+    "Airbag",
+    "Cushioning",
+    "DrivingSkill",
+    "DrivHist",
+    "DrivQuality",
+    "SeniorTrain",
+    "Mileage",
+    "Accident",
+    "ThisCarDam",
+    "OtherCar",
+    "Theft",
+    "AntiTheft",
+    "ThisCarCost",
+    "OtherCarCost",
+    "MedCost",
+    "ILiCost",
+    "PropCost"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "SocioEcon",
+      "after": "Age",
+      "confidence": 0.7
+    },
+    {
+      "before": "Age",
+      "after": "GoodStudent",
+      "confidence": 0.8
+    },
+    {
+      "before": "SocioEcon",
+      "after": "RiskAversion",
+      "confidence": 0.7
+    },
+    {
+      "before": "SocioEcon",
+      "after": "HomeBase",
+      "confidence": 0.8
+    },
+    {
+      "before": "Age",
+      "after": "DrivingSkill",
+      "confidence": 0.7
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivHist",
+      "confidence": 0.8
+    },
+    {
+      "before": "DrivingSkill",
+      "after": "DrivQuality",
+      "confidence": 0.8
+    },
+    {
+      "before": "MakeModel",
+      "after": "CarValue",
+      "confidence": 0.9
+    },
+    {
+      "before": "CarValue",
+      "after": "ThisCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "CarValue",
+      "after": "Theft",
+      "confidence": 0.7
+    },
+    {
+      "before": "Theft",
+      "after": "AntiTheft",
+      "confidence": 0.8
+    },
+    {
+      "before": "Accident",
+      "after": "ThisCarDam",
+      "confidence": 0.9
+    },
+    {
+      "before": "Accident",
+      "after": "MedCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "Accident",
+      "after": "ILiCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "ThisCarDam",
+      "after": "ThisCarCost",
+      "confidence": 0.7
+    },
+    {
+      "before": "OtherCar",
+      "after": "OtherCarCost",
+      "confidence": 0.8
+    },
+    {
+      "before": "HomeBase",
+      "after": "Theft",
+      "confidence": 0.6
+    }
+  ],
+  "rationale": "SocioEcon and Age are fundamental demographics influencing many variables. GoodStudent, RiskAversion, HomeBase are early traits. VehicleYear, MakeModel, RuggedAuto, CarValue are car characteristics. Safety features (Antilock, Airbag, Cushioning) and driver attributes (DrivingSkill, DrivHist, DrivQuality, SeniorTrain, Mileage) affect accident risk. Accident leads to damages and costs. Theft and AntiTheft are related. Costs (ThisCarCost, OtherCarCost, MedCost, ILiCost, PropCost) are final outcomes.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"SocioEcon\", \"Age\", \"GoodStudent\", \"RiskAversion\", \"HomeBase\", \"VehicleYear\", \"MakeModel\", \"RuggedAuto\", \"CarValue\", \"Antilock\", \"Airbag\", \"Cushioning\", \"DrivingSkill\", \"DrivHist\", \"DrivQuality\", \"SeniorTrain\", \"Mileage\", \"Accident\", \"ThisCarDam\", \"OtherCar\", \"Theft\", \"AntiTheft\", \"ThisCarCost\", \"OtherCarCost\", \"MedCost\", \"ILiCost\", \"PropCost\"],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"SocioEcon\", \"after\": \"Age\", \"confidence\": 0.7},\n    {\"before\": \"Age\", \"after\": \"GoodStudent\", \"confidence\": 0.8},\n    {\"before\": \"SocioEcon\", \"after\": \"RiskAversion\", \"confidence\": 0.7},\n    {\"before\": \"SocioEcon\", \"after\": \"HomeBase\", \"confidence\": 0.8},\n    {\"before\": \"Age\", \"after\": \"DrivingSkill\", \"confidence\": 0.7},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivHist\", \"confidence\": 0.8},\n    {\"before\": \"DrivingSkill\", \"after\": \"DrivQuality\", \"confidence\": 0.8},\n    {\"before\": \"MakeModel\", \"after\": \"CarValue\", \"confidence\": 0.9},\n    {\"before\": \"CarValue\", \"after\": \"ThisCarCost\", \"confidence\": 0.8},\n    {\"before\": \"CarValue\", \"after\": \"Theft\", \"confidence\": 0.7},\n    {\"before\": \"Theft\", \"after\": \"AntiTheft\", \"confidence\": 0.8},\n    {\"before\": \"Accident\", \"after\": \"ThisCarDam\", \"confidence\": 0.9},\n    {\"before\": \"Accident\", \"after\": \"MedCost\", \"confidence\": 0.8},\n    {\"before\": \"Accident\", \"after\": \"ILiCost\", \"confidence\": 0.8},\n    {\"before\": \"ThisCarDam\", \"after\": \"ThisCarCost\", \"confidence\": 0.7},\n    {\"before\": \"OtherCar\", \"after\": \"OtherCarCost\", \"confidence\": 0.8},\n    {\"before\": \"HomeBase\", \"after\": \"Theft\", \"confidence\": 0.6}\n  ],\n  \"rationale\": \"SocioEcon and Age are fundamental demographics influencing many variables. GoodStudent, RiskAversion, HomeBase are early traits. VehicleYear, MakeModel, RuggedAuto, CarValue are car characteristics. Safety features (Antilock, Airbag, Cushioning) and driver attributes (DrivingSkill, DrivHist, DrivQuality, SeniorTrain, Mileage) affect accident risk. Accident leads to damages and costs. Theft and AntiTheft are related. Costs (ThisCarCost, OtherCarCost, MedCost, ILiCost, PropCost) are final outcomes.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 5.9115,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\insurance\\deepseek-v4-flash__full__order.json"
+}

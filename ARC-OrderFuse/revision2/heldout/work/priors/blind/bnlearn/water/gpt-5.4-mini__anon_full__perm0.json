@@ -1,0 +1,130 @@
+{
+  "collection": "bnlearn",
+  "dataset": "water",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "source": "openai_api",
+  "prompt_mode": "anon_full",
+  "listing_perm": 0,
+  "created_at": "2026-12-05T15:09:27.749147+00:00",
+  "prompt_hash": "25482c507b143926",
+  "system_prompt": "You are a careful causal discovery expert. Your task is to convert variable semantics into a plausible causal order prior. Do not claim that the order is ground truth. Return strict JSON only.",
+  "user_prompt": "Variables are listed below in random order. Use the exact id strings.\n[\n  {\n    \"id\": \"V01\",\n    \"description\": \"CNOD_12_15\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L|4_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V02\",\n    \"description\": \"CKNN_12_00\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V03\",\n    \"description\": \"CBODN_12_00\",\n    \"states\": \"5_MG_L|10_MG_L|15_MG_L|20_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V04\",\n    \"description\": \"CBODN_12_15\",\n    \"states\": \"5_MG_L|10_MG_L|15_MG_L|20_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V05\",\n    \"description\": \"CKND_12_30\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V06\",\n    \"description\": \"C_NI_12_45\",\n    \"states\": \"3|4|5|6\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V07\",\n    \"description\": \"CKNI_12_45\",\n    \"states\": \"20_MG_L|30_MG_L|40_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V08\",\n    \"description\": \"CKNI_12_15\",\n    \"states\": \"20_MG_L|30_MG_L|40_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V09\",\n    \"description\": \"CKND_12_15\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V10\",\n    \"description\": \"CNON_12_00\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L|10_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V11\",\n    \"description\": \"CNON_12_30\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L|10_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V12\",\n    \"description\": \"CBODD_12_45\",\n    \"states\": \"15_MG_L|20_MG_L|25_MG_L|30_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V13\",\n    \"description\": \"CKNI_12_30\",\n    \"states\": \"20_MG_L|30_MG_L|40_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V14\",\n    \"description\": \"CBODD_12_00\",\n    \"states\": \"15_MG_L|20_MG_L|25_MG_L|30_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V15\",\n    \"description\": \"CBODD_12_15\",\n    \"states\": \"15_MG_L|20_MG_L|25_MG_L|30_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V16\",\n    \"description\": \"CNOD_12_30\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L|4_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V17\",\n    \"description\": \"CKNN_12_45\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V18\",\n    \"description\": \"C_NI_12_30\",\n    \"states\": \"3|4|5|6\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V19\",\n    \"description\": \"CKNN_12_30\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V20\",\n    \"description\": \"CKND_12_45\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V21\",\n    \"description\": \"CKND_12_00\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V22\",\n    \"description\": \"CNOD_12_00\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L|4_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V23\",\n    \"description\": \"CKNI_12_00\",\n    \"states\": \"20_MG_L|30_MG_L|40_MG_L\",\n    \"state_count\": \"3\"\n  },\n  {\n    \"id\": \"V24\",\n    \"description\": \"C_NI_12_00\",\n    \"states\": \"3|4|5|6\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V25\",\n    \"description\": \"CBODN_12_30\",\n    \"states\": \"5_MG_L|10_MG_L|15_MG_L|20_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V26\",\n    \"description\": \"CBODN_12_45\",\n    \"states\": \"5_MG_L|10_MG_L|15_MG_L|20_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V27\",\n    \"description\": \"CNON_12_45\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L|10_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V28\",\n    \"description\": \"C_NI_12_15\",\n    \"states\": \"3|4|5|6\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V29\",\n    \"description\": \"CNOD_12_45\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L|4_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V30\",\n    \"description\": \"CNON_12_15\",\n    \"states\": \"2_MG_L|4_MG_L|6_MG_L|10_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V31\",\n    \"description\": \"CBODD_12_30\",\n    \"states\": \"15_MG_L|20_MG_L|25_MG_L|30_MG_L\",\n    \"state_count\": \"4\"\n  },\n  {\n    \"id\": \"V32\",\n    \"description\": \"CKNN_12_15\",\n    \"states\": \"0_5_MG_L|1_MG_L|2_MG_L\",\n    \"state_count\": \"3\"\n  }\n]\n\nTask: propose a causal order prior. Earlier variables are potential causes or upstream conditions; later variables are downstream effects, measurements, symptoms, decisions, or aggregate outcomes.\n\nReturn one JSON object with this schema:\n{\n  \"ordered_nodes\": [\"exact id 1\", \"exact id 2\", \"...\"],\n  \"confidence\": 0.0,\n  \"high_confidence_pairs\": [\n    {\"before\": \"exact id\", \"after\": \"exact id\", \"confidence\": 0.0}\n  ],\n  \"rationale\": \"brief, no more than 80 words\"\n}\n\nConstraints: ordered_nodes must contain every provided id exactly once; do not invent nodes; if evidence is weak, still provide the best semantic prior and lower the confidence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"V24\", \"V28\", \"V18\", \"V06\", \"V22\", \"V10\", \"V02\", \"V19\", \"V32\", \"V08\", \"V23\", \"V17\", \"V01\", \"V16\", \"V29\", \"V07\", \"V13\", \"V11\", \"V30\", \"V27\", \"V09\", \"V21\", \"V05\", \"V20\", \"V15\", \"V14\", \"V31\", \"V12\", \"V04\", \"V03\", \"V25\", \"V26\"],\n  \"confidence\": 0.41,\n  \"high_confidence_pairs\": [\n    {\"before\": \"V24\", \"after\": \"V28\", \"confidence\": 0.78},\n    {\"before\": \"V28\", \"after\": \"V18\", \"confidence\": 0.74},\n    {\"before\": \"V18\", \"after\": \"V06\", \"confidence\": 0.72},\n    {\"before\": \"V22\", \"after\": \"V29\", \"confidence\": 0.76},\n    {\"before\": \"V10\", \"after\": \"V27\", \"confidence\": 0.74},\n    {\"before\": \"V14\", \"after\": \"V12\", \"confidence\": 0.71},\n    {\"before\": \"V03\", \"after\": \"V04\", \"confidence\": 0.73},\n    {\"before\": \"V25\", \"after\": \"V26\", \"confidence\": 0.73}\n  ],\n  \"rationale\": \"Variables appear to be repeated water-quality measurements of several analytes at different times (00, 15, 30, 45). I order earlier timestamps before later ones within each analyte, and place related nitrogen/organic load variables before downstream forms. Because the semantics are mainly labels with weak causal cues, this is only a plausible temporal prior, not ground truth.\"\n}",
+  "id_map": {
+    "V01": "CNOD_12_15",
+    "V02": "CKNN_12_00",
+    "V03": "CBODN_12_00",
+    "V04": "CBODN_12_15",
+    "V05": "CKND_12_30",
+    "V06": "C_NI_12_45",
+    "V07": "CKNI_12_45",
+    "V08": "CKNI_12_15",
+    "V09": "CKND_12_15",
+    "V10": "CNON_12_00",
+    "V11": "CNON_12_30",
+    "V12": "CBODD_12_45",
+    "V13": "CKNI_12_30",
+    "V14": "CBODD_12_00",
+    "V15": "CBODD_12_15",
+    "V16": "CNOD_12_30",
+    "V17": "CKNN_12_45",
+    "V18": "C_NI_12_30",
+    "V19": "CKNN_12_30",
+    "V20": "CKND_12_45",
+    "V21": "CKND_12_00",
+    "V22": "CNOD_12_00",
+    "V23": "CKNI_12_00",
+    "V24": "C_NI_12_00",
+    "V25": "CBODN_12_30",
+    "V26": "CBODN_12_45",
+    "V27": "CNON_12_45",
+    "V28": "C_NI_12_15",
+    "V29": "CNOD_12_45",
+    "V30": "CNON_12_15",
+    "V31": "CBODD_12_30",
+    "V32": "CKNN_12_15"
+  },
+  "ordered_nodes": [
+    "C_NI_12_00",
+    "C_NI_12_15",
+    "C_NI_12_30",
+    "C_NI_12_45",
+    "CNOD_12_00",
+    "CNON_12_00",
+    "CKNN_12_00",
+    "CKNN_12_30",
+    "CKNN_12_15",
+    "CKNI_12_15",
+    "CKNI_12_00",
+    "CKNN_12_45",
+    "CNOD_12_15",
+    "CNOD_12_30",
+    "CNOD_12_45",
+    "CKNI_12_45",
+    "CKNI_12_30",
+    "CNON_12_30",
+    "CNON_12_15",
+    "CNON_12_45",
+    "CKND_12_15",
+    "CKND_12_00",
+    "CKND_12_30",
+    "CKND_12_45",
+    "CBODD_12_15",
+    "CBODD_12_00",
+    "CBODD_12_30",
+    "CBODD_12_45",
+    "CBODN_12_15",
+    "CBODN_12_00",
+    "CBODN_12_30",
+    "CBODN_12_45"
+  ],
+  "confidence": 0.41,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "C_NI_12_00",
+      "after": "C_NI_12_15",
+      "confidence": 0.78
+    },
+    {
+      "before": "C_NI_12_15",
+      "after": "C_NI_12_30",
+      "confidence": 0.74
+    },
+    {
+      "before": "C_NI_12_30",
+      "after": "C_NI_12_45",
+      "confidence": 0.72
+    },
+    {
+      "before": "CNOD_12_00",
+      "after": "CNOD_12_45",
+      "confidence": 0.76
+    },
+    {
+      "before": "CNON_12_00",
+      "after": "CNON_12_45",
+      "confidence": 0.74
+    },
+    {
+      "before": "CBODD_12_00",
+      "after": "CBODD_12_45",
+      "confidence": 0.71
+    },
+    {
+      "before": "CBODN_12_00",
+      "after": "CBODN_12_15",
+      "confidence": 0.73
+    },
+    {
+      "before": "CBODN_12_30",
+      "after": "CBODN_12_45",
+      "confidence": 0.73
+    }
+  ],
+  "rationale": "Variables appear to be repeated water-quality measurements of several analytes at different times (00, 15, 30, 45). I order earlier timestamps before later ones within each analyte, and place related nitrogen/organic load variables before downstream forms. Because the semantics are mainly labels with weak causal cues, this is only a plausible temporal prior, not ground truth.",
+  "direct_edge_accuracy": 0.681818,
+  "pair_accuracy": 0.739884
+}

@@ -1,0 +1,142 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "child_paper_repo",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:55:31.862077+00:00",
+  "prompt_hash": "746641d69638ecd7",
+  "ordered_nodes": [
+    "BirthAsphyxia",
+    "HypoxiaInO2",
+    "HypDistrib",
+    "CO2",
+    "DuctFlow",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "LowerBodyO2",
+    "RUQO2",
+    "LVH",
+    "Disease",
+    "Age",
+    "Grunting",
+    "Sick",
+    "ChestXray",
+    "LVHreport",
+    "CO2Report",
+    "GruntingReport",
+    "XrayReport"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "BirthAsphyxia",
+      "after": "HypoxiaInO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "HypDistrib",
+      "confidence": 0.7
+    },
+    {
+      "before": "HypDistrib",
+      "after": "CO2",
+      "confidence": 0.7
+    },
+    {
+      "before": "CO2",
+      "after": "DuctFlow",
+      "confidence": 0.6
+    },
+    {
+      "before": "DuctFlow",
+      "after": "CardiacMixing",
+      "confidence": 0.7
+    },
+    {
+      "before": "CardiacMixing",
+      "after": "LungParench",
+      "confidence": 0.7
+    },
+    {
+      "before": "LungParench",
+      "after": "LungFlow",
+      "confidence": 0.7
+    },
+    {
+      "before": "LungFlow",
+      "after": "LowerBodyO2",
+      "confidence": 0.7
+    },
+    {
+      "before": "LowerBodyO2",
+      "after": "RUQO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "RUQO2",
+      "after": "LVH",
+      "confidence": 0.6
+    },
+    {
+      "before": "LVH",
+      "after": "Disease",
+      "confidence": 0.7
+    },
+    {
+      "before": "Disease",
+      "after": "Age",
+      "confidence": 0.7
+    },
+    {
+      "before": "Disease",
+      "after": "Grunting",
+      "confidence": 0.7
+    },
+    {
+      "before": "Disease",
+      "after": "Sick",
+      "confidence": 0.8
+    },
+    {
+      "before": "Sick",
+      "after": "ChestXray",
+      "confidence": 0.6
+    },
+    {
+      "before": "LVH",
+      "after": "LVHreport",
+      "confidence": 0.8
+    },
+    {
+      "before": "CO2",
+      "after": "CO2Report",
+      "confidence": 0.8
+    },
+    {
+      "before": "Grunting",
+      "after": "GruntingReport",
+      "confidence": 0.8
+    },
+    {
+      "before": "ChestXray",
+      "after": "XrayReport",
+      "confidence": 0.8
+    }
+  ],
+  "rationale": "Birth asphyxia can lead to hypoxia, affecting CO2 levels and blood flow dynamics. These physiological changes can impact lung function and oxygen distribution, potentially causing LVH and disease. Symptoms like grunting and sickness lead to diagnostic tests and reports. Age is a general factor.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"BirthAsphyxia\",\n    \"HypoxiaInO2\",\n    \"HypDistrib\",\n    \"CO2\",\n    \"DuctFlow\",\n    \"CardiacMixing\",\n    \"LungParench\",\n    \"LungFlow\",\n    \"LowerBodyO2\",\n    \"RUQO2\",\n    \"LVH\",\n    \"Disease\",\n    \"Age\",\n    \"Grunting\",\n    \"Sick\",\n    \"ChestXray\",\n    \"LVHreport\",\n    \"CO2Report\",\n    \"GruntingReport\",\n    \"XrayReport\"\n  ],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"BirthAsphyxia\",\n      \"after\": \"HypoxiaInO2\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"HypoxiaInO2\",\n      \"after\": \"HypDistrib\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"HypDistrib\",\n      \"after\": \"CO2\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"CO2\",\n      \"after\": \"DuctFlow\",\n      \"confidence\": 0.6\n    },\n    {\n      \"before\": \"DuctFlow\",\n      \"after\": \"CardiacMixing\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"CardiacMixing\",\n      \"after\": \"LungParench\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"LungParench\",\n      \"after\": \"LungFlow\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"LungFlow\",\n      \"after\": \"LowerBodyO2\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"LowerBodyO2\",\n      \"after\": \"RUQO2\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"RUQO2\",\n      \"after\": \"LVH\",\n      \"confidence\": 0.6\n    },\n    {\n      \"before\": \"LVH\",\n      \"after\": \"Disease\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"Age\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"Grunting\",\n      \"confidence\": 0.7\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"Sick\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Sick\",\n      \"after\": \"ChestXray\",\n      \"confidence\": 0.6\n    },\n    {\n      \"before\": \"LVH\",\n      \"after\": \"LVHreport\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"CO2\",\n      \"after\": \"CO2Report\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"Grunting\",\n      \"after\": \"GruntingReport\",\n      \"confidence\": 0.8\n    },\n    {\n      \"before\": \"ChestXray\",\n      \"after\": \"XrayReport\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"rationale\": \"Birth asphyxia can lead to hypoxia, affecting CO2 levels and blood flow dynamics. These physiological changes can impact lung function and oxygen distribution, potentially causing LVH and disease. Symptoms like grunting and sickness lead to diagnostic tests and reports. Age is a general factor.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.4546,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\child_paper_repo\\gemini-2.5-flash-lite__full__order.json"
+}

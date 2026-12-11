@@ -1,0 +1,96 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "neuropathic_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T15:00:20.895063+00:00",
+  "prompt_hash": "ead89cdedea6e2e2",
+  "ordered_nodes": [
+    "discoligment injury C6-C7",
+    "left C7",
+    "right C7",
+    "neck pain",
+    "left neck problems",
+    "right neck",
+    "left arm",
+    "left shoulder problem",
+    "left shoulder trouble",
+    "right shoulder problem",
+    "right shoulder trouble",
+    "left elbow problem",
+    "right elbow trouble",
+    "left medival elbow problems",
+    "left bend of arm problem",
+    "left lower arm disorders",
+    "right lower arm disorders",
+    "left wrist problems",
+    "right wrist problem",
+    "left hand problem",
+    "right hand problem",
+    "left finger trouble",
+    "right finger trouble",
+    "right arm band"
+  ],
+  "confidence": 0.66,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "neck pain",
+      "confidence": 0.94
+    },
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "left C7",
+      "confidence": 0.9
+    },
+    {
+      "before": "discoligment injury C6-C7",
+      "after": "right C7",
+      "confidence": 0.9
+    },
+    {
+      "before": "left C7",
+      "after": "left arm",
+      "confidence": 0.78
+    },
+    {
+      "before": "left arm",
+      "after": "left shoulder problem",
+      "confidence": 0.74
+    },
+    {
+      "before": "left arm",
+      "after": "left elbow problem",
+      "confidence": 0.74
+    },
+    {
+      "before": "left lower arm disorders",
+      "after": "left wrist problems",
+      "confidence": 0.81
+    },
+    {
+      "before": "left wrist problems",
+      "after": "left hand problem",
+      "confidence": 0.82
+    },
+    {
+      "before": "left hand problem",
+      "after": "left finger trouble",
+      "confidence": 0.83
+    }
+  ],
+  "rationale": "A cervical disc injury is the most upstream anatomical cause, followed by neck pain and radicular C7-related symptoms. Limb symptoms plausibly cascade from proximal to distal: shoulder, elbow, forearm, wrist, hand, fingers. Left/right side labels are treated as parallel downstream manifestations rather than causes of each other. Confidence is moderate because the dataset names are symptom-like and partially ambiguous.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"discoligment injury C6-C7\",\n    \"left C7\",\n    \"right C7\",\n    \"neck pain\",\n    \"left neck problems\",\n    \"right neck\",\n    \"left arm\",\n    \"left shoulder problem\",\n    \"left shoulder trouble\",\n    \"right shoulder problem\",\n    \"right shoulder trouble\",\n    \"left elbow problem\",\n    \"right elbow trouble\",\n    \"left medival elbow problems\",\n    \"left bend of arm problem\",\n    \"left lower arm disorders\",\n    \"right lower arm disorders\",\n    \"left wrist problems\",\n    \"right wrist problem\",\n    \"left hand problem\",\n    \"right hand problem\",\n    \"left finger trouble\",\n    \"right finger trouble\",\n    \"right arm band\"\n  ],\n  \"confidence\": 0.66,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"discoligment injury C6-C7\",\n      \"after\": \"neck pain\",\n      \"confidence\": 0.94\n    },\n    {\n      \"before\": \"discoligment injury C6-C7\",\n      \"after\": \"left C7\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"discoligment injury C6-C7\",\n      \"after\": \"right C7\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"left C7\",\n      \"after\": \"left arm\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"left arm\",\n      \"after\": \"left shoulder problem\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"left arm\",\n      \"after\": \"left elbow problem\",\n      \"confidence\": 0.74\n    },\n    {\n      \"before\": \"left lower arm disorders\",\n      \"after\": \"left wrist problems\",\n      \"confidence\": 0.81\n    },\n    {\n      \"before\": \"left wrist problems\",\n      \"after\": \"left hand problem\",\n      \"confidence\": 0.82\n    },\n    {\n      \"before\": \"left hand problem\",\n      \"after\": \"left finger trouble\",\n      \"confidence\": 0.83\n    }\n  ],\n  \"rationale\": \"A cervical disc injury is the most upstream anatomical cause, followed by neck pain and radicular C7-related symptoms. Limb symptoms plausibly cascade from proximal to distal: shoulder, elbow, forearm, wrist, hand, fingers. Left/right side labels are treated as parallel downstream manifestations rather than causes of each other. Confidence is moderate because the dataset names are symptom-like and partially ambiguous.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.7717,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\neuropathic_paper_repo\\gpt-5.4-mini__state_only__order.json"
+}

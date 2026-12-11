@@ -1,0 +1,68 @@
+{
+  "collection": "bnlearn",
+  "dataset": "sachs",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:25.361026+00:00",
+  "prompt_hash": "cc31d2ecdcf5e10b",
+  "ordered_nodes": [
+    "PIP2",
+    "Plcg",
+    "PIP3",
+    "PKC",
+    "PKA",
+    "Raf",
+    "Mek",
+    "Erk",
+    "Akt",
+    "P38",
+    "Jnk"
+  ],
+  "confidence": 0.19,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "PIP2",
+      "after": "Plcg",
+      "confidence": 0.74
+    },
+    {
+      "before": "Plcg",
+      "after": "PIP3",
+      "confidence": 0.68
+    },
+    {
+      "before": "PIP3",
+      "after": "Akt",
+      "confidence": 0.78
+    },
+    {
+      "before": "Raf",
+      "after": "Mek",
+      "confidence": 0.8
+    },
+    {
+      "before": "Mek",
+      "after": "Erk",
+      "confidence": 0.82
+    },
+    {
+      "before": "PKC",
+      "after": "Raf",
+      "confidence": 0.6
+    }
+  ],
+  "rationale": "This prior follows common signaling flow: membrane lipids and phospholipase activity upstream of second messengers, then kinase cascades. PIP3 plausibly precedes Akt; Raf-Mek-Erk is a standard MAPK chain. PKC is often upstream of Raf. Jnk and P38 are typically stress-activated and placed later/parallel. Confidence is low because names alone do not fix true direction.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"PIP2\", \"Plcg\", \"PIP3\", \"PKC\", \"PKA\", \"Raf\", \"Mek\", \"Erk\", \"Akt\", \"P38\", \"Jnk\", \"Akt\"],\n  \"confidence\": 0.19,\n  \"high_confidence_pairs\": [\n    {\"before\": \"PIP2\", \"after\": \"Plcg\", \"confidence\": 0.74},\n    {\"before\": \"Plcg\", \"after\": \"PIP3\", \"confidence\": 0.68},\n    {\"before\": \"PIP3\", \"after\": \"Akt\", \"confidence\": 0.78},\n    {\"before\": \"Raf\", \"after\": \"Mek\", \"confidence\": 0.8},\n    {\"before\": \"Mek\", \"after\": \"Erk\", \"confidence\": 0.82},\n    {\"before\": \"PKC\", \"after\": \"Raf\", \"confidence\": 0.6}\n  ],\n  \"rationale\": \"This prior follows common signaling flow: membrane lipids and phospholipase activity upstream of second messengers, then kinase cascades. PIP3 plausibly precedes Akt; Raf-Mek-Erk is a standard MAPK chain. PKC is often upstream of Raf. Jnk and P38 are typically stress-activated and placed later/parallel. Confidence is low because names alone do not fix true direction.\",\n  \"ordered_nodes_corrected\": [\"PIP2\", \"Plcg\", \"PIP3\", \"PKC\", \"PKA\", \"Raf\", \"Mek\", \"Erk\", \"Akt\", \"P38\", \"Jnk\"]\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.5507,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\sachs\\gpt-5.4-mini__names_only__order.json"
+}

@@ -1,0 +1,63 @@
+{
+  "collection": "bnlearn",
+  "dataset": "sachs",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:32.070223+00:00",
+  "prompt_hash": "c5b4bb9136932b63",
+  "ordered_nodes": [
+    "PIP2",
+    "Plcg",
+    "PKC",
+    "PIP3",
+    "PKA",
+    "Raf",
+    "Mek",
+    "Erk",
+    "Akt",
+    "Jnk",
+    "P38"
+  ],
+  "confidence": 0.62,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "PIP2",
+      "after": "Plcg",
+      "confidence": 0.86
+    },
+    {
+      "before": "Plcg",
+      "after": "PKC",
+      "confidence": 0.8
+    },
+    {
+      "before": "PIP2",
+      "after": "PIP3",
+      "confidence": 0.84
+    },
+    {
+      "before": "Raf",
+      "after": "Mek",
+      "confidence": 0.88
+    },
+    {
+      "before": "Mek",
+      "after": "Erk",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "This order reflects a plausible signaling hierarchy: membrane lipids and upstream phospholipase activity first, then second-messenger kinases, followed by MAPK cascade components and downstream stress/response kinases. It is only a semantic prior; several nodes can be parallel or context-dependent in the true network.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"PIP2\", \"Plcg\", \"PKC\", \"PIP3\", \"PKA\", \"Raf\", \"Mek\", \"Erk\", \"Akt\", \"Jnk\", \"P38\"],\n  \"confidence\": 0.62,\n  \"high_confidence_pairs\": [\n    {\"before\": \"PIP2\", \"after\": \"Plcg\", \"confidence\": 0.86},\n    {\"before\": \"Plcg\", \"after\": \"PKC\", \"confidence\": 0.8},\n    {\"before\": \"PIP2\", \"after\": \"PIP3\", \"confidence\": 0.84},\n    {\"before\": \"Raf\", \"after\": \"Mek\", \"confidence\": 0.88},\n    {\"before\": \"Mek\", \"after\": \"Erk\", \"confidence\": 0.9}\n  ],\n  \"rationale\": \"This order reflects a plausible signaling hierarchy: membrane lipids and upstream phospholipase activity first, then second-messenger kinases, followed by MAPK cascade components and downstream stress/response kinases. It is only a semantic prior; several nodes can be parallel or context-dependent in the true network.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.576,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\sachs\\gpt-5.4-mini__state_only__order.json"
+}

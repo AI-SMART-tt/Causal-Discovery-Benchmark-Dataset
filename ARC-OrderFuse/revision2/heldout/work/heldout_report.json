@@ -1,0 +1,22 @@
+{
+ "hepar2": {
+  "nodes": 70,
+  "edges": 123,
+  "nodes_with_author_label": 0
+ },
+ "win95pts": {
+  "nodes": 76,
+  "edges": 112,
+  "nodes_with_author_label": 0
+ },
+ "hailfinder": {
+  "nodes": 56,
+  "edges": 66,
+  "nodes_with_author_label": 0
+ },
+ "water": {
+  "nodes": 32,
+  "edges": 66,
+  "nodes_with_author_label": 0
+ }
+}

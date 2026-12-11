@@ -1,0 +1,33 @@
+{
+  "name": "water",
+  "collection": "bnlearn",
+  "title": "WATER",
+  "source": "https://www.bnlearn.com/bnrepository/water/",
+  "source_repository": "https://www.bnlearn.com/bnrepository/",
+  "license_note": "bnlearn repository pages are licensed CC BY-SA; check individual data references.",
+  "context": "Model of the biological processes of a water purification plant.",
+  "reference": "F. V. Jensen et al., Expert systems for the control of a wastewater treatment plant, 1989.",
+  "node_count_repository": 0,
+  "arc_count_repository": 0,
+  "parameter_count_repository": 0,
+  "node_count_parsed": 32,
+  "edge_count_parsed": 66,
+  "sample_sizes": [
+    250,
+    500,
+    1000,
+    5000,
+    10000
+  ],
+  "csv_generation": "Samples generated from the downloaded BIF CPTs with a fixed seed.",
+  "raw_checksums_sha256": {
+    "water.bif": "433a1c1a795e6a26d4ea41e1916982e7af9c7fff236438f4d4006bbacd226661",
+    "water.bif.gz": "5d506713902c9ea625fae7cd84d0a6f9fad980d5cca926281adeecdd0c039db3",
+    "water.dsc": "e9c557478ec43c3618de515da53477dde472052cd2a31fa308a799b761c5cfe9",
+    "water.dsc.gz": "0eebf355410c9a28c59d7a2db112c9e2b06e8a693c2e800b7d7a0aaa61d1ebbd",
+    "water.net": "db44bffe650676a2231c04f213ce05251e43c614bfdd67094d45ab9f1cc59192",
+    "water.net.gz": "a301f1f8b0b775da656adfcb35a4f57eef6f72185118f26942c0c8111b93a478",
+    "water.rda": "88b49f8c1c382ced5208b6f2d50450c30d5f3a94a1ae41e6a79c8a47b1a63368",
+    "water.rds": "d25ef9c177520e867e0544a49a444c0463477dc5fc8a55c31c9c9af83c77c2d8"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "collection": "bnlearn",
+  "dataset": "child",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "state_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:35.375494+00:00",
+  "prompt_hash": "07ef0af37b09fd6b",
+  "ordered_nodes": [
+    "Age",
+    "BirthAsphyxia",
+    "Disease",
+    "DuctFlow",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "HypoxiaInO2",
+    "CO2",
+    "HypDistrib",
+    "Sick",
+    "Grunting",
+    "LowerBodyO2",
+    "RUQO2",
+    "LVH",
+    "ChestXray",
+    "LVHreport",
+    "CO2Report",
+    "XrayReport",
+    "GruntingReport"
+  ],
+  "confidence": 0.74,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Sick",
+      "confidence": 0.86
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Disease",
+      "confidence": 0.84
+    },
+    {
+      "before": "Disease",
+      "after": "DuctFlow",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "CardiacMixing",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "LungParench",
+      "confidence": 0.87
+    },
+    {
+      "before": "Disease",
+      "after": "LungFlow",
+      "confidence": 0.87
+    },
+    {
+      "before": "Disease",
+      "after": "HypoxiaInO2",
+      "confidence": 0.88
+    },
+    {
+      "before": "Disease",
+      "after": "CO2",
+      "confidence": 0.82
+    },
+    {
+      "before": "Disease",
+      "after": "HypDistrib",
+      "confidence": 0.84
+    },
+    {
+      "before": "Disease",
+      "after": "Sick",
+      "confidence": 0.92
+    },
+    {
+      "before": "Disease",
+      "after": "Grunting",
+      "confidence": 0.8
+    },
+    {
+      "before": "Disease",
+      "after": "LowerBodyO2",
+      "confidence": 0.86
+    },
+    {
+      "before": "Disease",
+      "after": "RUQO2",
+      "confidence": 0.86
+    },
+    {
+      "before": "Disease",
+      "after": "LVH",
+      "confidence": 0.88
+    },
+    {
+      "before": "Disease",
+      "after": "ChestXray",
+      "confidence": 0.89
+    },
+    {
+      "before": "LVH",
+      "after": "LVHreport",
+      "confidence": 0.95
+    },
+    {
+      "before": "CO2",
+      "after": "CO2Report",
+      "confidence": 0.95
+    },
+    {
+      "before": "ChestXray",
+      "after": "XrayReport",
+      "confidence": 0.96
+    },
+    {
+      "before": "Grunting",
+      "after": "GruntingReport",
+      "confidence": 0.96
+    }
+  ],
+  "rationale": "Age and birth condition are upstream. Disease drives physiology, oxygenation, lung and cardiac patterns, then symptoms and measurements. Derived reports follow their underlying findings. Sick is an aggregate clinical state downstream of disease and symptoms. This is a semantic prior, not ground truth.",
+  "raw_response": "{\"ordered_nodes\":[\"Age\",\"BirthAsphyxia\",\"Disease\",\"DuctFlow\",\"CardiacMixing\",\"LungParench\",\"LungFlow\",\"HypoxiaInO2\",\"CO2\",\"HypDistrib\",\"Sick\",\"Grunting\",\"LowerBodyO2\",\"RUQO2\",\"LVH\",\"ChestXray\",\"LVHreport\",\"CO2Report\",\"XrayReport\",\"GruntingReport\"],\"confidence\":0.74,\"high_confidence_pairs\":[{\"before\":\"Age\",\"after\":\"Sick\",\"confidence\":0.86},{\"before\":\"BirthAsphyxia\",\"after\":\"Disease\",\"confidence\":0.84},{\"before\":\"Disease\",\"after\":\"DuctFlow\",\"confidence\":0.9},{\"before\":\"Disease\",\"after\":\"CardiacMixing\",\"confidence\":0.9},{\"before\":\"Disease\",\"after\":\"LungParench\",\"confidence\":0.87},{\"before\":\"Disease\",\"after\":\"LungFlow\",\"confidence\":0.87},{\"before\":\"Disease\",\"after\":\"HypoxiaInO2\",\"confidence\":0.88},{\"before\":\"Disease\",\"after\":\"CO2\",\"confidence\":0.82},{\"before\":\"Disease\",\"after\":\"HypDistrib\",\"confidence\":0.84},{\"before\":\"Disease\",\"after\":\"Sick\",\"confidence\":0.92},{\"before\":\"Disease\",\"after\":\"Grunting\",\"confidence\":0.8},{\"before\":\"Disease\",\"after\":\"LowerBodyO2\",\"confidence\":0.86},{\"before\":\"Disease\",\"after\":\"RUQO2\",\"confidence\":0.86},{\"before\":\"Disease\",\"after\":\"LVH\",\"confidence\":0.88},{\"before\":\"Disease\",\"after\":\"ChestXray\",\"confidence\":0.89},{\"before\":\"LVH\",\"after\":\"LVHreport\",\"confidence\":0.95},{\"before\":\"CO2\",\"after\":\"CO2Report\",\"confidence\":0.95},{\"before\":\"ChestXray\",\"after\":\"XrayReport\",\"confidence\":0.96},{\"before\":\"Grunting\",\"after\":\"GruntingReport\",\"confidence\":0.96}],\"rationale\":\"Age and birth condition are upstream. Disease drives physiology, oxygenation, lung and cardiac patterns, then symptoms and measurements. Derived reports follow their underlying findings. Sick is an aggregate clinical state downstream of disease and symptoms. This is a semantic prior, not ground truth.\"}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.9524,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\child\\gpt-5.4-mini__state_only__order.json"
+}

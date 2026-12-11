@@ -1,0 +1,87 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "covid_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:59.358051+00:00",
+  "prompt_hash": "fc7973a4ab438ccc",
+  "ordered_nodes": [
+    "Virus Enters Upper Respiratory Tract",
+    "Upper Respiratory Tract epithelial infection",
+    "Infection of olfactory epithelium",
+    "Anosmia and/or aguesia",
+    "Alveolar epithelial infection",
+    "Alveolar endothelial infection",
+    "Viremia",
+    "Systemic immune/inflammatory response",
+    "Pulmonary capillary leakage",
+    "Dry cough",
+    "Productive cough"
+  ],
+  "confidence": 0.7,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Virus Enters Upper Respiratory Tract",
+      "after": "Upper Respiratory Tract epithelial infection",
+      "confidence": 0.9
+    },
+    {
+      "before": "Upper Respiratory Tract epithelial infection",
+      "after": "Infection of olfactory epithelium",
+      "confidence": 0.8
+    },
+    {
+      "before": "Infection of olfactory epithelium",
+      "after": "Anosmia and/or aguesia",
+      "confidence": 0.9
+    },
+    {
+      "before": "Upper Respiratory Tract epithelial infection",
+      "after": "Alveolar epithelial infection",
+      "confidence": 0.7
+    },
+    {
+      "before": "Alveolar epithelial infection",
+      "after": "Alveolar endothelial infection",
+      "confidence": 0.8
+    },
+    {
+      "before": "Alveolar endothelial infection",
+      "after": "Viremia",
+      "confidence": 0.8
+    },
+    {
+      "before": "Viremia",
+      "after": "Systemic immune/inflammatory response",
+      "confidence": 0.9
+    },
+    {
+      "before": "Systemic immune/inflammatory response",
+      "after": "Pulmonary capillary leakage",
+      "confidence": 0.8
+    },
+    {
+      "before": "Pulmonary capillary leakage",
+      "after": "Dry cough",
+      "confidence": 0.6
+    },
+    {
+      "before": "Dry cough",
+      "after": "Productive cough",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Viral entry leads to upper respiratory infection, then olfactory infection causing anosmia. Alveolar infection progresses to endothelial infection, viremia, systemic inflammation, capillary leakage, and cough symptoms.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Virus Enters Upper Respiratory Tract\",\n    \"Upper Respiratory Tract epithelial infection\",\n    \"Infection of olfactory epithelium\",\n    \"Anosmia and/or aguesia\",\n    \"Alveolar epithelial infection\",\n    \"Alveolar endothelial infection\",\n    \"Viremia\",\n    \"Systemic immune/inflammatory response\",\n    \"Pulmonary capillary leakage\",\n    \"Dry cough\",\n    \"Productive cough\"\n  ],\n  \"confidence\": 0.7,\n  \"high_confidence_pairs\": [\n    {\"before\": \"Virus Enters Upper Respiratory Tract\", \"after\": \"Upper Respiratory Tract epithelial infection\", \"confidence\": 0.9},\n    {\"before\": \"Upper Respiratory Tract epithelial infection\", \"after\": \"Infection of olfactory epithelium\", \"confidence\": 0.8},\n    {\"before\": \"Infection of olfactory epithelium\", \"after\": \"Anosmia and/or aguesia\", \"confidence\": 0.9},\n    {\"before\": \"Upper Respiratory Tract epithelial infection\", \"after\": \"Alveolar epithelial infection\", \"confidence\": 0.7},\n    {\"before\": \"Alveolar epithelial infection\", \"after\": \"Alveolar endothelial infection\", \"confidence\": 0.8},\n    {\"before\": \"Alveolar endothelial infection\", \"after\": \"Viremia\", \"confidence\": 0.8},\n    {\"before\": \"Viremia\", \"after\": \"Systemic immune/inflammatory response\", \"confidence\": 0.9},\n    {\"before\": \"Systemic immune/inflammatory response\", \"after\": \"Pulmonary capillary leakage\", \"confidence\": 0.8},\n    {\"before\": \"Pulmonary capillary leakage\", \"after\": \"Dry cough\", \"confidence\": 0.6},\n    {\"before\": \"Dry cough\", \"after\": \"Productive cough\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Viral entry leads to upper respiratory infection, then olfactory infection causing anosmia. Alveolar infection progresses to endothelial infection, viremia, systemic inflammation, capillary leakage, and cough symptoms.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 2.9698,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\covid_paper_repo\\deepseek-v4-flash__full__order.json"
+}

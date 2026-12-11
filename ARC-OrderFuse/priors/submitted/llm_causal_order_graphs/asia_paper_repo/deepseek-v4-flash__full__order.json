@@ -1,0 +1,69 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "asia_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:43.238475+00:00",
+  "prompt_hash": "18defd49882490a4",
+  "ordered_nodes": [
+    "visit to Asia",
+    "smoking",
+    "tuberculosis",
+    "lung cancer",
+    "bronchitis",
+    "either tuberculosis or lung cancer",
+    "positive X-ray",
+    "dyspnoea"
+  ],
+  "confidence": 0.7,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "visit to Asia",
+      "after": "tuberculosis",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoking",
+      "after": "lung cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "smoking",
+      "after": "bronchitis",
+      "confidence": 0.8
+    },
+    {
+      "before": "tuberculosis",
+      "after": "either tuberculosis or lung cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "lung cancer",
+      "after": "either tuberculosis or lung cancer",
+      "confidence": 0.9
+    },
+    {
+      "before": "either tuberculosis or lung cancer",
+      "after": "positive X-ray",
+      "confidence": 0.8
+    },
+    {
+      "before": "either tuberculosis or lung cancer",
+      "after": "dyspnoea",
+      "confidence": 0.7
+    }
+  ],
+  "rationale": "Visit to Asia and smoking are exogenous causes. Tuberculosis and lung cancer are diseases caused by them. Bronchitis is caused by smoking. 'Either' is a logical OR of the two diseases. Positive X-ray and dyspnoea are symptoms of the OR condition.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"visit to Asia\",\n    \"smoking\",\n    \"tuberculosis\",\n    \"lung cancer\",\n    \"bronchitis\",\n    \"either tuberculosis or lung cancer\",\n    \"positive X-ray\",\n    \"dyspnoea\"\n  ],\n  \"confidence\": 0.7,\n  \"high_confidence_pairs\": [\n    {\"before\": \"visit to Asia\", \"after\": \"tuberculosis\", \"confidence\": 0.9},\n    {\"before\": \"smoking\", \"after\": \"lung cancer\", \"confidence\": 0.9},\n    {\"before\": \"smoking\", \"after\": \"bronchitis\", \"confidence\": 0.8},\n    {\"before\": \"tuberculosis\", \"after\": \"either tuberculosis or lung cancer\", \"confidence\": 0.9},\n    {\"before\": \"lung cancer\", \"after\": \"either tuberculosis or lung cancer\", \"confidence\": 0.9},\n    {\"before\": \"either tuberculosis or lung cancer\", \"after\": \"positive X-ray\", \"confidence\": 0.8},\n    {\"before\": \"either tuberculosis or lung cancer\", \"after\": \"dyspnoea\", \"confidence\": 0.7}\n  ],\n  \"rationale\": \"Visit to Asia and smoking are exogenous causes. Tuberculosis and lung cancer are diseases caused by them. Bronchitis is caused by smoking. 'Either' is a logical OR of the two diseases. Positive X-ray and dyspnoea are symptoms of the OR condition.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 3.2752,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\asia_paper_repo\\deepseek-v4-flash__full__order.json"
+}

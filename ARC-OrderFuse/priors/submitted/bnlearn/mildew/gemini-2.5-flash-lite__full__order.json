@@ -1,0 +1,214 @@
+{
+  "collection": "bnlearn",
+  "dataset": "mildew",
+  "model": "gemini-2.5-flash-lite",
+  "provider": "gemini",
+  "client": "gemini_generate_content_api",
+  "source": "gemini_generate_content_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 8192,
+  "created_at": "2026-06-15T20:55:08.669907+00:00",
+  "prompt_hash": "94fccd5cf36577f3",
+  "ordered_nodes": [
+    "straaling_1",
+    "temp_1",
+    "nedboer_1",
+    "mikro_1",
+    "middel_1",
+    "dm_1",
+    "foto_1",
+    "lai_1",
+    "meldug_1",
+    "straaling_2",
+    "temp_2",
+    "nedboer_2",
+    "mikro_2",
+    "middel_2",
+    "dm_2",
+    "foto_2",
+    "lai_2",
+    "meldug_2",
+    "straaling_3",
+    "temp_3",
+    "nedboer_3",
+    "mikro_3",
+    "middel_3",
+    "dm_3",
+    "foto_3",
+    "lai_3",
+    "meldug_3",
+    "straaling_4",
+    "temp_4",
+    "dm_4",
+    "foto_4",
+    "lai_4",
+    "meldug_4",
+    "udbytte",
+    "lai_0"
+  ],
+  "confidence": 0.7,
+  "missing_nodes_appended": [
+    "lai_0"
+  ],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "straaling_1",
+      "after": "dm_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "temp_1",
+      "after": "dm_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "nedboer_1",
+      "after": "dm_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "mikro_1",
+      "after": "dm_1",
+      "confidence": 0.6
+    },
+    {
+      "before": "middel_1",
+      "after": "dm_1",
+      "confidence": 0.6
+    },
+    {
+      "before": "dm_1",
+      "after": "foto_1",
+      "confidence": 0.8
+    },
+    {
+      "before": "foto_1",
+      "after": "lai_1",
+      "confidence": 0.7
+    },
+    {
+      "before": "lai_1",
+      "after": "meldug_1",
+      "confidence": 0.9
+    },
+    {
+      "before": "meldug_1",
+      "after": "udbytte",
+      "confidence": 0.9
+    },
+    {
+      "before": "straaling_2",
+      "after": "dm_2",
+      "confidence": 0.8
+    },
+    {
+      "before": "temp_2",
+      "after": "dm_2",
+      "confidence": 0.8
+    },
+    {
+      "before": "nedboer_2",
+      "after": "dm_2",
+      "confidence": 0.7
+    },
+    {
+      "before": "mikro_2",
+      "after": "dm_2",
+      "confidence": 0.6
+    },
+    {
+      "before": "middel_2",
+      "after": "dm_2",
+      "confidence": 0.6
+    },
+    {
+      "before": "dm_2",
+      "after": "foto_2",
+      "confidence": 0.8
+    },
+    {
+      "before": "foto_2",
+      "after": "lai_2",
+      "confidence": 0.7
+    },
+    {
+      "before": "lai_2",
+      "after": "meldug_2",
+      "confidence": 0.9
+    },
+    {
+      "before": "straaling_3",
+      "after": "dm_3",
+      "confidence": 0.8
+    },
+    {
+      "before": "temp_3",
+      "after": "dm_3",
+      "confidence": 0.8
+    },
+    {
+      "before": "nedboer_3",
+      "after": "dm_3",
+      "confidence": 0.7
+    },
+    {
+      "before": "mikro_3",
+      "after": "dm_3",
+      "confidence": 0.6
+    },
+    {
+      "before": "middel_3",
+      "after": "dm_3",
+      "confidence": 0.6
+    },
+    {
+      "before": "dm_3",
+      "after": "foto_3",
+      "confidence": 0.8
+    },
+    {
+      "before": "foto_3",
+      "after": "lai_3",
+      "confidence": 0.7
+    },
+    {
+      "before": "lai_3",
+      "after": "meldug_3",
+      "confidence": 0.9
+    },
+    {
+      "before": "straaling_4",
+      "after": "dm_4",
+      "confidence": 0.8
+    },
+    {
+      "before": "temp_4",
+      "after": "dm_4",
+      "confidence": 0.8
+    },
+    {
+      "before": "dm_4",
+      "after": "foto_4",
+      "confidence": 0.8
+    },
+    {
+      "before": "foto_4",
+      "after": "lai_4",
+      "confidence": 0.7
+    },
+    {
+      "before": "lai_4",
+      "after": "meldug_4",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "Environmental factors (straaling, temp, nedboer) and management practices (mikro, middel) are assumed to influence soil moisture (dm) and leaf area index (lai). These, in turn, affect mildew (meldug) and photo-period (foto). Mildew is a direct precursor to yield (udbytte). Variables are ordered chronologically by index (1, 2, 3, 4).",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"straaling_1\",\n    \"temp_1\",\n    \"nedboer_1\",\n    \"mikro_1\",\n    \"middel_1\",\n    \"dm_1\",\n    \"foto_1\",\n    \"lai_1\",\n    \"meldug_1\",\n    \"straaling_2\",\n    \"temp_2\",\n    \"nedboer_2\",\n    \"mikro_2\",\n    \"middel_2\",\n    \"dm_2\",\n    \"foto_2\",\n    \"lai_2\",\n    \"meldug_2\",\n    \"straaling_3\",\n    \"temp_3\",\n    \"nedboer_3\",\n    \"mikro_3\",\n    \"middel_3\",\n    \"dm_3\",\n    \"foto_3\",\n    \"lai_3\",\n    \"meldug_3\",\n    \"straaling_4\",\n    \"temp_4\",\n    \"dm_4\",\n    \"foto_4\",\n    \"lai_4\",\n    \"meldug_4\",\n    \"udbytte\"\n  ],\n  \"confidence\": 0.7,\n  \"high_confidence_pairs\": [\n    {\"before\": \"straaling_1\", \"after\": \"dm_1\", \"confidence\": 0.8},\n    {\"before\": \"temp_1\", \"after\": \"dm_1\", \"confidence\": 0.8},\n    {\"before\": \"nedboer_1\", \"after\": \"dm_1\", \"confidence\": 0.7},\n    {\"before\": \"mikro_1\", \"after\": \"dm_1\", \"confidence\": 0.6},\n    {\"before\": \"middel_1\", \"after\": \"dm_1\", \"confidence\": 0.6},\n    {\"before\": \"dm_1\", \"after\": \"foto_1\", \"confidence\": 0.8},\n    {\"before\": \"foto_1\", \"after\": \"lai_1\", \"confidence\": 0.7},\n    {\"before\": \"lai_1\", \"after\": \"meldug_1\", \"confidence\": 0.9},\n    {\"before\": \"meldug_1\", \"after\": \"udbytte\", \"confidence\": 0.9},\n    {\"before\": \"straaling_2\", \"after\": \"dm_2\", \"confidence\": 0.8},\n    {\"before\": \"temp_2\", \"after\": \"dm_2\", \"confidence\": 0.8},\n    {\"before\": \"nedboer_2\", \"after\": \"dm_2\", \"confidence\": 0.7},\n    {\"before\": \"mikro_2\", \"after\": \"dm_2\", \"confidence\": 0.6},\n    {\"before\": \"middel_2\", \"after\": \"dm_2\", \"confidence\": 0.6},\n    {\"before\": \"dm_2\", \"after\": \"foto_2\", \"confidence\": 0.8},\n    {\"before\": \"foto_2\", \"after\": \"lai_2\", \"confidence\": 0.7},\n    {\"before\": \"lai_2\", \"after\": \"meldug_2\", \"confidence\": 0.9},\n    {\"before\": \"straaling_3\", \"after\": \"dm_3\", \"confidence\": 0.8},\n    {\"before\": \"temp_3\", \"after\": \"dm_3\", \"confidence\": 0.8},\n    {\"before\": \"nedboer_3\", \"after\": \"dm_3\", \"confidence\": 0.7},\n    {\"before\": \"mikro_3\", \"after\": \"dm_3\", \"confidence\": 0.6},\n    {\"before\": \"middel_3\", \"after\": \"dm_3\", \"confidence\": 0.6},\n    {\"before\": \"dm_3\", \"after\": \"foto_3\", \"confidence\": 0.8},\n    {\"before\": \"foto_3\", \"after\": \"lai_3\", \"confidence\": 0.7},\n    {\"before\": \"lai_3\", \"after\": \"meldug_3\", \"confidence\": 0.9},\n    {\"before\": \"straaling_4\", \"after\": \"dm_4\", \"confidence\": 0.8},\n    {\"before\": \"temp_4\", \"after\": \"dm_4\", \"confidence\": 0.8},\n    {\"before\": \"dm_4\", \"after\": \"foto_4\", \"confidence\": 0.8},\n    {\"before\": \"foto_4\", \"after\": \"lai_4\", \"confidence\": 0.7},\n    {\"before\": \"lai_4\", \"after\": \"meldug_4\", \"confidence\": 0.9}\n  ],\n  \"rationale\": \"Environmental factors (straaling, temp, nedboer) and management practices (mikro, middel) are assumed to influence soil moisture (dm) and leaf area index (lai). These, in turn, affect mildew (meldug) and photo-period (foto). Mildew is a direct precursor to yield (udbytte). Variables are ordered chronologically by index (1, 2, 3, 4).\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 3.1313,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\mildew\\gemini-2.5-flash-lite__full__order.json"
+}

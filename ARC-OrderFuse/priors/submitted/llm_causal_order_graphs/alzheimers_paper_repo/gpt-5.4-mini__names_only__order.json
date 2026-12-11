@@ -1,0 +1,73 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "alzheimers_paper_repo",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:59:07.429030+00:00",
+  "prompt_hash": "542e1d52f078acc4",
+  "ordered_nodes": [
+    "sex",
+    "APOE4",
+    "education",
+    "age",
+    "slice number",
+    "brain MRI",
+    "av45",
+    "tau",
+    "brain volume",
+    "ventricular volume",
+    "moca"
+  ],
+  "confidence": 0.71,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "age",
+      "after": "brain volume",
+      "confidence": 0.88
+    },
+    {
+      "before": "age",
+      "after": "ventricular volume",
+      "confidence": 0.88
+    },
+    {
+      "before": "APOE4",
+      "after": "av45",
+      "confidence": 0.8
+    },
+    {
+      "before": "APOE4",
+      "after": "tau",
+      "confidence": 0.72
+    },
+    {
+      "before": "brain MRI",
+      "after": "brain volume",
+      "confidence": 0.86
+    },
+    {
+      "before": "brain volume",
+      "after": "ventricular volume",
+      "confidence": 0.84
+    },
+    {
+      "before": "education",
+      "after": "moca",
+      "confidence": 0.77
+    }
+  ],
+  "rationale": "Demographics and genetics are upstream; education is a pre-morbid background factor. Age and APOE4 plausibly affect amyloid/tau pathology, which in turn relate to structural MRI measures such as brain and ventricular volume. Slice number is an acquisition/measurement detail and is placed before MRI-derived variables. MoCA is a downstream cognitive outcome.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"sex\", \"APOE4\", \"education\", \"age\", \"slice number\", \"brain MRI\", \"av45\", \"tau\", \"brain volume\", \"ventricular volume\", \"moca\"],\n  \"confidence\": 0.71,\n  \"high_confidence_pairs\": [\n    {\"before\": \"age\", \"after\": \"brain volume\", \"confidence\": 0.88},\n    {\"before\": \"age\", \"after\": \"ventricular volume\", \"confidence\": 0.88},\n    {\"before\": \"APOE4\", \"after\": \"av45\", \"confidence\": 0.8},\n    {\"before\": \"APOE4\", \"after\": \"tau\", \"confidence\": 0.72},\n    {\"before\": \"brain MRI\", \"after\": \"brain volume\", \"confidence\": 0.86},\n    {\"before\": \"brain volume\", \"after\": \"ventricular volume\", \"confidence\": 0.84},\n    {\"before\": \"education\", \"after\": \"moca\", \"confidence\": 0.77}\n  ],\n  \"rationale\": \"Demographics and genetics are upstream; education is a pre-morbid background factor. Age and APOE4 plausibly affect amyloid/tau pathology, which in turn relate to structural MRI measures such as brain and ventricular volume. Slice number is an acquisition/measurement detail and is placed before MRI-derived variables. MoCA is a downstream cognitive outcome.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.1746,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\alzheimers_paper_repo\\gpt-5.4-mini__names_only__order.json"
+}

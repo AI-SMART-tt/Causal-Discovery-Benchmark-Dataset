@@ -1,0 +1,97 @@
+{
+  "collection": "bnlearn",
+  "dataset": "child",
+  "model": "gpt-5.4-mini",
+  "provider": "openai",
+  "client": "openai_responses_api",
+  "source": "openai_responses_api",
+  "prompt_mode": "names_only",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-19T14:58:28.589432+00:00",
+  "prompt_hash": "c4b383792fe3d98f",
+  "ordered_nodes": [
+    "Age",
+    "BirthAsphyxia",
+    "Sick",
+    "Disease",
+    "DuctFlow",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "LVH",
+    "HypDistrib",
+    "HypoxiaInO2",
+    "CO2",
+    "LowerBodyO2",
+    "RUQO2",
+    "ChestXray",
+    "Grunting",
+    "LVHreport",
+    "CO2Report",
+    "XrayReport",
+    "GruntingReport"
+  ],
+  "confidence": 0.72,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "Age",
+      "after": "Disease",
+      "confidence": 0.78
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Disease",
+      "confidence": 0.75
+    },
+    {
+      "before": "Disease",
+      "after": "DuctFlow",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "CardiacMixing",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "LungParench",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "LungFlow",
+      "confidence": 0.9
+    },
+    {
+      "before": "Disease",
+      "after": "LVH",
+      "confidence": 0.86
+    },
+    {
+      "before": "LungParench",
+      "after": "Grunting",
+      "confidence": 0.85
+    },
+    {
+      "before": "LungFlow",
+      "after": "HypoxiaInO2",
+      "confidence": 0.83
+    },
+    {
+      "before": "LVH",
+      "after": "LVHreport",
+      "confidence": 0.95
+    }
+  ],
+  "rationale": "Earlier nodes are demographic/perinatal risk factors, followed by underlying disease and physiological abnormalities. Clinical signs and oxygen/CO2 measurements come next, then imaging and report variables as downstream observations. The exact medical graph is uncertain, but this order reflects a plausible upstream-to-downstream causal/measurement sequence.",
+  "raw_response": "{\n  \"ordered_nodes\": [\n    \"Age\",\n    \"BirthAsphyxia\",\n    \"Sick\",\n    \"Disease\",\n    \"DuctFlow\",\n    \"CardiacMixing\",\n    \"LungParench\",\n    \"LungFlow\",\n    \"LVH\",\n    \"HypDistrib\",\n    \"HypoxiaInO2\",\n    \"CO2\",\n    \"LowerBodyO2\",\n    \"RUQO2\",\n    \"ChestXray\",\n    \"Grunting\",\n    \"LVHreport\",\n    \"CO2Report\",\n    \"XrayReport\",\n    \"GruntingReport\"\n  ],\n  \"confidence\": 0.72,\n  \"high_confidence_pairs\": [\n    {\n      \"before\": \"Age\",\n      \"after\": \"Disease\",\n      \"confidence\": 0.78\n    },\n    {\n      \"before\": \"BirthAsphyxia\",\n      \"after\": \"Disease\",\n      \"confidence\": 0.75\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"DuctFlow\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"CardiacMixing\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"LungParench\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"LungFlow\",\n      \"confidence\": 0.9\n    },\n    {\n      \"before\": \"Disease\",\n      \"after\": \"LVH\",\n      \"confidence\": 0.86\n    },\n    {\n      \"before\": \"LungParench\",\n      \"after\": \"Grunting\",\n      \"confidence\": 0.85\n    },\n    {\n      \"before\": \"LungFlow\",\n      \"after\": \"HypoxiaInO2\",\n      \"confidence\": 0.83\n    },\n    {\n      \"before\": \"LVH\",\n      \"after\": \"LVHreport\",\n      \"confidence\": 0.95\n    }\n  ],\n  \"rationale\": \"Earlier nodes are demographic/perinatal risk factors, followed by underlying disease and physiological abnormalities. Clinical signs and oxygen/CO2 measurements come next, then imaging and report variables as downstream observations. The exact medical graph is uncertain, but this order reflects a plausible upstream-to-downstream causal/measurement sequence.\"\n}",
+  "repair_response": "",
+  "parse_recovery": "",
+  "elapsed_sec": 2.8765,
+  "cache_path": "llm_priors_multi_api\\bnlearn\\child\\gpt-5.4-mini__names_only__order.json"
+}

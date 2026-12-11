@@ -1,0 +1,116 @@
+{
+  "collection": "llm_causal_order_graphs",
+  "dataset": "child_paper_repo",
+  "model": "deepseek-v4-flash",
+  "provider": "deepseek",
+  "client": "deepseek_chat_completions_api",
+  "source": "deepseek_chat_completions_api",
+  "prompt_mode": "full",
+  "api_key_env": "key_file_or_env",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "created_at": "2026-06-15T20:38:48.272987+00:00",
+  "prompt_hash": "746641d69638ecd7",
+  "ordered_nodes": [
+    "BirthAsphyxia",
+    "Age",
+    "Sick",
+    "Disease",
+    "HypDistrib",
+    "HypoxiaInO2",
+    "CO2",
+    "LowerBodyO2",
+    "RUQO2",
+    "CardiacMixing",
+    "LungParench",
+    "LungFlow",
+    "DuctFlow",
+    "LVH",
+    "ChestXray",
+    "Grunting",
+    "CO2Report",
+    "XrayReport",
+    "GruntingReport",
+    "LVHreport"
+  ],
+  "confidence": 0.6,
+  "missing_nodes_appended": [],
+  "unknown_nodes_ignored": [],
+  "high_confidence_pairs": [
+    {
+      "before": "BirthAsphyxia",
+      "after": "HypDistrib",
+      "confidence": 0.8
+    },
+    {
+      "before": "BirthAsphyxia",
+      "after": "Disease",
+      "confidence": 0.7
+    },
+    {
+      "before": "Disease",
+      "after": "Sick",
+      "confidence": 0.9
+    },
+    {
+      "before": "HypDistrib",
+      "after": "HypoxiaInO2",
+      "confidence": 0.8
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "CO2",
+      "confidence": 0.7
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "LowerBodyO2",
+      "confidence": 0.7
+    },
+    {
+      "before": "HypoxiaInO2",
+      "after": "RUQO2",
+      "confidence": 0.7
+    },
+    {
+      "before": "CardiacMixing",
+      "after": "LungFlow",
+      "confidence": 0.8
+    },
+    {
+      "before": "LungParench",
+      "after": "LungFlow",
+      "confidence": 0.7
+    },
+    {
+      "before": "LungFlow",
+      "after": "ChestXray",
+      "confidence": 0.8
+    },
+    {
+      "before": "LungFlow",
+      "after": "XrayReport",
+      "confidence": 0.8
+    },
+    {
+      "before": "Grunting",
+      "after": "GruntingReport",
+      "confidence": 0.9
+    },
+    {
+      "before": "CO2",
+      "after": "CO2Report",
+      "confidence": 0.9
+    },
+    {
+      "before": "LVH",
+      "after": "LVHreport",
+      "confidence": 0.9
+    }
+  ],
+  "rationale": "BirthAsphyxia is a root cause. Age is a baseline. Disease and Sick are outcomes. Physiological variables (HypDistrib, HypoxiaInO2, CO2, etc.) mediate. Reports and measurements are downstream.",
+  "raw_response": "{\n  \"ordered_nodes\": [\"BirthAsphyxia\", \"Age\", \"Sick\", \"Disease\", \"HypDistrib\", \"HypoxiaInO2\", \"CO2\", \"LowerBodyO2\", \"RUQO2\", \"CardiacMixing\", \"LungParench\", \"LungFlow\", \"DuctFlow\", \"LVH\", \"ChestXray\", \"Grunting\", \"CO2Report\", \"XrayReport\", \"GruntingReport\", \"LVHreport\"],\n  \"confidence\": 0.6,\n  \"high_confidence_pairs\": [\n    {\"before\": \"BirthAsphyxia\", \"after\": \"HypDistrib\", \"confidence\": 0.8},\n    {\"before\": \"BirthAsphyxia\", \"after\": \"Disease\", \"confidence\": 0.7},\n    {\"before\": \"Disease\", \"after\": \"Sick\", \"confidence\": 0.9},\n    {\"before\": \"HypDistrib\", \"after\": \"HypoxiaInO2\", \"confidence\": 0.8},\n    {\"before\": \"HypoxiaInO2\", \"after\": \"CO2\", \"confidence\": 0.7},\n    {\"before\": \"HypoxiaInO2\", \"after\": \"LowerBodyO2\", \"confidence\": 0.7},\n    {\"before\": \"HypoxiaInO2\", \"after\": \"RUQO2\", \"confidence\": 0.7},\n    {\"before\": \"CardiacMixing\", \"after\": \"LungFlow\", \"confidence\": 0.8},\n    {\"before\": \"LungParench\", \"after\": \"LungFlow\", \"confidence\": 0.7},\n    {\"before\": \"LungFlow\", \"after\": \"ChestXray\", \"confidence\": 0.8},\n    {\"before\": \"LungFlow\", \"after\": \"XrayReport\", \"confidence\": 0.8},\n    {\"before\": \"Grunting\", \"after\": \"GruntingReport\", \"confidence\": 0.9},\n    {\"before\": \"CO2\", \"after\": \"CO2Report\", \"confidence\": 0.9},\n    {\"before\": \"LVH\", \"after\": \"LVHreport\", \"confidence\": 0.9}\n  ],\n  \"rationale\": \"BirthAsphyxia is a root cause. Age is a baseline. Disease and Sick are outcomes. Physiological variables (HypDistrib, HypoxiaInO2, CO2, etc.) mediate. Reports and measurements are downstream.\"\n}",
+  "repair_response": "",
+  "elapsed_sec": 5.0321,
+  "cache_path": "llm_priors_multi_api\\llm_causal_order_graphs\\child_paper_repo\\deepseek-v4-flash__full__order.json"
+}
